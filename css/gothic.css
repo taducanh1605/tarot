@@ -1,0 +1,28 @@
+:root {
+    --ui-bg: #171215;
+    --ui-surface: rgba(24, 17, 19, 0.86);
+    --ui-accent: rgb(168, 68, 68);
+    --ui-border: rgba(168, 68, 68, 0.48);
+    --ui-text: #f3e9e9;
+    --ui-muted: rgba(243, 233, 233, 0.8);
+}
+.bgr {
+    background-image: url('../images/gothic/background.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center center;
+}
+.butReset {
+    border: 2px solid rgb(168, 68, 68);
+    background-color: rgb(168, 68, 68);
+    color: #121111;
+}
+.butReset:hover {
+    border: 2px solid rgb(168, 68, 68);
+    color: rgb(168, 68, 68);
+    background-color: #121111;
+}
+.selectBox select {
+    background-color: #121111;
+    color: rgb(224, 112, 112);
+}

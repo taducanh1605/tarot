@@ -1,0 +1,323 @@
+{
+  "version": 1,
+  "note": "Tệp cấu hình các trải bài mặc định. Bạn có thể chỉnh sửa trực tiếp trường 'question' cho từng vị trí lá bài.",
+  "spreads": [
+    {
+      "id": "default_1",
+      "key": "1",
+      "name": "1 Lá (Thông điệp nhanh)",
+      "description": "Rút một lá bài duy nhất để nắm bắt năng lượng cốt lõi hoặc lời khuyên trọng tâm.",
+      "isDefault": true,
+      "cards": [
+        {
+          "index": 1,
+          "x": 0.0,
+          "y": 0.0,
+          "rotation": 0,
+          "question": "Thông điệp cốt lõi hoặc lời khuyên quan trọng nhất dành cho vấn đề hiện tại là gì?"
+        }
+      ]
+    },
+    {
+      "id": "default_2",
+      "key": "2",
+      "name": "2 Lá (Đối chiếu / Lựa chọn)",
+      "description": "So sánh hai khía cạnh, hai hướng đi hoặc nguyên nhân và hành động cần thiết.",
+      "isDefault": true,
+      "cards": [
+        {
+          "index": 1,
+          "x": -0.36,
+          "y": 0.0,
+          "rotation": 0,
+          "question": "Bản chất tình huống hiện tại hoặc lựa chọn thứ nhất đang diễn ra như thế nào?"
+        },
+        {
+          "index": 2,
+          "x": 0.36,
+          "y": 0.0,
+          "rotation": 0,
+          "question": "Yếu tố đối trọng, lựa chọn thứ hai hoặc hành động nên làm tiếp theo là gì?"
+        }
+      ]
+    },
+    {
+      "id": "default_3",
+      "key": "3",
+      "name": "3 Lá (Quá khứ - Hiện tại - Tương lai)",
+      "description": "Dòng chảy thời gian của vấn đề qua ba mốc: nền tảng quá khứ, trạng thái hiện tại và xu hướng sắp tới.",
+      "isDefault": true,
+      "cards": [
+        {
+          "index": 1,
+          "x": -0.72,
+          "y": 0.0,
+          "rotation": 0,
+          "question": "Quá khứ / Nguyên nhân gốc rễ nào đã dẫn tới tình huống hiện tại?"
+        },
+        {
+          "index": 2,
+          "x": 0.0,
+          "y": 0.0,
+          "rotation": 0,
+          "question": "Hiện tại bạn đang đứng ở đâu và năng lượng chủ đạo lúc này là gì?"
+        },
+        {
+          "index": 3,
+          "x": 0.72,
+          "y": 0.0,
+          "rotation": 0,
+          "question": "Xu hướng tương lai gần nếu tiếp tục theo quỹ đạo hiện tại sẽ ra sao?"
+        }
+      ]
+    },
+    {
+      "id": "default_4",
+      "key": "4",
+      "name": "4 Lá (Tình huống - Thử thách - Lời khuyên - Kết quả)",
+      "description": "Phân tích bốn góc độ trọng tâm giúp ra quyết định rõ ràng.",
+      "isDefault": true,
+      "cards": [
+        {
+          "index": 1,
+          "x": -1.08,
+          "y": 0.0,
+          "rotation": 0,
+          "question": "Bức tranh tổng thể của tình huống hiện tại là gì?"
+        },
+        {
+          "index": 2,
+          "x": -0.36,
+          "y": 0.0,
+          "rotation": 0,
+          "question": "Trở ngại lớn nhất hoặc điểm mù cần lưu ý là gì?"
+        },
+        {
+          "index": 3,
+          "x": 0.36,
+          "y": 0.0,
+          "rotation": 0,
+          "question": "Lời khuyên và cách tiếp cận phù hợp nhất lúc này là gì?"
+        },
+        {
+          "index": 4,
+          "x": 1.08,
+          "y": 0.0,
+          "rotation": 0,
+          "question": "Kết quả tiềm năng nếu bạn áp dụng lời khuyên trên là gì?"
+        }
+      ]
+    },
+    {
+      "id": "default_5",
+      "key": "5",
+      "name": "5 Lá (Ngũ hành / Diễn biến chi tiết)",
+      "description": "Năm vị trí giúp đào sâu bối cảnh, tâm lý nội tại, tác động bên ngoài, hành động và kết quả.",
+      "isDefault": true,
+      "cards": [
+        {
+          "index": 1,
+          "x": -1.44,
+          "y": 0.0,
+          "rotation": 0,
+          "question": "Cốt lõi vấn đề bạn đang đối mặt là gì?"
+        },
+        {
+          "index": 2,
+          "x": -0.72,
+          "y": 0.0,
+          "rotation": 0,
+          "question": "Suy nghĩ, cảm xúc nội tâm của bạn ảnh hưởng thế nào?"
+        },
+        {
+          "index": 3,
+          "x": 0.0,
+          "y": 0.0,
+          "rotation": 0,
+          "question": "Hoàn cảnh khách quan hoặc tác động bên ngoài là gì?"
+        },
+        {
+          "index": 4,
+          "x": 0.72,
+          "y": 0.0,
+          "rotation": 0,
+          "question": "Bước hành động hoặc thái độ cần điều chỉnh là gì?"
+        },
+        {
+          "index": 5,
+          "x": 1.44,
+          "y": 0.0,
+          "rotation": 0,
+          "question": "Triển vọng kết quả sau khi điều chỉnh là gì?"
+        }
+      ]
+    },
+    {
+      "id": "default_6",
+      "key": "6",
+      "name": "6 Lá (Toàn cảnh 6 khía cạnh)",
+      "description": "Trải bài hàng ngang 6 lá đánh giá toàn diện một kế hoạch hoặc giai đoạn mới.",
+      "isDefault": true,
+      "cards": [
+        {
+          "index": 1,
+          "x": -1.8,
+          "y": 0.0,
+          "rotation": 0,
+          "question": "Nền tảng xuất phát và nguồn lực hiện có của bạn là gì?"
+        },
+        {
+          "index": 2,
+          "x": -1.08,
+          "y": 0.0,
+          "rotation": 0,
+          "question": "Mong muốn thật sự và động lực cốt lõi của bạn là gì?"
+        },
+        {
+          "index": 3,
+          "x": -0.36,
+          "y": 0.0,
+          "rotation": 0,
+          "question": "Thách thức hoặc nỗi sợ cần vượt qua là gì?"
+        },
+        {
+          "index": 4,
+          "x": 0.36,
+          "y": 0.0,
+          "rotation": 0,
+          "question": "Điểm tựa hoặc cơ hội bất ngờ đang hỗ trợ bạn là gì?"
+        },
+        {
+          "index": 5,
+          "x": 1.08,
+          "y": 0.0,
+          "rotation": 0,
+          "question": "Hướng đi hành động khôn ngoan nhất trong giai đoạn này?"
+        },
+        {
+          "index": 6,
+          "x": 1.8,
+          "y": 0.0,
+          "rotation": 0,
+          "question": "Bài học và kết quả tổng hòa đạt được ở cuối chặng là gì?"
+        }
+      ]
+    },
+    {
+      "id": "default_work",
+      "key": "work",
+      "name": "Work (Công việc - Chữ V 6 lá)",
+      "description": "Trải bài chữ V 6 lá chuyên sâu cho định hướng công việc, dự án và sự nghiệp.",
+      "isDefault": true,
+      "cards": [
+        {
+          "index": 1,
+          "x": -1.44,
+          "y": -1.12,
+          "rotation": 0,
+          "question": "Năng lực và thế mạnh hiện tại của bạn trong công việc là gì?"
+        },
+        {
+          "index": 2,
+          "x": 0.0,
+          "y": -1.12,
+          "rotation": 0,
+          "question": "Môi trường làm việc, đồng nghiệp hoặc đối tác đang tác động ra sao?"
+        },
+        {
+          "index": 3,
+          "x": 1.44,
+          "y": -1.12,
+          "rotation": 0,
+          "question": "Mục tiêu hoặc cơ hội phát triển trước mắt là gì?"
+        },
+        {
+          "index": 4,
+          "x": -0.72,
+          "y": 0.0,
+          "rotation": 0,
+          "question": "Rào cản, áp lực hoặc điểm yếu cần khắc phục trong công việc?"
+        },
+        {
+          "index": 5,
+          "x": 0.72,
+          "y": 0.0,
+          "rotation": 0,
+          "question": "Chiến lược hoặc bước đi cụ thể nên ưu tiên thực hiện?"
+        },
+        {
+          "index": 6,
+          "x": 0.0,
+          "y": 1.12,
+          "rotation": 0,
+          "question": "Triển vọng kết quả sự nghiệp/dự án trong thời gian tới?"
+        }
+      ]
+    },
+    {
+      "id": "default_mirror",
+      "key": "mirror",
+      "name": "Mirror (Tấm gương - Kim cương 8 lá)",
+      "description": "Trải bài hình thoi 8 lá soi chiếu mối quan hệ, sự tương tác hai chiều và nhận thức bản thân.",
+      "isDefault": true,
+      "cards": [
+        {
+          "index": 1,
+          "x": 0.0,
+          "y": -2.24,
+          "rotation": 0,
+          "question": "Tâm điểm kết nối hoặc chủ đề chung của mối quan hệ / vấn đề này?"
+        },
+        {
+          "index": 2,
+          "x": -0.72,
+          "y": -1.12,
+          "rotation": 0,
+          "question": "Cách bạn đang nhìn nhận bản thân và vị thế của mình?"
+        },
+        {
+          "index": 3,
+          "x": 0.72,
+          "y": -1.12,
+          "rotation": 0,
+          "question": "Cách đối phương hoặc hoàn cảnh bên ngoài phản chiếu lại bạn?"
+        },
+        {
+          "index": 4,
+          "x": -1.44,
+          "y": 0.0,
+          "rotation": 0,
+          "question": "Điều ẩn sâu bên trong bạn (kỳ vọng hoặc nỗi sợ chưa nói)?"
+        },
+        {
+          "index": 5,
+          "x": 1.44,
+          "y": 0.0,
+          "rotation": 0,
+          "question": "Điều ẩn sâu từ phía đối phương hoặc yếu tố ngoại cảnh?"
+        },
+        {
+          "index": 6,
+          "x": -0.72,
+          "y": 1.12,
+          "rotation": 0,
+          "question": "Bài học bạn cần nhận ra qua tấm gương phản chiếu này?"
+        },
+        {
+          "index": 7,
+          "x": 0.72,
+          "y": 1.12,
+          "rotation": 0,
+          "question": "Điều cần buông bỏ hoặc thay đổi để cân bằng?"
+        },
+        {
+          "index": 8,
+          "x": 0.0,
+          "y": 2.24,
+          "rotation": 0,
+          "question": "Hướng chuyển hóa và kết quả hài hòa nhất cho hai phía?"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,3036 @@
+{
+  "version": 1,
+  "deckId": "darkana",
+  "name": "Darkana Tarot",
+  "cardCount": 79,
+  "aspectRatio": 0.6094,
+  "cardBack": "images/darkana/cardback.png",
+  "cards": [
+    {
+      "id": "tarot_00",
+      "xmlId": 0,
+      "number": 0,
+      "title": "The Fool",
+      "image": "tarot_00.png",
+      "arcana": "major",
+      "suit": null,
+      "element": "air",
+      "keywords": {
+        "upright": "Ngây thơ, vô tội. Thiếu hiểu biết.",
+        "reversed": "Dại dột, ngu dốt. Bảo thủ."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "Từ khóa của The Fool là ngây thơ và thiếu hiểu biết. Nó vừa là lá bài đại diện cho những điều tốt, vừa là một lời cảnh báo. Hình ảnh mô tả một con lừa đang ăn một trái táo có chứa một lưỡi dao lam. Điều này nói lên việc đôi khi chúng ta hành động mà không nghĩ đến hậu quả, rồi phải trả giá đắt. Nhưng ngoài sự nguy hiểm đó, lá bài cũng đại diện cho những cảm giác thuần khiết, hồn nhiên như những đứa trẻ. Đó là những con người sống hạnh phúc theo cái cách mà nhiều người không dám thử hoặc đã quên mất phải làm thế nào. Sự thiếu hiểu biết trong lá bài tập trung về việc thiếu kinh nghiệm dẫn đến chuyện không nhận ra được nguy hiểm bị ẩn giấu. Trong một số hoàn cảnh khác, sự thiếu hiểu biết cũng khiến họ không nhận ra được những cơ hội đang ở ngay trước mắt. Do đó, lá bài này cho thấy hai khía cạnh của một vấn đề. Trong lời khuyên, đôi khi, bạn cần ngừng suy nghĩ và bắt đầu vui vẻ hành động. Nói một cách ẩn dụ, hãy hát như khi bạn ở một mình vậy.",
+        "daycard": "Anything is possible today! Open your mind. Say, \"Yes!\". You're only limited by your own doubts and fears. So, today shake away your worries and take a chance!"
+      },
+      "meta": {
+        "symbols": [
+          "dog",
+          "sun",
+          "staff",
+          "mountain",
+          "rose"
+        ],
+        "planet": [
+          "uranus"
+        ],
+        "colors": [
+          "yellow",
+          "orange"
+        ]
+      }
+    },
+    {
+      "id": "tarot_01",
+      "xmlId": 1,
+      "number": 1,
+      "title": "The Magician",
+      "image": "tarot_01.png",
+      "arcana": "major",
+      "suit": null,
+      "element": "air",
+      "keywords": {
+        "upright": "Kỹ năng, kỹ thuật. Tài năng.",
+        "reversed": "Mất tập trung. Mất khiểm soát. Mất ý chí."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "The Magician là một con người với tất cả kỹ năng và tài năng. Anh ấy có thể khiến mọi thứ xuất hiện từ hư không như có phép thuật. Bất cứ điều gì anh ấy muốn dường như đều ở trong tầm tay. Anh ấy có lá bài của tất cả các nguyên tố trong tay mình, nó cho thấy anh ta kiểm soát được sức mạnh của tất cả các nguyên tố của bản thân mình. Nhưng thực tế, anh ấy không có phép thuật mà đó chỉ là ảo thuật. Tuy nhiên, kỹ năng và tài năng là thật. Với đủ sự thành thục và các công cụ của mình, anh ấy có thể làm mọi thứ. Đó là thành quả của sự làm việc chăm chỉ và kiên trì. Anh ấy hiểu rõ điều này rằng những gì xảy ra không phải từ phép thuật. Tất cả những gì anh ấy làm là hình dung những gì mình muốn, sau đó tìm cách để đạt được nó. Điều thực sự khiến lá bài này mạnh mẽ, đó là anh ấy biết mọi thứ đều có thể xảy ra. Anh ấy tin vào bản thân và khả năng của mình. Vậy nên, không có lý do gì để thất bại.",
+        "daycard": "You are magical! You can take a thought and transform it into something real. Today set an intention, and follow-through with action. Dream it. Create it. You can do it!"
+      },
+      "meta": {
+        "symbols": [
+          "cup",
+          "wand",
+          "sword",
+          "pentacle",
+          "rose",
+          "lily",
+          "infinity"
+        ],
+        "planet": [
+          "mercury"
+        ],
+        "colors": [
+          "yellow",
+          "red",
+          "white"
+        ]
+      }
+    },
+    {
+      "id": "tarot_02",
+      "xmlId": 2,
+      "number": 2,
+      "title": "The Popess",
+      "image": "tarot_02.png",
+      "arcana": "major",
+      "suit": null,
+      "element": "water",
+      "keywords": {
+        "upright": "Trực giác. Bí ẩn, huyền bí.",
+        "reversed": "Lạnh nhạt. Hành xử trong im lặng."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "The High Priestess đề cập tới trực giác và những sự huyền bí. Vậy nên, song hành với bạn sẽ có những thế lực bí ẩn hoạt động mà bạn không bạn không thấy rõ được. Điều này có nghĩa là bạn phải tin vào chính bản thân mình thay vì tin vào sự cảm nhận và phán đoán. Nhìn nhận một cách rõ ràng đôi khi sẽ giúp bạn đưa ra những quyết định tốt hơn. Lá bài cũng có thể mang ý nghĩa rằng bạn đang coi một vấn đề là một sự bí ẩn, nhưng đó vẫn là một bí ẩn có thể giải mã. Khám phá ra những bí ẩn đằng sau bất cứ điều gì mà bạn lo lắng sẽ giúp bạn tốt lên và đạt được kết quả với điều bạn quan tâm đến. Tìm hiểu về những điều làm bạn bối rối và vô hiệu hóa chúng, đó sẽ một cách để bạn có thể thấu hiểu chính bản thân mình. Khi bạn càng có nhiều kinh nghiệm, tiềm thức của bạn sẽ đưa ra những cảnh báo tốt hơn. Không có lý do gì để bạn đâm đầu vào mọi chuyện chỉ với hi vọng mọi chuyện sẽ tốt hơn! Hãy thực sự hiểu con đường mình đang đi. Cuộc sống mãi là một bí ẩn cho tới khi bạn tìm kiếm được những câu trả lời cho bản thân.",
+        "daycard": "What you most need to know today, you'll find within yourself. Answers will come to if you can quiet your mind. Seek a quiet, solitary place and just listen to the voice that come from deep inside you."
+      },
+      "meta": {
+        "symbols": [
+          "veil",
+          "scroll",
+          "cross",
+          "pomegranate",
+          "crown",
+          "pillar",
+          "moon",
+          "bench"
+        ],
+        "planet": [
+          "moon"
+        ],
+        "colors": [
+          "blue",
+          "white",
+          "black"
+        ]
+      }
+    },
+    {
+      "id": "tarot_03",
+      "xmlId": 3,
+      "number": 3,
+      "title": "The Empress",
+      "image": "tarot_03.png",
+      "arcana": "major",
+      "suit": null,
+      "element": "earth",
+      "keywords": {
+        "upright": "Sự nuôi dưỡng. Tự nhiên.",
+        "reversed": "Quá nuông chiều, dục vọng. Mệt mỏi, kiệt sức."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "Lá bài The Empress mô tả một người phụ nữ đang mang thai một đứa con, mặc dù cô ấy vừa mới sinh. Nhưng cô ấy không giết bỏ bất kỳ đứa bé nào hay làm gì tệ với chúng. Các từ khóa của lá bài là sự nuôi dưỡng và tính tự nhiên. Cô ấy là con người sống rất thoải mái. Lá bài gợi ý chúng ta về việc nuôi dưỡng những điều mà bạn quan tâm để phát triển chúng. Bạn phải là người chăm lo cho chúng hoặc bỏ rơi chúng chết ở đó. Giống như bạn có một con thú cưng nhưng không bao giờ cho nó ăn, nó sẽ chết đói và bạn cũng sẽ không còn con thú nuôi đó nữa. Đó là một thực tế mà rất nhiều người không để ý tới. Vì vậy, xem xét lại những suy nghĩ của bản thân và hoàn thành nó. Mặt khác của lá bài với hình ảnh đứa nhỏ đeo mặt nạ phòng độc, nó ám chỉ việc đôi khi bạn phải để những thứ quan trọng với bạn tự tìm cách sống. Nếu bạn quá bao bọc nó, nó sẽ không thể phát triển, tựa như việc bóp nghẹt thở nó.",
+        "daycard": "Today is about nurturing your creativity. Do something you love to do: make art, cook a meal, beautify your home, spend time with your children, work in your garden. Wherever you focus your loving attention today there will be healthy growth."
+      },
+      "meta": {
+        "symbols": [
+          "crown",
+          "star",
+          "heart",
+          "wheat",
+          "pomegranate",
+          "venus symbol",
+          "leaves"
+        ],
+        "planet": [
+          "venus"
+        ],
+        "colors": [
+          "yellow",
+          "green",
+          "red"
+        ]
+      }
+    },
+    {
+      "id": "tarot_04",
+      "xmlId": 4,
+      "number": 4,
+      "title": "The Emperor",
+      "image": "tarot_04.png",
+      "arcana": "major",
+      "suit": null,
+      "element": "fire",
+      "keywords": {
+        "upright": "Quyền lực. Công trình, di sản. Có tổ chức.",
+        "reversed": "Độc đoán. Vô tổ chức."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "The Emperor là lá bài của quyền lực và các di sản. Đó là một điều gì đó rất cần thiết vào lúc này. Nếu bạn không thể kiểm soát hoặc chịu trách nhiệm, bạn nên giao phó nhiệm vụ đó cho một người mà bạn biết rằng họ có thể. Ví dụ như một người thủ lĩnh trong hình, một con người tuyệt vời mà ai cũng công nhận, trừ lời nói dối của những kẻ ganh tị. Bạn sẽ cần một người có thể suy nghĩ thấu đáo, hoặc đôi khi cứng rắn nếu bạn không thể cứng rắn với chính bản thân mình. Bạn đang biện minh cho lối sống của mình, đôi khi nó tốt, đôi khi lại khiến bạn sống không có trách nhiệm. Vậy nên sẽ cần một người nói cho bạn biết khi bạn đang tự lừa dối bản thân mình. Tuy nhiên, lá bài cũng có thể ám chỉ con người bạn, nói cách khác, bạn cần bắt đầu trở thành một nhà lãnh đạo và kiểm soát cuộc sống của bản thân, nếu không kẻ khác sẽ làm điều đó thay bạn. Bạn có thích không khi người khác đứng lên ra lệnh cho cuộc sống của mình? Không? Vậy hãy kiểm soát nó hoặc người khác sẽ làm thay bạn.",
+        "daycard": "Today, make a to-do list and get to it. No excuses. No distractions. You can get a lot of meaningful work done today, but only if you take responsibility for yourself."
+      },
+      "meta": {
+        "symbols": [
+          "crown",
+          "ankh",
+          "armor",
+          "throne",
+          "ram",
+          "sphere",
+          "mountain"
+        ],
+        "zodiac": [
+          "aries"
+        ],
+        "colors": [
+          "red"
+        ]
+      }
+    },
+    {
+      "id": "tarot_05",
+      "xmlId": 5,
+      "number": 5,
+      "title": "The Pope",
+      "image": "tarot_05.png",
+      "arcana": "major",
+      "suit": null,
+      "element": "earth",
+      "keywords": {
+        "upright": "Tục lệ, quy ước. Truyền thống.",
+        "reversed": "Giáo điều. Nổi loạn, chống đối."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "The Hierophant nói về những tục lệ và truyền thống. Cấu trúc của xã hội được thiết kế để duy trì hiện trạng. The Hierophant thường gợi nhớ về các tổ chức tôn giáo hoặc học thuật, nhưng nó vượt xa những điều đó, vì nó còn bao gồm cả những chuẩn mực văn hóa và xã hội cơ bản. Chủ yếu nó đề cập tới tất cả các hủ tục trong xã hội, những thứ phong tục khiến con người ta bị kiểm soát, kìm kẹp. Giống như có người ra lệnh cho mọi thứ phải nên như thế nào. Sẽ có những khoảng thời gian bạn chống lại những thứ phong tục cũ kỹ, làm việc bạn muốn, thậm chí là nổi loạn. Nhưng đôi khi, tuân theo các quy tắc, sử dụng những kiến thức truyền thống, đi theo dòng chảy lại giúp mọi chuyện vận hành trơn tru hơn. Vì vậy, đây là thời điểm bạn chỉ nên hành động có chừng mực để tránh tạo sóng gió. Bạn luôn có thể bày tỏ quan điểm của bản thân sau này.",
+        "daycard": "Today is a day for learning. Ask yourself, \"What one thing could I learn that would improve my life now?\". Once you've decided your subject, hit the books. Go to the recognized experts and pay close attention to their words. Once you've absorbed the traditional teachings on this subject, you can begin to innovate, but for now be a willing and cooperative student."
+      },
+      "meta": {
+        "symbols": [
+          "crown",
+          "pillar",
+          "throne",
+          "cross",
+          "key",
+          "staff"
+        ],
+        "zodiac": [
+          "taurus"
+        ],
+        "colors": [
+          "red",
+          "yellow",
+          "grey"
+        ]
+      }
+    },
+    {
+      "id": "tarot_06",
+      "xmlId": 6,
+      "number": 6,
+      "title": "The Lovers",
+      "image": "tarot_06.png",
+      "arcana": "major",
+      "suit": null,
+      "element": "air",
+      "keywords": {
+        "upright": "Đam mê. Lãng mạn.",
+        "reversed": "Tình cảm không được đáp lại. Sự do dự."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "The Lovers là một trong những lá bài thường được yêu thích nhất, bởi hầu hết mọi người bằng một lý do nào đó mong muốn sự lãng mạn như truyện cổ tích hơn bất cứ điều gì khác. Chẳng ai bận tâm về việc làm sao để phát triển bản thân trở thành con người xứng đáng với những gì họ muốn. Hầu hết mọi người đều lười biếng và chỉ mong duyên phận thả một người hoàn hảo vào vòng xoáy cuộc sống của họ. The Lovers không phải nói về việc ai đó trao cho bạn một cục vàng. Đó là cơ hội để gặp gỡ, mở rộng mối quan hệ, là tiềm năng của một mối quan hệ. Vì vậy hãy tận dụng cơ hội và tránh bỏ lỡ bằng cách ngưng sự vô trách nhiệm trong mối quan hệ. Cải thiện bản thân, tôn trọng chính mình. Hai điều đó sẽ giúp bạn tìm được người mà bạn muốn. Đừng lười biếng!",
+        "daycard": "When making choices today take a long-term, heart-centred perspective. Put the feelings and well being of yourself and your loved ones first. A choice made purely from logic, that goes against what feels good or right, is not the right choice today."
+      },
+      "meta": {
+        "symbols": [
+          "sun",
+          "angel",
+          "flame",
+          "snake",
+          "nudity",
+          "mountain",
+          "cloud"
+        ],
+        "zodiac": [
+          "gemini"
+        ],
+        "colors": [
+          "beige",
+          "yellow"
+        ]
+      }
+    },
+    {
+      "id": "tarot_07",
+      "xmlId": 7,
+      "number": 7,
+      "title": "The Chariot",
+      "image": "tarot_07.png",
+      "arcana": "major",
+      "suit": null,
+      "element": "water",
+      "keywords": {
+        "upright": "Chiến thắng. Sức mạnh ý chí.",
+        "reversed": "Không tự tin. Đình trệ."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "The Chariot là biểu trưng cho chiến thắng và sức mạnh ý chí. Điều đó có nghĩa là chiến thắng của bạn được mang lại bởi vì bạn nắm quyền kiểm soát tình hình và điều chỉnh nó theo ý muốn. Vì vậy, trong những tình huống bạn gặp, mỗi bước đi của bạn cần phải được điều khiển như một chiếc xe hơi. Vị trí của bạn là ngồi sau tay lái và điều khiển chiếc xe theo ý muốn của mình. Nó có thể đi nhanh hay chậm như bạn muốn. Một điều tốt, đó là giống như chiếc xe hơi thông thường, nó có thể chở theo ai đó. Vì vậy, về bản chất, chiến thắng của bạn có thể mang lại lợi ích cho rất nhiều người khác. Lá bài lưu tâm về sự chắc chắn thành công. Tuy nhiên, có một điều mà bạn không thể chấp nhận, đó là để hoàn cảnh ra lệnh cho bạn. Đừng để chiếc xe điều khiển bạn. Đừng sợ bất kỳ điều gì đang trải qua. Giống như lái xe, chiếc xe hoàn toàn nằm dưới quyền kiểm soát của bạn. Nó sẽ vẫn xảy ra theo cùng một cách cho dù bạn tự tin hay sợ hãi. Nhưng nếu bạn lo lắng, bạn sẽ mắc sai lầm. Và đó không phải là lỗi của chiếc xe, đó là lỗi của bạn. Vậy nên, hãy kiểm soát nó!",
+        "daycard": "You can accomplish a great deal today, but discipline is key. Stay focused on your goals. Don't let distractions interfere. You have the skills and resources to achieve what you want, but not without effort."
+      },
+      "meta": {
+        "symbols": [
+          "armor",
+          "moon",
+          "crown",
+          "laurel",
+          "staff",
+          "sphinx",
+          "star",
+          "river",
+          "castle"
+        ],
+        "zodiac": [
+          "cancer"
+        ],
+        "colors": [
+          "yellow",
+          "blue"
+        ]
+      }
+    },
+    {
+      "id": "tarot_08",
+      "xmlId": 8,
+      "number": 8,
+      "title": "Fortitude",
+      "image": "tarot_08.png",
+      "arcana": "major",
+      "suit": null,
+      "element": "fire",
+      "keywords": {
+        "upright": "Nhẫn nại, duy trì, kéo dài. Lòng trắc ẩn.",
+        "reversed": "Mất cân bằng năng lượng. Bất lực."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "Fortitude mô tả hình ảnh một người phụ nữ được nhận một hình xăm có chữ \"Nil desperandum\", \"Không bao giờ tuyệt vọng\" trong tiếng Latin. Đó là nguồn sức mạnh từ bên trong, và lá bài thường xuất hiện trong thời gian cảm xúc biến động hoặc hỗn loạn. Nó thể hiện sự kiên trì khi đối mặt với nghịch cảnh. Hãy nghĩ về hình xăm ấy, nó không đau đớn như những vết thương lớn, nhưng để có nó, bạn sẽ phải ngồi chịu đựng cho đến khi hoàn thành. Nhưng điều quan trọng mà bạn cần nhớ, đó là nó không kéo dài mãi mãi, và chỉ cần vượt qua quãng thời gian đó, bạn sẽ thấy được những điều tuyệt vời đang chờ đợi mình. Với một hình xăm, điều này thật dễ thấy. Nhưng trong cuộc sống, điều này sẽ khó khăn hơn, nhưng không bao giờ là tuyệt vọng. Thay vì nghĩ về việc xăm hình, hãy nghĩ về những khoảng thời gian rắc rối mà bạn đã từng gặp phải, và lần này cũng sẽ như vậy, sẽ vượt qua. Cuộc sống sẽ không cho thứ mà bạn không thể kiểm soát, vậy nên việc vượt lên việc vươn lên đỉnh cao nhờ những trải nghiệm đau khổ giúp nâng cao bản chất của chúng ta và mọi chuyện sẽ dễ dàng hơn vào lần tới. Tất nhiên là với điều kiện bạn không quyên những trải nghiệm trước đó. Vì vậy, đừng tuyệt vọng. Bạn đã vượt qua được nhiều thứ, bạn sẽ làm được một lần nữa.",
+        "daycard": "Your greatest strength is in being vulnerable today. Let your defences down. Stop hiding, especially from yourself. With a sense of unconditional self-love and compassion towards your self, feel your feelings completely and honestly."
+      },
+      "meta": {
+        "symbols": [
+          "lion",
+          "infinity",
+          "flowers"
+        ],
+        "zodiac": [
+          "leo"
+        ],
+        "colors": [
+          "yellow",
+          "orange",
+          "green",
+          "white"
+        ]
+      }
+    },
+    {
+      "id": "tarot_09",
+      "xmlId": 9,
+      "number": 9,
+      "title": "The Hermit",
+      "image": "tarot_09.png",
+      "arcana": "major",
+      "suit": null,
+      "element": "earth",
+      "keywords": {
+        "upright": "Cô độc. Tự khám phá.",
+        "reversed": "Chống lại xã hội. Tự khiến mình dốt nát."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "The Hermit diễn tả một ông già với bộ râu và tẩu thuốc. Nhìn ông ấy khá tuyệt. Danh tính của ông ta được ẩn giấu. Ông ta là biểu tượng của sự cô độc và tự khám phá. Không ai biết nhiều về ông ta vì ông ấy giữ nó cho riêng mình. Một số người có thể nghĩ rằng ông ta là một kẻ ngốc, nhưng đó chỉ là vì họ chưa nói chuyện với ông ấy. Đây là một lá bài thích hợp cho một người đang phải vật lộn với rất nhiều câu hỏi.Tìm hiểu bản thân! Con người có một khả năng độc đáo, đó là không hiểu gì về chính bản thân mình. Vì vậy, lá bài như một lời nhắc nhở rằng bạn cần phải suy nghĩ thêm về bản thân mình. Điều gì mà bản thân bạn không dám đối diện, không dám thừa nhận? Bây giờ là thời điểm thích hợp để bạn tìm ra nó, và bạn sẽ vượt qua nó. Tìm ra sai sót của mình, thừa nhận chúng, và vượt qua. Ngoài ra, điểm mạnh của bạn là gì? Hãy tận dụng chúng. The Hermit cũng có thể là một ông già khó tính không thích mọi người xung quanh, vì vậy ông ấy cô độc. Vạn sự khởi đầu nan, nhưng với sự khao khát tìm được câu trả lời, bạn sẽ vượt qua. Tìm kiếm câu trả lời chính bên trong bạn, bạn sẽ thấy rằng bạn biết nhiều hơn bạn nghĩ.",
+        "daycard": "Solitude is your friend today. Make sure you get plenty of alone time. Get to know yourself. What you learn will help you in more ways than you know."
+      },
+      "meta": {
+        "symbols": [
+          "mountain",
+          "staff",
+          "ice",
+          "lamp"
+        ],
+        "zodiac": [
+          "virgo"
+        ],
+        "colors": [
+          "grey",
+          "blue",
+          "white"
+        ]
+      }
+    },
+    {
+      "id": "tarot_10",
+      "xmlId": 10,
+      "number": 10,
+      "title": "Wheel of Fortune",
+      "image": "tarot_10.png",
+      "arcana": "major",
+      "suit": null,
+      "element": "fire",
+      "keywords": {
+        "upright": "May mắn. Định mệnh.",
+        "reversed": "Trì trệ. Vận xui."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "The Wheel of Fortune luôn là một lá bài khó khăn. Nó ngụ ý tới những điều như may mắn, định mệnh. Nó có thể giúp bạn một tay trong giải quyết các vấn đề, hoặc đưa tới cho bạn những điều tệ hại. Chắc chắn rồi, cuộc sống đi lên và đi xuống, số phận xoay vòng, nhưng đây là thời gian tốt nhất để làm những điều bạn muốn. Tại sao ư? Vì nếu bạn đang chờ đợi một điều kiện thích hợp, bạn sẽ KHÔNG BAO GIỜ làm điều đó. Sẽ là không bao giờ, bởi vận may chỉ ủng hộ sự táo bạo. Làm đi! Tạo nên số phận của riêng bạn. Không có cái gì gọi là ý tưởng tồi, chỉ có cách thực hiện kém cỏi. Bạn cần bằng chứng? Hãy nhìn vào đống rác trên Internet, có một số thứ thực sự rất ngớ ngẩn, nhưng lại được phổ biến rộng rãi. Nếu ai đó yêu cầu bạn làm những thứ ngớ ngẩn, bạn sẽ không làm nó. Nhưng nhìn xem, bây giờ có hơn 7 tỷ người trên thế giới và hầu hết họ đang kết nối trực tuyến. Một số người ở ngoài kia sẽ sẵn sàng mua những gì bạn đang làm hoặc hào hứng với ý tưởng của bạn. Vì vậy, đừng chờ đợi thời cơ hay sự may mắn. May mắn không liên quan gì đến vận mệnh. Hãy tạo ra số phận riêng của bạn. Tất cả chúng ta đều có những thăng trầm, nhưng không phải ai cũng dám theo đuổi ước mơ của mình.",
+        "daycard": "You may feel a nudge to do something different today. Follow that feeling.  By expanding your world in new ways, you allow the universe to bestow new blessings upon you."
+      },
+      "meta": {
+        "symbols": [
+          "angel",
+          "sphinx",
+          "anubis",
+          "bull",
+          "lion",
+          "eagle",
+          "snake",
+          "sword",
+          "cloud",
+          "circle"
+        ],
+        "planet": [
+          "jupiter"
+        ],
+        "colors": [
+          "orange",
+          "red",
+          "yellow"
+        ]
+      }
+    },
+    {
+      "id": "tarot_11",
+      "xmlId": 11,
+      "number": 11,
+      "title": "Justice",
+      "image": "tarot_11.png",
+      "arcana": "major",
+      "suit": null,
+      "element": "air",
+      "keywords": {
+        "upright": "Trách nhiệm. Quả quyết.",
+        "reversed": "Trái với đạo lý. Phi lý, vô lý."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "Justice là năng lực cân nhắc các vấn đề một cách công bằng, với lý trí và sự hiểu biết. Điều này cũng sẽ ảnh hưởng tới cả quyền lợi của người khác. Bởi vậy bạn nên biết khi nào vấn đề trở nên không hợp lý để điều chỉnh. Công bằng với người khác, nhưng cũng chính là công bằng với bản thân mình. Điều này có nghĩa bạn phải xem xét, cân nhắc tất cả các ưu điểm, nhược điểm, quan sát vấn đề từ tất cả các góc độ, những bằng chứng, và hơn hết, đừng vội vã phán xét. Bởi vì đưa ra một quyết định hợp lý cũng chính là sự công bằng cho bạn. Lá bài cũng gợi ý rằng bạn sẽ nhận được những gì xứng đáng, dù tốt hay xấu. Nói cách khác, gieo gì gặt đó. Phải lưu ý rằng, Justice không đại diện cho hình phạt, mặc dù hình phạt thường là kết quả của công lý. Justice đối xử công bằng với tất cả mọi người, không có sự thiên vị, không có sự ngoại lệ. Giống như luật nhân quả, nó không xem xét vấn đề thông qua những gì nó thấy, mà nó xem xét mọi thứ một cách công bằng.",
+        "daycard": "Be extra careful with the little details today. Mistakes and bad choices could come back to haunt you. At the same time, the good work you put in will pay off."
+      },
+      "meta": {
+        "symbols": [
+          "crown",
+          "pillar",
+          "bench",
+          "sword",
+          "scale",
+          "veil"
+        ],
+        "zodiac": [
+          "libra"
+        ],
+        "colors": [
+          "red",
+          "yellow",
+          "purple"
+        ]
+      }
+    },
+    {
+      "id": "tarot_12",
+      "xmlId": 12,
+      "number": 12,
+      "title": "The Hanged Man",
+      "image": "tarot_12.png",
+      "arcana": "major",
+      "suit": null,
+      "element": "water",
+      "keywords": {
+        "upright": "Tạm dừng. Đảo ngược.",
+        "reversed": "Không có góc nhìn. Phản ứng, tác động trái chiều."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "The Hanged Man nói về việc nhìn nhận mọi thứ dựa trên các góc nhìn khác nhau. Lùi lại một bước, trời cao biển rộng, giữ bản thân lại, kiên trì và quan sát. Đừng để mất bình tĩnh. Các từ khóa của lá bài là tạm dừng và sự nghịch đảo. Lá bài mô tả hình ảnh một vận động viên đang giữ mình ở một tư thế khó trong bộ môn thể dục dụng cụ: \"The inverted cross\". Thật khó để làm được điều đó, nhưng anh ta sẽ được điểm cao hơn nếu cố gắng giữ như vậy thật lâu, thậm chí còn được cao hơn nữa nếu giữ ở tư thế đó mà không bị run hay lay động. Hãy nhớ rằng, quan điểm của chúng ta về thế giới này bị giới hạn ở những gì chúng ta đã trải nghiệm. Hãy tưởng tượng việc bạn ở trong một căn phòng tối với một chiếc đèn pin và bạn bắt đầu khám phá căn phong đó. Mọi thứ bạn biết chỉ là những gì bạn thấy. Hãy tưởng tượng một người nào đó cũng ở trong căn phòng, cũng đi khám phá giống như bạn, căn phòng mà họ biết sẽ khác căn phòng của bạn. Bởi vậy, thế giới của họ sẽ khác. Một số điều họ sẽ thấy giống như bạn, một số điều khác, thậm chí chiếc đèn pin của họ có thể chiếu sáng rộng hơn bạn, cũng có nghĩa là bạn sẽ mất nhiều thời gian hơn để thấy được điều mà họ đã thấy. Một số người không bao giờ cố gắng mở rộng thế giới của họ. Có một câu nói: \"Con cá nghĩ rằng nó biết điều gì tốt nhất cho con quạ\". Điều đó nhắc nhở bạn rằng những gì trong thế giới của bạn có thể không lý tưởng trong thế giới của người khác, hoặc thậm chí không lý tưởng với chính bạn, bởi chính những gì bạn thấy cũng là một sự giới hạn. The Hanged Man nói về việc lật ngược lại góc nhìn của bạn. Bạn sẽ thấy mọi thứ như trong một Ma trận. Vì sao phải làm vậy? Bạn hãy tự hỏi mình: \"Làm thế nào tôi có thể biết mình sai nếu không ai nói với tôi\". Còn cách nào tốt hơn việc tự nhìn nhận chính mình ở một góc nhìn khác.",
+        "daycard": "You may feel frustrated that things aren't moving as quickly as you'd like today. Be patient; stop trying to force things to happen. Take this time of waiting as an opportunity to practice being present with yourself. You may find that when you let go of your expectations that things turn out differently, and even better, than you'd hoped."
+      },
+      "meta": {
+        "symbols": [
+          "cross",
+          "leaves"
+        ],
+        "planet": [
+          "neptune"
+        ],
+        "colors": [
+          "grey",
+          "blue",
+          "red"
+        ]
+      }
+    },
+    {
+      "id": "tarot_13",
+      "xmlId": 13,
+      "number": 13,
+      "title": "Death",
+      "image": "tarot_13.png",
+      "arcana": "major",
+      "suit": null,
+      "element": "water",
+      "keywords": {
+        "upright": "Tái sinh. Thay đổi.",
+        "reversed": "Rằng buộc. Không có hồi kết."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "Death nói về sự thay đổi của con người. Cải thiện bản thân mỗi ngày. Về bản chất, nó biểu thị cái chết của con người cũ của bạn. Hãy nhớ rằng nếu bạn tiếp tục làm những điều giống nhau, bạn sẽ chỉ nhận được những kết quả giống nhau. Bạn phải cải thiện một cái gì đó, tinh chỉnh cái gì đó. Và điều này không chỉ áp dụng cho công việc của bạn, hơn hết, nó được áp dụng cho chính bản thân bạn. Trên thực tế, có nhiều người sống cả cuộc đời của họ mà không bao giờ cố gắng cải thiện bản thân. Họ từ chối hoàn toàn sự thay đổi. Chúng ta có thể sử dụng một mối quan hệ làm ví dụ. Hãy tưởng tượng một người luôn nói rằng: \"Nếu ai đó yêu tôi, họ nên yêu vì chính con người của tôi\". Điều đó đúng, nhưng chỉ một phần, và đó cũng là một loại ích kỷ. Họ sẽ chỉ biết chờ đợi và chờ đợi cho đến khi ai đó chọn họ. Vì vậy, kế hoạch tối ưu nhất trong hoàn cảnh đó là cải thiện bản thân về mọi mặt: tập thể dục, ăn mặc đẹp, trở nên thú vị hơn khi trò chuyện, cải thiện lòng tự trọng,... Ý tưởng ở đây là mang cho người khác con người tốt nhất mà bạn có thể, và hơn thế nữa là mang cho chính bạn một bản thân tốt nhất. Nó cũng giúp bạn tăng thêm các lựa chọn trong cuộc sống. Vậy làm thế nào để khái niệm về sự cải thiện đó có thể áp dụng được cho các vấn đề khác trong cuộc sống? Bạn có thể làm gì để cải thiện bản thân mình?",
+        "daycard": "Something new wants to emerge in your life, but for that to happen you first must release that which has run its course. Today, take time to seek closure -- say goodbye to a relationship, habit, or attitude that no longer serves you. Though this ending may be painful, know that this is a necessary and valuable step in your personal evolution."
+      },
+      "meta": {
+        "symbols": [
+          "crown",
+          "horse",
+          "sun",
+          "boat",
+          "armor",
+          "rose",
+          "tower",
+          "flag"
+        ],
+        "zodiac": [
+          "scorpio"
+        ],
+        "colors": [
+          "black",
+          "white",
+          "yellow"
+        ]
+      }
+    },
+    {
+      "id": "tarot_14",
+      "xmlId": 14,
+      "number": 14,
+      "title": "Temperance",
+      "image": "tarot_14.png",
+      "arcana": "major",
+      "suit": null,
+      "element": "fire",
+      "keywords": {
+        "upright": "Cân bằng. Kiềm chế, kiên nhẫn.",
+        "reversed": "Không nhượng bộ. Mất cân bằng."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "Temperance là thứ bạn cần phải có. Điều này hoàn toàn diễn ra trong nội tâm của bạn, bởi trong đó, bạn có toàn quyền kiểm soát. Nó cho phép bạn xử lý mọi thứ một cách khéo léo. Các từ khóa của lá bài là sự cân bằng và kiềm chế. Bạn có thể đã tìm được một sự cân bằng giữa công việc và vui chơi, giữa việc đi và ở. Trong mọi thứ đều có hai thái cực: mặt phải và trái. Nhưng ở chính giữa hai thái cực, đó là một nơi an toàn. Để làm được điều đó, bạn cần phải sử dụng nghệ thuật tự kiểm soát bản thân. Hãy hành động có chừng mực. Kiềm chế bản thân khỏi sự bộc phát cảm xúc dưới mọi hình thức. Điều chỉnh bản thân để tránh sự lệch lạc, tránh việc khiến bản thân rơi vào trạng thái do dự. Trở nên cân bằng. Đó là một trong bốn đức tính quan trọng nhất của con người. Bởi người ta tin rằng không có ai có thể giữ được các đức tốt của mình khi đối mặt với việc mất kiểm soát bản thân, đặc biệt khi đức tính đó trái ngược với mong muốn của họ. Tất cả các tật xấu đều sẽ được khắc phục bởi Temperance. Tự kiểm soát bản thân là cách duy nhất giữ cho con quỷ bên của bạn nằm trong tầm kiểm soát. Một thành phần khác của việc kiểm soát bản thân, đó là sự kiên nhẫn.",
+        "daycard": "In all you do today, seek balance. If you are trying something new, you will have the best success if you are moderate in your approach. Do it a little, and then step back to see how it feels. This is how you can make long-lasting, sustainable changes to your relationships, attitude, or behaviour -- little by little."
+      },
+      "meta": {
+        "symbols": [
+          "cup",
+          "path",
+          "mountain",
+          "pool",
+          "sun",
+          "angel",
+          "iris",
+          "triangle"
+        ],
+        "zodiac": [
+          "sagittarius"
+        ],
+        "colors": [
+          "white",
+          "pink",
+          "yellow",
+          "green",
+          "blue"
+        ]
+      }
+    },
+    {
+      "id": "tarot_15",
+      "xmlId": 15,
+      "number": 15,
+      "title": "The Devil",
+      "image": "tarot_15.png",
+      "arcana": "major",
+      "suit": null,
+      "element": "earth",
+      "keywords": {
+        "upright": "Sự trói buộc. Sự ám ảnh.",
+        "reversed": "Sự đầu thai. Đột phá."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "The Devil thể hiện sự ám ảnh hoặc sự giam cầm bản thân bởi thứ gì đó. Nó có thể là bất cứ thứ gì. Những thứ thường được thấy là ma túy, rượu, tình dục, cờ bạc,... Nhưng nó cũng có thể là bất cứ thứ gì khiến bạn bị nhấn chìm và kiểm soát bạn. Nó có thể là một người nào đó không? Hay là một hoàn cảnh nào đó? Điều gì đang phá hủy bạn? Điều gì khiến bạn bị ám ảnh, chiếm lấy thời gian, sức lực, suy nghĩ của bạn? Nên nhớ rằng con quỷ không phải một thứ vật thể bên ngoài, nó nằm ở bên trong bạn. Nó chỉ có thể kiểm soát bạn khi bạn cho phép điều đó. Nó là con quỷ nội tâm, và tin tốt là bạn có thể tiêu diệt nó bởi vì chính bạn đã tạo ra nó. Bạn có sức mạnh để chống lại nó, mặc dù nó sẽ cố thuyết phục rằng bạn không thể. Nó rất hấp dẫn, nó là dục vọng của bạn, nó là một sự tượng hình, bởi vậy không cần đến một thầy trừ quỷ. Vậy, bạn đã mất kiểm soát điều gì?",
+        "daycard": "Pay attention to what you feel resentful towards or burdened by today. Whatever you are feeling weighed down by, remember, it is something you chose, and also something you can unchoose. Assess whether you want to remain committed to that which you have tied yourself to. It may not seem like it, but you do have a choice."
+      },
+      "meta": {
+        "symbols": [
+          "star",
+          "flame",
+          "grapes",
+          "chain"
+        ],
+        "zodiac": [
+          "capricorn"
+        ],
+        "colors": [
+          "black",
+          "beige"
+        ]
+      }
+    },
+    {
+      "id": "tarot_16",
+      "xmlId": 16,
+      "number": 16,
+      "title": "The Tower",
+      "image": "tarot_16.png",
+      "arcana": "major",
+      "suit": null,
+      "element": "fire",
+      "keywords": {
+        "upright": "Biến cố. Sự thay đổi đột ngột.",
+        "reversed": "Sự cảnh báo. Bị căng thẳng."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "The Tower là lá bài đáng sợ nhất đối với một số người - chính xác là hầu hết mọi người. Bởi lẽ hầu hết mọi người ghét thay đổi. Họ sợ nó. Bởi vì sự thay đổi không hề thoải mái chút nào. Mọi người không muốn phải sắp xếp lại thứ gì đó, làm theo kế hoạch B hay thậm chí phải lên kế hoạch B nếu họ không có. Lá bài mô tả một khu chung cư khổng lồ, và tầng trên cùng của tòa nhà đang chìm trong ngọn lửa. Các từ khóa của lá bài là biến cố và sự thay đổi đột ngột. Đó là một biến cố, một khó khăn, và nó đến một cách thực sự rất bất ngờ. Vì vậy, một điều gì đó xảy ra đột ngột sẽ khiến bạn buộc phải thay đổi. Điều này là tốt hay xấu tùy thuộc vào bạn. Nó có thể là một nỗi đau, hoặc là một cơ hội. Bởi lẽ \"Một người bi quan sẽ nhìn thấy khó khăn trong cơ hội, một người lạc quan nhìn thấy cơ hội trong khó khăn.\" - Winston Churchill. Một điều nữa bạn cần biết, đó là sự tiến bộ sẽ không bao giờ xảy ra nếu không có sự thay đổi. Nếu mọi thứ không thay đổi, chúng ta sẽ tiếp tục như cũ, mọi người đều thoải mái. Đúng! Họ thà chấp nhận giữ những vụn vỡ sót lại còn hơn phải chịu đựng sự khó chịu để thay đổi, kể cả khi đó là một cơ hội tốt hơn. Vậy bạn chọn điều gì? Bạn có sẵn sàng nắm bắt cơ hội của sự thay đổi và tìm cách để khiến mọi thứ tốt hơn?",
+        "daycard": "Unexpected news or an event may shake your world today. You may find yourself questioning what you thought you knew. You may feel vulnerable, as if your weaknesses are on display for all the world to see. Try to see this as an opportunity. Though it may be uncomfortable, you are gaining new and valuable awareness about yourself that you can use to grow and get stronger."
+      },
+      "meta": {
+        "symbols": [
+          "crown",
+          "mountain",
+          "tower",
+          "flame",
+          "lightning",
+          "yod",
+          "cloud"
+        ],
+        "planet": [
+          "mars"
+        ],
+        "colors": [
+          "black",
+          "yellow",
+          "red",
+          "grey"
+        ]
+      }
+    },
+    {
+      "id": "tarot_17",
+      "xmlId": 17,
+      "number": 17,
+      "title": "The Star",
+      "image": "tarot_17.png",
+      "arcana": "major",
+      "suit": null,
+      "element": "air",
+      "keywords": {
+        "upright": "Hy vọng. Thành công.",
+        "reversed": "Sự nghi ngờ từ trong thâm tâm. Sự khoe khoang."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "The Star, nó mô tả hình ảnh một người phụ nữ thoát y. Trong lá bài, đó là hình ảnh một đôi giày của vũ nữ cùng mới quả cầu sáng trên sàn nhảy. Lá bài được vẽ như vậy bởi trong đêm tối, vũ nữ thoát y là người được chú ý nhiều nhất, là ngôi sao của sàn nhảy này. Lá bài The Star như một lời nhắc nhở rằng hãy luôn luôn có hi vọng. Những ngôi sao luôn ở đó, dù bạn có thấy chúng hay không. Bạn có thể ước nguyện với chúng. Bởi lẽ, nó có một ánh sáng rực rỡ trong bóng tối. Và tất nhiên chúng ta cũng không thấy những ngôi sao khi trời nhiều mây. Giống như vậy, khi cuộc sống khắc nghiệt, chúng ta không thể nhận ra mặt tích cực của vấn đề. Bạn cần nhìn vào mặt sáng, hoặc nhìn vào ánh sáng ở phía trước để tiếp tục tiến lên. Bởi lẽ, ánh sáng ở đó, nó luôn ở đó. Bạn chỉ cần dừng việc quá tập trung vào bóng tối vô tận.",
+        "daycard": "Today is a new day, and a new opportunity for joy! Find ways to refresh your environment and yourself. Have a long and lovely bath, tidy up your room, de-clutter, practice forgiveness. Make space for wonderful new things in your life."
+      },
+      "meta": {
+        "symbols": [
+          "cup",
+          "star",
+          "pool",
+          "garden",
+          "mountain",
+          "nudity",
+          "bird"
+        ],
+        "zodiac": [
+          "aquarius"
+        ],
+        "colors": [
+          "beige",
+          "yellow",
+          "green",
+          "blue"
+        ]
+      }
+    },
+    {
+      "id": "tarot_18",
+      "xmlId": 18,
+      "number": 18,
+      "title": "The Moon",
+      "image": "tarot_18.png",
+      "arcana": "major",
+      "suit": null,
+      "element": "water",
+      "keywords": {
+        "upright": "Ảo ảnh, ảo tưởng. Sự sợ hãi.",
+        "reversed": "Tự lừa dối. Sợ đến cứng người."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "The Moon đại diện cho sự ảo tưởng và sự sợ hãi. So với mặt trời hay các vì sao, mặt trăng khá bí ẩn. Bởi nó không tạo ra ánh sáng của chính nó, nó chỉ như một tấm gương phản chiếu lại ánh sáng của mặt trời, vì vậy, ánh trăng có một sự thanh tao, cũng như nó cho thấy một khía cạnh khác của sự vật. Dưới ánh trăng, nó giống như thế giới trong giấc mơ, một thế giới khác. Đó là lý do chúng ta thấy mọi sự ảo giác và mơ mộng. Nhìn mọi thứ dưới ánh trăng đêm mang đến cho họ một cái nhìn khác về vạn vật, thậm chí có thể mang đến sự sợ hãi. Vậy nên, hãy nhớ rằng, trong khoảng thời gian này, mọi thứ không giống như những gì bạn đang thấy, đó chỉ là hình ảnh được phản chiếu bên trong một thứ ánh sáng kỳ dị. Không có gì đáng sợ cả. Hãy chú tâm đến những giấc mơ và trực giác của bạn, bởi vì nó có thể đang thúc giục bạn nhận ra một thực tế. Sau cùng, lá bài chỉ là một lời nhắc nhở rằng thực tế không giống như những gì mà bạn đang thấy.",
+        "daycard": "Today, rather than reacting to the events that occur, take time to reflect. If someone or something upsets you, consider why you feel so strongly about the matter. Does it remind you of something in your past? Though it may be scary or painful to look so closely at your hidden motivations, doing so will give you valuable knowledge about yourself."
+      },
+      "meta": {
+        "symbols": [
+          "dog",
+          "wolf",
+          "path",
+          "mountain",
+          "moon",
+          "pool",
+          "crayfish",
+          "yod",
+          "tower"
+        ],
+        "zodiac": [
+          "pisces"
+        ],
+        "colors": [
+          "blue",
+          "yellow",
+          "green",
+          "purple"
+        ]
+      }
+    },
+    {
+      "id": "tarot_19",
+      "xmlId": 19,
+      "number": 19,
+      "title": "The Sun",
+      "image": "tarot_19.png",
+      "arcana": "major",
+      "suit": null,
+      "element": "fire",
+      "keywords": {
+        "upright": "Niềm vui. Giác ngộ.",
+        "reversed": "Kiệt sức. Nhút nhát, khép mình."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "The Sun nói về niềm vui và sự giác ngộ. Lá bài mô tả hình ảnh một con chó đang chơi với một con mèo dưới một mặt trời to lớn. Nó thường thể hiện một khoảng thời gian ấm áp và thoải mái, giống như một ngày hè vui vẻ. Nhưng hơn thế nữa, nó tượng trưng cho luồng ánh sáng rực rỡ chiếu thẳng vào bóng tối, loại bỏ đi sự nhầm tưởng, chỉ cho chúng ta con đường rõ ràng trước mắt. Lá bài xuất hiện sau The Moon và The Star. The Moon nói về thứ ánh sáng kỳ dị và bí ẩn. Ngôi sao nói về thứ ánh sáng hy vọng và ước nguyện. Mặt trời là thứ sáng nhất trong số đó, vì vậy khi nó chiếu sáng mọi thứ, bạn sẽ có mọi câu trả lời cho những thứ mà bạn đang tìm kiếm. Nhưng bạn phải đón nhận với bất cứ điều gì mà bạn tìm thấy. Nói cách khác, nó sẽ thắp sáng con đường, nhưng bạn phải thực hiện cuộc hành trình. Vì vậy, hãy chú ý tới những gì đang được chiếu sáng trước mắt bạn.",
+        "daycard": "Today is a day for feeling good, having fun, and being happy. Think about what activities make you feel the most content and fulfilled, and do that. Maybe it's reading a book in a sunny spot, spending time with a dear friend, creating art. It might be helpful to think back to what you loved doing as a child. Have a wonderful day!"
+      },
+      "meta": {
+        "symbols": [
+          "horse",
+          "sun",
+          "sunflower",
+          "wall",
+          "child",
+          "nudity"
+        ],
+        "planet": [
+          "sun"
+        ],
+        "colors": [
+          "yellow",
+          "orange",
+          "beige",
+          "white"
+        ]
+      }
+    },
+    {
+      "id": "tarot_20",
+      "xmlId": 20,
+      "number": 20,
+      "title": "Prudence",
+      "image": "tarot_20.png",
+      "arcana": "major",
+      "suit": null,
+      "element": "fire",
+      "keywords": {
+        "upright": "Sự sáng suốt. Sự công bằng.",
+        "reversed": "Phán xét. Bị cản trở bởi dư luận."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "Prudence(Thận trọng) là năng lực đánh giá hành động và chọn cách hành dộng chính xác vào thời điểm thích hợp. Prudence nói về sự phán đoán một cách hợp lý, suy nghĩ trước khi hành động, hiểu hậu quả của những hành động và biết chúng ảnh hưởng tới người khác như thế nào. Đó là một trong bốn đức tính quan trọng nhất, đòi hỏi bạn phải tạo ra sự hợp lý trong tất cả các vấn đề. Nó nói về việc đưa ra quyết định tốt nhất và cũng không sợ phải đưa ra quyết định. Cân nhắc thực tại và các lựa chọn, từ đó điều chỉnh để đưa ra một kế hoạch phù hợp. Hãy đặt bản thân vào hoàn cảnh buộc phải đưa ra một quyết định đúng, và hãy thử quyết định một cách không ngoan. Sử dụng kinh nghiệm của bạn cùng với cả những thông tin và kinh nghiệm mới để nâng cao khả năng và kỹ năng của bạn trong tất cả các lĩnh vực. Khi bạn biết càng nhiều, bạn sẽ càng giỏi hơn trong việc đánh giá và đưa ra quyết định.",
+        "daycard": "Today look at the big picture of your life. Where are you at in your life now? What are the big lessons you've been learning? What are you grateful for? What are you tired of?\nBy taking time to check-in with yourself now, you can calm your mind and spirit. When you are calm, your inner voice can be heard more clearly. So check-in, calm your spirit, and notice the wise guidance of your soul."
+      },
+      "meta": {
+        "symbols": [
+          "angel",
+          "flag",
+          "cloud",
+          "mountain",
+          "tomb",
+          "nudity",
+          "trumpet"
+        ],
+        "planet": [
+          "pluto"
+        ],
+        "colors": [
+          "blue",
+          "grey"
+        ]
+      }
+    },
+    {
+      "id": "tarot_21",
+      "xmlId": 21,
+      "number": 21,
+      "title": "The World",
+      "image": "tarot_21.png",
+      "arcana": "major",
+      "suit": null,
+      "element": "earth",
+      "keywords": {
+        "upright": "Kết cục của một chuỗi sự việc. Sự thành công.",
+        "reversed": "Chưa hoàn thành. Sự lặp lại."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "The World biểu thị sự hoàn thành một quá trình đang tới gần thông qua một hành trình dài, nơi bạn sẽ học được tất cả những điều cần thiết để tiến về phía trước để đảm đương các công việc khác lớn lao hơn. Đôi khi, nó biểu thị cho chuyến đi, thành quả của sự giáo dưỡng, hoặc chỉ đơn thuần là kết quả của một chuỗi sự kiện. Trong tất cả các khía cạnh, lá bài về cơ bản nói về kết quả của sự trải nghiệm và những kinh nghiệm. Bạn đã trải qua, bạn đã thấy và học được nhiều điều. Bạn biết những điều đó. Bạn đã dành thời gian để mở rộng thế giới của mình và tăng sự trải nghiệm. Bạn có thể sử dụng những kiến thức này để thực hiện, khám phá những điều bạn thực sự muốn. Hầu hết mọi người không dành ra đủ không gian và thời gian cho việc học hỏi những điều họ muốn. Họ nghĩ rằng họ sẽ có được những kiến thức đó ngay sau một vài lần thử. Bạn biết rõ điều đó hơn họ. Có quá nhiều áp lực để có thể có được một câu chuyện cổ tích, một người bạn đời, một công việc phù hợp, hay để dạy dỗ một đứa trẻ. Thế giới nghiệt ngã hơn những gì bạn nghĩ. Bạn biết những gì bản thân muốn, nghĩa là bạn có khả năng để đạt được nó. Nếu bạn không biết bản thân muốn gì, có lẽ bạn nên bắt đầu nghĩ về điều đó. Quyết định, rồi thực hiện nó.",
+        "daycard": "Today, consider how wonderfully complete you are. You are a unique and amazing person. Everything that has happened to you has made you who you are today, even the hard stuff… ESPECIALLY the hard stuff. Find some time today to reflect on your story so far and what an incredible adventure it has been. And then get ready for the next chapter! It is waiting for you."
+      },
+      "meta": {
+        "symbols": [
+          "laurel",
+          "nudity",
+          "wand",
+          "eagle",
+          "bull",
+          "lion",
+          "circle",
+          "angel"
+        ],
+        "planet": [
+          "saturn"
+        ],
+        "colors": [
+          "blue",
+          "beige",
+          "green",
+          "purple"
+        ]
+      }
+    },
+    {
+      "id": "tarot_22",
+      "xmlId": 22,
+      "number": 22,
+      "title": "The Badass",
+      "image": "tarot_22.png",
+      "arcana": "major",
+      "suit": null,
+      "element": null,
+      "keywords": {
+        "upright": "Mọi thứ trơn chu. Tự trị.",
+        "reversed": "Phụ thuộc. Nghèo túng."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "The Badass là một lá bài mở rộng của bộ Darkana vì không có lá bài nào thực sự thể hiện được những gì trong lá bài này. The World có thể nói về những bài học để đạt được trí tuệ tuyệt vời. Nhưng lá bài này là việc tự hiện thực hóa mong muốn của bản thân. Trở thành phiên bản tốt nhất của chính bạn - thứ mà bạn luôn muốn trở thành. Làm mọi thứ theo cách riêng của bạn và tập trung vào chính bản thân mình. Đừng để ý tới những gì lũ Heaters nói về bạn. Hãy thử một lần nhìn cuộc sống của chúng, bạn sẽ thấy. Chọn một người mà bạn ngưỡng mộ, và giờ hãy nghĩ xem người đó sẽ làm gì, nói gì nếu mọi người nói với bạn một điều gì đó. Hoặc làm điều gì đó đối với bạn. Phản ứng của bạn khác với một Badass như thế nào? Liệu Badass trong tâm trí của bạn có để ý những điều nhỏ nhặt kia? Hãy nghĩ xem một con sư tử có bao giờ để ý tiếng ruồi nhặng xung quanh? Không! Nó thậm chí còn chẳng thèm quan tâm tới mấy điều nhỏ nhặt đó. Các từ khóa của lá bài là sự trơn chu và tự trị. Vậy nên, hãy tự trở thành kẻ Badass nhất của chính bạn.",
+        "daycard": "You are Badass today!"
+      }
+    },
+    {
+      "id": "tarot_w01",
+      "xmlId": 23,
+      "number": 1,
+      "title": "Ace of Wands",
+      "image": "tarot_w01.png",
+      "arcana": "minor",
+      "suit": "wands",
+      "element": "fire",
+      "keywords": {
+        "upright": "Đam mê. Sự bùng cháy.",
+        "reversed": "Tẻ nhạt. Mệt mỏi."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "The Ace of Wands miêu tả một chiếc bút lông lớn. Các từ khóa ở đây là niềm đam mê và sự bùng cháy, và nó thường là một lá bài tuyệt vời, đặc biệt khi bạn bắt đầu một dự án mới. Vì vậy, bạn sẽ nhận được sự sáng tạo mà mọi người đều hi vọng có được. Tôi thích gọi nó là sự gieo trồng cảm hứng. Nó giống như phép thuật. Bạn phải chạy theo nó, đừng bỏ lỡ nó hay cố gắng ép buộc bản thân mình làm điều gì mà bạn không có hứng thú. Ví dụ bạn đang có ý tưởng vẽ một bức tranh tuyệt vời, nhưng bạn vẫn phải cố viết hoàn thành một quyển sách. Nếu bạn cố gắng tiếp tục với quyển sách của bạn, trong khi những gì bạn thực sự muốn là vẽ một bức tranh, bạn sẽ thất bại trong cả 2 việc đó. Nếu bạn buộc bản thân làm những gì bạn không muốn, bạn sẽ không làm được gì cả. Hãy chạy theo cảm hứng của bạn. Một số nghiên cứu cho thấy sự thư giãn là yếu tố thúc đẩy sự sáng tạo, trái ngược với việc suy nghĩ quá nhiều hay sự ức chế tâm lý. Hãy thật thư giãn. Uống một chút, hút một điếu thuốc, bạn sẽ thực sự bùng cháy.",
+        "daycard": "Look for inspiration everywhere today! Be ready to write down notes so you don't forget the ideas that pop into your head. Even if something seems \"impossible\" or \"way too big\", write it down. You never know!"
+      },
+      "meta": {
+        "symbols": [
+          "hand",
+          "wand",
+          "yod",
+          "leaves",
+          "cloud",
+          "castle",
+          "mountain"
+        ],
+        "colors": [
+          "white",
+          "brown",
+          "green"
+        ]
+      }
+    },
+    {
+      "id": "tarot_w02",
+      "xmlId": 24,
+      "number": 2,
+      "title": "Two of Wands",
+      "image": "tarot_w02.png",
+      "arcana": "minor",
+      "suit": "wands",
+      "element": "fire",
+      "keywords": {
+        "upright": "Sự táo bạo. Chỉ huy, làm chủ.",
+        "reversed": "Bế tắc, mắc kẹt. Không có sự lựa chọn."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "The 2 of Wands mô tả một bàn tay sử dụng cây đũa gắp lấy thế giới. Đó là một bàn tay tuyệt vời. Các từ khóa của lá bài là sự táo bạo và làm chủ. Nó nói về việc nắm lấy cơ hội, táo bạo, gan dạ và không sợ hãi. Hãy đối mặt với sợ hãi. Dẫn đường tới nỗi sợ đó. Hãy là người tiên phong. Đừng ngại, vì nó là một ẩn số. Mọi người thường sợ những điều họ không hiểu rõ, nhưng nó có thật sự đáng sợ? Bạn có tin vào những điều kia? Còn những người khác đã từng có những bước đi táo bạo thì sao? Họ có làm tốt điều đó? Hãy đi về phía trước. Sợ hãi là sự tưởng tượng. Nguy hiểm là có thật, nhưng sợ hãi chỉ là sản phẩm của trí tưởng tượng. Khi bạn sợ điều gì đó, bạn thậm chí sợ hãi cả những điều chưa xảy ra, điều này khiến chúng trở thành sự hư cấu. Hãy dũng cảm lên. Hãy khiến mình nổi bật. Vận may ủng hộ sự táo bạo. Ai mới là kẻ dám thách thức sự chiến thắng. Không thể đạt được sự thành công bằng cách chỉ ngồi đó và không dám chấp nhận rủi ro. Sự tiến bộ chỉ xảy ra khi chúng ta dám bước ra khỏi vùng an toàn của bản thân. Hãy bước ra ngoài!",
+        "daycard": "Slow down and consider your options today. You have amazing potential. Consider carefully how you want to use your time and energy. Don't go running after the first opportunity that comes along if it doesn't feel exactly right. Take your time."
+      },
+      "meta": {
+        "symbols": [
+          "wand",
+          "sphere",
+          "wall",
+          "castle",
+          "ocean",
+          "mountain",
+          "rose",
+          "lily",
+          "leaves"
+        ],
+        "planet": [
+          "mars"
+        ],
+        "zodiac": [
+          "aries"
+        ],
+        "colors": [
+          "brown",
+          "red",
+          "orange"
+        ]
+      }
+    },
+    {
+      "id": "tarot_w03",
+      "xmlId": 25,
+      "number": 3,
+      "title": "Three of Wands",
+      "image": "tarot_w03.png",
+      "arcana": "minor",
+      "suit": "wands",
+      "element": "fire",
+      "keywords": {
+        "upright": "Sự thám hiểm, thăm dò. Sự lãnh đạo.",
+        "reversed": "Lo sợ. Thiếu chuẩn bị."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "The 3 of Wands mô tả một chàng cao bồi đang trèo lên một hàng rào và nhìn xuống một đồng bằng rộng lớn. Các từ khóa của lá bài là thám hiểm và lãnh đạo. Nó nói về việc chịu trách nhiệm với cuộc sống bản thân bạn và dẫn nó theo hướng mà bạn muốn đi. Giống như chàng cao bồi kia, bạn phải chịu trách nhiệm với sự dẫn dắt của bản thân. Anh ấy đã dẫn đàn bò đi qua hàng ngàn dặm, đi qua những vùng đất xa lạ, nhưng anh ấy vẫn đi bởi vì đó là điều anh ấy cần. Anh ta luôn kiểm soát tình hình. Vậy, bạn cũng phải làm được điều đó với cuộc sống của bạn. Mục tiêu của bạn là gì? Tại sao bạn chưa hoàn thành chúng? Bạn sẽ nhận được điều gì? Bạn đang viện lý do cho điều gì? Cái gì đã ngăn cản bạn vậy? Hãy như anh chàng cao bồi, đi đến nơi bạn muốn, dẫn dắt những người theo sau, làm chủ cuộc sống của chính bạn.",
+        "daycard": "Invest in your future today. Make connections, work on your education, start creating something for the future. Your future self will say, \"I am so glad I put energy into this back then.\" Guaranteed.\n\t\t\nThere is no great conquest that does not entail the seed of peril."
+      },
+      "meta": {
+        "symbols": [
+          "wand",
+          "ocean",
+          "mountain",
+          "boat",
+          "leaves"
+        ],
+        "planet": [
+          "sun"
+        ],
+        "zodiac": [
+          "aries"
+        ],
+        "colors": [
+          "red",
+          "green",
+          "brown",
+          "blue"
+        ]
+      }
+    },
+    {
+      "id": "tarot_w04",
+      "xmlId": 26,
+      "number": 4,
+      "title": "Four of Wands",
+      "image": "tarot_w04.png",
+      "arcana": "minor",
+      "suit": "wands",
+      "element": "fire",
+      "keywords": {
+        "upright": "Ổn định. Có cấu trúc, nền tảng.",
+        "reversed": "Môi trường không thuận lợi. Sự chuẩn bị đầy căng thẳng."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "The 4 of Wands cho thấy một ngôi nhà cũ được giữ bởi 4 cây. Điều này đại diện cho sự ổn định và có nền tảng. Bộ gậy đại diện cho nguyên tố lửa, liên kết đến niềm đam mê và sự sáng tạo. Tuy vậy, lá bài này lại liên quan đến sự ổn định và nền tảng. Vậy, chìa khóa ở đây là hãy nhìn vào vấn đề bạn đang gặp phải, kiểm tra xem có điểm nào cần điều chỉnh, sửa chữa. Nói cách khác, hãy hoàn thiện nền tảng mà bạn đang có. Bạn đang thiếu điều gì? Một nền tảng vững chắc sẽ giải phóng bạn khỏi sự giới hạn trong đa số các lĩnh vực, bởi sẽ có ít sự mơ hồ hơn, và sẽ ít sự mệt mỏi hơn khi có một biến cố khủng khiếp nào đó xảy ra. Với một nền tảng vững chắc và ổn định, bạn sẽ bớt căng thẳng hơn khi giải quyết các vấn đề.",
+        "daycard": "Today is a day for gratitude and celebration. You are beginning to see the fruits of your labours. Enjoy them! Remember, you didn't get to where you are all alone so show your appreciation."
+      },
+      "meta": {
+        "symbols": [
+          "castle",
+          "wand",
+          "laurel",
+          "flowers",
+          "leaves",
+          "arch"
+        ],
+        "planet": [
+          "venus"
+        ],
+        "zodiac": [
+          "aries"
+        ],
+        "colors": [
+          "red",
+          "brown"
+        ]
+      }
+    },
+    {
+      "id": "tarot_w05",
+      "xmlId": 27,
+      "number": 5,
+      "title": "Five of Wands",
+      "image": "tarot_w05.png",
+      "arcana": "minor",
+      "suit": "wands",
+      "element": "fire",
+      "keywords": {
+        "upright": "Sự cãi nhau, tranh chấp, bất hòa. Cạnh tranh, cuộc thi.",
+        "reversed": "Lời xin lỗi. Mâu thuẫn nội tâm."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "The 5 of Wands mô tả bốn người trong một cuộc đấu súng miền Tây. Có 5 khẩu súng đang được sử dụng. Các từ khóa của lá bài là sự cãi nhau và cạnh tranh. Bạn có thể sẽ phải đối mặt với những người luôn cạnh tranh trong một lĩnh vực nhất định. Vì vậy bạn phải dựa vào tài năng và kỹ năng của mình, sử dụng chúng để không ai có thể làm bạn lùi bước. Một khía cạnh khác mà lá bài này chỉ ra cho bạn, đó là việc thấy bản thân ở giữa một cuộc tranh cãi hoặc cạnh tranh và bạn chọn không tham gia. Ngồi sang một bên và không can dự. Tuy nhiên, liều cuối cùng mà bạn nhận được sẽ là sự thua cuộc, bởi vì bạn không bắn phát đạn nào, nhưng bạn vẫn sẽ nhận những phát đạn từ người khác. Ngồi yên và không làm gì cả sẽ không giúp bạn trong hoàn cảnh này. Bạn phải khẳng định bản thân để có được thứ bạn muốn. Đừng sợ sự cạnh tranh, bạn có trong tay những thứ bạn cần để chiến thắng.",
+        "daycard": "Chances are you're feeling feisty today. You may get involved in a heated debate, or have a craving for some fun competition. The warning is to not get too attached to winning -- keep it light, have fun. New ideas and strengthened friendships are possible."
+      },
+      "meta": {
+        "symbols": [
+          "wand",
+          "leaves"
+        ],
+        "planet": [
+          "saturn"
+        ],
+        "zodiac": [
+          "leo"
+        ],
+        "colors": [
+          "brown",
+          "red",
+          "blue"
+        ]
+      }
+    },
+    {
+      "id": "tarot_w06",
+      "xmlId": 28,
+      "number": 6,
+      "title": "Six of Wands",
+      "image": "tarot_w06.png",
+      "arcana": "minor",
+      "suit": "wands",
+      "element": "fire",
+      "keywords": {
+        "upright": "Chiến thắng. Được ca tụng.",
+        "reversed": "Sự phản bội. Kém cỏi trong lãnh đạo."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "The 6 of Wands mô tả sự chiến thắng và sự ca tụng. Trong lá bài, một người đàn ông cưỡi trên con ngựa với một lá cờ lớn. Anh ấy đang được công nhận và vinh danh cho hành động của mình, điều mà anh ấy nghĩ sẽ kéo dài trong quãng thời gian sắp tới. Có cả những người khác ở xung quanh cổ vũ cho anh ấy. Những người ngưỡng mộ tìm đến anh ấy. Ở trên lưng ngựa, anh ấy cao hơn những người khác. Nhưng đó chỉ là sự thích thể hiện. Những người khác có thể thực sự cảm thấy vui mừng cho anh ta vì anh ta là người chiến thắng. Nhưng anh ta không cần khoe khoang về thành tích của mình, đã có những người khác luôn sẵn sàng khen ngợi anh ấy. Nhưng anh ấy đã không ngại ngùng đưa hình ảnh chiến thắng của mình lên lá cờ, một thứ mà mọi người ở xa cũng có thể nhận ra. Bạn sắp được công nhận vì một điều gì đó, vậy nên hãy tận hưởng nó. Bạn đã rất gần chiến thắng rồi.",
+        "daycard": "Others look up to you, and your confidence supports and motivates them today. Enjoy their admiration, while at the same time remembering you've earned it through your good actions and attitude. Keep it up!"
+      },
+      "meta": {
+        "symbols": [
+          "horse",
+          "wand",
+          "leaves",
+          "laurel"
+        ],
+        "planet": [
+          "jupiter"
+        ],
+        "zodiac": [
+          "leo"
+        ],
+        "colors": [
+          "red",
+          "brown",
+          "green"
+        ]
+      }
+    },
+    {
+      "id": "tarot_w07",
+      "xmlId": 29,
+      "number": 7,
+      "title": "Seven of Wands",
+      "image": "tarot_w07.png",
+      "arcana": "minor",
+      "suit": "wands",
+      "element": "fire",
+      "keywords": {
+        "upright": "Thách thức. Công kích.",
+        "reversed": "Rút lại lời nói. Chống cực, kháng cự."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "The 7 of Wands nói về thử thách và sự công kích. Trong lá The 7 of Wands của bộ Raider-Waite, bạn sẽ thấy hình ảnh một người chống lại một nhóm tấn công vô hình. Thông thường điều này có nghĩa là bạn cần giữ vững lập trường của mình và chiến đấu trở lại. Bộ bài Darkana cho thấy một con tàu viking khổng lồ. Đó là một con tàu khó có thể đánh chìm nhất là với kẻ đơn độc như bạn. Đối diện trước kẻ thủ, bạn cần có thời gian, và hơn hết là sức chịu đựng cao. Tương tự như ở lá bài này, nhưng hơn thế, bạn có thể sử dụng những kỹ năng, kỹ thuật riêng của mình để vượt qua khó khăn, thậm chí chiến thắng những thách thức. Có nhiều cách để chống trả, nên cúi đầu chấp nhận không phải là một cách nên làm, có những cách khác có thể giúp bạn phá vỡ con tàu Viking đó. Đừng chỉ ngồi đó và nhận sự công kích, vì có thể nó sẽ không bao giờ kết thúc.",
+        "daycard": "Someone or something may challenge what you believe in today. Stand up for yourself. There's a good reason you feel so strongly about this issue. Your unwavering integrity and strength will serve you well."
+      },
+      "meta": {
+        "symbols": [
+          "wand",
+          "mountain",
+          "leaves"
+        ],
+        "planet": [
+          "mars"
+        ],
+        "zodiac": [
+          "leo"
+        ],
+        "colors": [
+          "blue",
+          "brown",
+          "green"
+        ]
+      }
+    },
+    {
+      "id": "tarot_w08",
+      "xmlId": 30,
+      "number": 8,
+      "title": "Eight of Wands",
+      "image": "tarot_w08.png",
+      "arcana": "minor",
+      "suit": "wands",
+      "element": "fire",
+      "keywords": {
+        "upright": "Sự vận động. Nhanh chóng.",
+        "reversed": "Vội vàng. Thiếu kiên nhẫn."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "Trong lá The 8 of Wands, chúng ta thấy một cung thủ, với một mũi tên đã sẵn sàng để bắn đi, và 7 mũi tên phía sau lưng, vì vậy, anh ta thực sự có thể khiến ai đó gặp rắc rối nếu anh ta muốn. Lá bài đại diện cho sự nhanh nhẹn và sự chuyển động. Vì vậy, mọi thứ sắp bắt đầu chạy theo xu thế, sẽ ít sự trì hoãn hơn. Bạn sẽ thực hiện những thay đổi, nhìn thấy những sự tiến bộ, có thể một vài điều không theo ý bạn muốn, nhưng con đường phía trước được mở rộng và thuận lợi cho bạn. Nó giống như một cuộc hành trình, khi bạn cứ đi và bắt đầu nghĩ hành trình này không đáng, quá tẻ nhạt, không có tiến triển, nhưng cũng vào lúc ấy, bạn nhìn thấy cảnh tượng mới. Và cảnh tượng mới ấy sẽ khiến hành trình của bạn khác biệt đi rất nhiều.",
+        "daycard": "Take time to set clear intentions today. Whatever you put your energy into will take off like a rocket! If your intentions are unclear, you could find yourself in a situation you'd rather not be in. But if you are focused and intentional, the universe will give you a big helping hand."
+      },
+      "meta": {
+        "symbols": [
+          "wand",
+          "leaves",
+          "mountain",
+          "river"
+        ],
+        "planet": [
+          "mercury"
+        ],
+        "zodiac": [
+          "sagittarius"
+        ],
+        "colors": [
+          "brown",
+          "blue",
+          "green"
+        ]
+      }
+    },
+    {
+      "id": "tarot_w09",
+      "xmlId": 31,
+      "number": 9,
+      "title": "Nine of Wands",
+      "image": "tarot_w09.png",
+      "arcana": "minor",
+      "suit": "wands",
+      "element": "fire",
+      "keywords": {
+        "upright": "Khả năng chịu đựng. Thận trọng, cảnh giác.",
+        "reversed": "Phòng thủ. Chán nản, mệt mỏi."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "The 9 of Wands nói về sức chịu đựng, sự thận trọng và giữ chặt lấy cuộc sống của bản thân khi mà bạn sắp lao vào cả trăm thứ khó khăn có thể giết chết bạn. Đó là thời điểm bạn treo mình ở đó trong những khoảng thời gian khó khăn. Nhìn thấy rõ mọi thứ cho đến cả kết quả cuối cùng. Ngay cả khi mọi chuyện không xảy ra theo cách bạn muốn, đừng từ bỏ cuộc chiến này. Bởi từ bỏ nghĩa là thành công sẽ không bao giờ đến với bạn. Tại sao phải cố gắng ư? Hãy thử tưởng tượng, bạn đang cố gắng để leo lên một ngọn núi và bạn chỉ ngồi xuống, hi vọng rằng đỉnh núi sẽ tiến gần hơn, và bạn sẽ không đạt được bất kỳ tiến triển nào. Bạn đang ở trong một thực tế như vậy. Bạn phải tiếp tục di chuyển. Bạn sẽ không thể đến nơi mình muốn nếu không tiếp tục đi về phía nó. Làm đi! Tiến 1 bước lên phía trước. Không có mục tiêu nào là không thể đạt được. Lá bài nói lên rằng bạn có năng lượng để làm điều đó.",
+        "daycard": "You are SO close to completion or success in some aspect of your life, but this last part feels really hard today. Past experiences may be bringing up doubt for you. Don't give up! You have within you the strength and wisdom to get it done."
+      },
+      "meta": {
+        "symbols": [
+          "wand",
+          "leaves",
+          "mountain"
+        ],
+        "planet": [
+          "moon"
+        ],
+        "zodiac": [
+          "sagittarius"
+        ],
+        "colors": [
+          "brown",
+          "green"
+        ]
+      }
+    },
+    {
+      "id": "tarot_w10",
+      "xmlId": 32,
+      "number": 10,
+      "title": "Ten of Wands",
+      "image": "tarot_w10.png",
+      "arcana": "minor",
+      "suit": "wands",
+      "element": "fire",
+      "keywords": {
+        "upright": "Gánh nặng. Vất vả, cực nhọc.",
+        "reversed": "Trì hoãn, chần chừ. Lãng phí sức lực."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "The 10 of Wands nói về những gánh nặng và sự cực nhọc. Lá bài mô tả một chiếc xe cũ chở đầy những cây gỗ nặng. Nó đại diện cho một thời kỳ căng thẳng và mệt mỏi sắp xảy ra. Mọi thứ sẽ không dễ dàng và đôi khi bạn cảm thấy không thể vượt qua. Nhưng không có chuyện đó đâu. Chúng ta có thể vượt qua bất kể điều gì. Điều quan trọng là phải tìm ra cách giảm tải những công việc đó. Nó giống như việc kéo những khúc gỗ lăn phía sau chiếc xe, mọi thứ trở nên dễ dàng hơn. Tìm cách tốt hơn để giải quyết các vấn đề hoặc nhờ sự giúp đỡ từ ai đó. Cắt bỏ những thứ không quan trọng ngay bây giờ để giảm bớt đi sự căng thẳng. Đừng cố gắng làm quá nhiều việc, hãy dành chút thời gian để nghỉ ngơi và bình phục. Đôi khi quãng đường tiếp theo là sự kết thúc của khó khăn, và mọi chuyện sẽ diễn ra êm ả hơn. Có một câu nói rằng hầu hết mọi người từ bỏ ngay trước khi họ đạt được thành công. Con đường có thể khó khăn, nhưng hãy nghĩ về tất cả những khó khăn bạn đã trải qua. Bạn đã sống sót vượt qua tất cả, phải không? Bây giờ cũng vậy. Cuộc sống dường như đầy ắp những sự khó khăn, tồi tệ, nhưng hãy nhớ lại, bạn đã vượt qua bao nhiêu khó khăn trước đây. Bạn đã vượt qua chúng. Bạn thật tuyệt vời. Bạn có thể làm lại điều đó một lần nữa.",
+        "daycard": "All the things you've let pile up are dragging you down. When we get stuff done, it boosts our energy and fires up our momentum. So start tackling that to-do list today. This might mean delegating tasks, or crossing things out that really aren't that important to you. Clear out the energetic clutter in your life and prepare to be revitalized."
+      },
+      "meta": {
+        "symbols": [
+          "wand",
+          "town",
+          "leaves"
+        ],
+        "planet": [
+          "saturn"
+        ],
+        "zodiac": [
+          "sagittarius"
+        ],
+        "colors": [
+          "brown"
+        ]
+      }
+    },
+    {
+      "id": "tarot_w11",
+      "xmlId": 33,
+      "number": 11,
+      "title": "Page of Wands",
+      "image": "tarot_w11.png",
+      "arcana": "minor",
+      "suit": "wands",
+      "element": "fire",
+      "keywords": {
+        "upright": "Sáng tạo. Nhiệt tình.",
+        "reversed": "Giận dữ. Sự choáng ngợp."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "The Page of Wands mô tả một đứa trẻ cùng với một chiếc ô ra bên ngoài chơi dưới trời mưa. Cô bé thích thú chơi với chú mèo con, tò mò nhìn thế giới qua đôi mắt trẻ thơ như bao đứa trẻ khác. Các từ khóa của lá bài là sự sáng tạo và sự nhiệt tình. Điều mà lá bài muốn bạn biết, đó là không nên sợ con người thật bên trong bạn. Giống như những đứa trẻ, chúng làm mọi thứ khiến chúng hạnh phúc mà không cần lo sợ điều đó tệ hay là không. Mọi thứ với chúng đều trở nên thú vị hơn. Đừng bao giờ kìm hãm bản thân, hãy để cho tất cả tiềm năng của bạn được bộc lộ. Hãy làm những gì khiến bạn hạnh phúc và đừng lo lắng người khác nghĩ gì về bạn. Bạn muốn có hạnh phúc hay bạn muốn lo lắng về những điều người khác nó về bạn? Bạn chỉ được chọn 1 trong 2 mà thôi.",
+        "daycard": "Today is a day for following your excitement. Do something new that ignites your curiosity and invites your creativity. It is quite likely that a little fear will come up as you take these new steps, but that's all part of the fun! There are endless possibilities for each of us in this crazy world. Start expanding your horizons!"
+      },
+      "meta": {
+        "symbols": [
+          "feather",
+          "wand",
+          "leaves",
+          "salamander",
+          "pyramid",
+          "desert"
+        ],
+        "colors": [
+          "orange",
+          "yellow",
+          "red",
+          "brown"
+        ]
+      }
+    },
+    {
+      "id": "tarot_w12",
+      "xmlId": 34,
+      "number": 12,
+      "title": "Knight of Wands",
+      "image": "tarot_w12.png",
+      "arcana": "minor",
+      "suit": "wands",
+      "element": "fire",
+      "keywords": {
+        "upright": "Tự phụ. Nóng nảy.",
+        "reversed": "Tẻ nhạt. Kiệt sức, mệt mỏi."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "The Knight of Wands mô tả hình ảnh một cầu thủ khúc côn cầu. Anh ấy có đam mê, sự nóng nảy và tự phụ. Anh ấy như một badboy, biết cách phô trương sự cuốn hút của mình. Nhưng không giống như Knight of Cups, sức cuốn hút của anh ta không đến từ sự nhạy cảm, mà xuất phát từ sự tự tin được bộc lộ rõ rệt. Anh ta bất chấp, không ngại làm những gì khiến bản thân được hạnh phúc, những gì mà người khác nghĩ là tồi tệ. Đây là kiểu người nắm giữ cuộc sống của bản thân và không buông tay cho đến khi mọi thứ được kiểm soát. Bộ gậy đại diện cho nguyên tố lửa, bởi vậy anh ấy có sự đam mê. Sự nóng nảy của anh ta có thể thiêu rụi mọi thứ, nhưng anh ấy không quan tâm điều đó. Phương châm của anh ấy, đó là \"Đừng dập tắt ngọn lửa của chính bạn chỉ vì người khác không chịu được nó\". Hãy là chính mình, cháy hết mình và tỏa sáng.",
+        "daycard": "You are full of energy and desire something new. Shake up your routine today. Do something different and fun! Go outside, get some exercise, follow your whims and fancies. Though you may not be creating long-lasting change now, a bit of disruption will benefit your creative spirit."
+      },
+      "meta": {
+        "symbols": [
+          "horse",
+          "armor",
+          "feather",
+          "salamander",
+          "wand",
+          "leaves",
+          "pyramid",
+          "desert"
+        ],
+        "zodiac": [
+          "sagittarius"
+        ],
+        "colors": [
+          "yellow",
+          "brown",
+          "red"
+        ]
+      }
+    },
+    {
+      "id": "tarot_w13",
+      "xmlId": 35,
+      "number": 13,
+      "title": "Queen of Wands",
+      "image": "tarot_w13.png",
+      "arcana": "minor",
+      "suit": "wands",
+      "element": "fire",
+      "keywords": {
+        "upright": "Quyến rũ, cám dỗ. Sự tự tin.",
+        "reversed": "Trung gian, nửa vời. Lộn xộn, hỗn tạp."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "The Queen of Wands ở bộ Darkana miêu tả hình ảnh một vũ công đang nhảy trên chiếc giày cao gót. Cô ấy là nguồn sống của những bữa tiệc, là trung tâm của sự chú ý. Cô ấy quyến rũ, cô ấy tự tin, cô ấy biết sử dụng những điều có lợi cho bản thân và cô ấy biết điều đó không có gì sai trái cả. Cô ấy có thể sử dụng sự quyến rũ của mình theo bất cứ cách nào cô ấy muốn, bởi cô ấy biết rõ về bản thân mình và khả năng của mình. Đó là một thực tế đã được chứng minh, rằng những người hấp dẫn sẽ có nhiều cơ hội hơn trong cuộc sống. Vì vậy, hãy cứ sử dụng sự cuốn hút của bản thân và mặc kệ những kẻ ganh ghét bạn vì điều đó. Điều duy nhất nên cảnh giác, đó là đừng đắm mình trong cuộc chơi rồi trở nên vô trách nhiệm với cuộc sống của chính bạn. Đừng giống như một số người nổi tiếng, rồi lao vào vòng xoáy danh vọng mà vứt bỏ cuộc sống một cách ngu ngốc.",
+        "daycard": "You know exactly what you need today. Trust your intuition -- chances are it is quite loud. Be confident and proud about doing what's best for you and in pursuit of your dreams. No apologies. In fact, your confidence and independence are likely to attract admiration from others."
+      },
+      "meta": {
+        "symbols": [
+          "cat",
+          "crown",
+          "throne",
+          "lion",
+          "wand",
+          "leaves",
+          "sunflower",
+          "pyramid"
+        ],
+        "zodiac": [
+          "aries"
+        ],
+        "colors": [
+          "yellow",
+          "red",
+          "orange",
+          "brown"
+        ]
+      }
+    },
+    {
+      "id": "tarot_w14",
+      "xmlId": 36,
+      "number": 14,
+      "title": "King of Wands",
+      "image": "tarot_w14.png",
+      "arcana": "minor",
+      "suit": "wands",
+      "element": "fire",
+      "keywords": {
+        "upright": "Truyền cảm hứng. Nhiệt huyết, đam mê.",
+        "reversed": "Sự giả tạo. Ích kỷ, tự cao."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "The King of Wands nói về sự đam mề và sáng tạo. The King là bậc thầy trong lĩnh vực này. Từ khóa của lá bài là cảm hứng và đam mê. Hãy tưởng tượng một siêu sao trong sự sáng tạo, đổi mới. Một Picasso. Một Steve Jobs. Chìa khóa thành công của họ là gì? Họ có niềm đam mê với những gì họ làm. Họ để ngọn lửa đó bùng cháy, thúc đẩy ước mơ của họ. Họ cũng là bậc thầy trong việc vượt qua những trở ngại tâm lý, cần rất nhiều nỗ lực để đạt được điều đó. Chỉ cần làm, tiếp nhận sự sáng tạo của bạn và không cần băn khoăn về điều gì. Không quan trọng là mọi người nghĩ gì. Thế giới sẽ ra sao nếu những người dẫn đầu kia sợ hãi về những gì mọi người nghĩ về họ? Nhưng họ là những bậc thầy, những chuyên gia. Ngay cả những chuyên gia cũng sẽ gặp phải sự phê bình, và bản thân họ không phải luôn là một chuyên gia. Nhưng họ đã làm một điều: họ chỉ làm để trở thành người đi đầu. Họ đã mang điều đặc biệt của mình cho thế giới. Họ hiểu rằng sẽ có người thích điều họ đang làm. Có 7 tỷ người trên thế giới. Luôn có những người thích điều bạn làm. Hãy giống như King of Wands, hãy làm những điều bạn thực sự đam mê.",
+        "daycard": "Sit down and think about your goals today. You have a very clear understanding of yourself, what you're capable of, and what you want in your future. Use that energy to get intentional. Not only can you set great goals today, you also have the energy to start working towards them!"
+      },
+      "meta": {
+        "symbols": [
+          "crown",
+          "throne",
+          "wand",
+          "leaves",
+          "salamander",
+          "lion",
+          "desert"
+        ],
+        "zodiac": [
+          "leo"
+        ],
+        "colors": [
+          "red",
+          "green",
+          "yellow",
+          "orange",
+          "brown"
+        ]
+      }
+    },
+    {
+      "id": "tarot_c01",
+      "xmlId": 37,
+      "number": 1,
+      "title": "Ace of Cups",
+      "image": "tarot_c01.png",
+      "arcana": "minor",
+      "suit": "cups",
+      "element": "water",
+      "keywords": {
+        "upright": "Mối quan hệ. Cảm xúc.",
+        "reversed": "Đa cảm. Chết lặng."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "The Ace of Cups, chiếc cốc tối thượng, nói về một điều tuyệt vời sẽ được đưa tới bạn trong mối quan hệ và mặt cảm xúc. Lá bài mô tả hình ảnh một bình rượu tuyệt đẹp cũng như thứ rượu chứa trong nó. Mỗi khi trời lạnh và bạn khao khát một sự ấm áp, nó luôn có sẵn trong tay, đó chính là chiếc bình của lá Ace of Cups. Một điều gì đó tuyệt vời sắp xảy ra, nó có thể là một điều gì đã cũ nay được làm mới lại hoặc một điều gì đó mới sẽ đến với bạn. Dù bằng cách nào thì chiếc bình đặc biệt này chỉ dành riêng cho bạn. Đó là những gì lá bài này muốn nói tới. Bạn có thể giữ tất cả số rượu trong bình cho mình, hoặc chia sẻ cho người khác. Điều đó tùy thuộc vào bạn.",
+        "daycard": "Let your feelings flow today. You have a wonderful opportunity to create something heartfelt and authentic. Whether it is a new relationship you're creating, or a piece of art, your willingness to be open and vulnerable will make it very special."
+      },
+      "meta": {
+        "symbols": [
+          "cup",
+          "circle",
+          "dove",
+          "hand",
+          "cloud",
+          "pool",
+          "lily",
+          "yod"
+        ],
+        "colors": [
+          "blue",
+          "yellow",
+          "white"
+        ]
+      }
+    },
+    {
+      "id": "tarot_c02",
+      "xmlId": 38,
+      "number": 2,
+      "title": "Two of Cups",
+      "image": "tarot_c02.png",
+      "arcana": "minor",
+      "suit": "cups",
+      "element": "water",
+      "keywords": {
+        "upright": "Sự hấp dẫn nhau. Sự kết nối.",
+        "reversed": "Sự hiểu lầm. Sự mất cân bằng."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "The 2 of Cups nói về hai người và mối quan hệ giữa họ. Các từ khóa của lá bài là sự thu hút và kết nối. Lá bài cho thấy một cặp đôi đang ngồi uống rượu với nhau, đó thường là một sự khởi đầu cho một mối quan hệ tiềm năng. Nó cũng có thể nói về nói về sự làm nóng lại mối quan hệ giữa những người bạn cũ, nhưng thông thường nó chỉ về việc đi chơi với một người mà bạn thích. Thực sự không có nhiều điều khác để nói về lá bài này. Đặt bản thân vào tình huống có thể xảy ra. Đi chơi với ai đó hoặc cho ai đó cơ hội đi chơi với bạn. Hãy mở rộng mối quan hệ. Đừng đi theo một lối mòn cũ. Có nhiều người dựa dẫm vào số phận, hi vọng rằng số phận sẽ gửi đến cho họ những điều kỳ diệu. Nhưng điều đó không đúng trong hoàn cảnh này. Để gia tăng khả năng có được điều kỳ diệu kia, hãy đi ra ngoài gặp gỡ mọi người, cải thiện bản thân và luôn tiến về phía trước. Bạn càng cải thiện, bạn càng có nhiều khả năng có được những điều kỳ diệu trong cuộc sống. Chúng ta sẽ có được những gì chúng ta xứng đáng. Tăng giá trị bản thân cũng chính là tăng chất lượng của người bạn đời của bạn.",
+        "daycard": "Today spend time doing something, or being with someone, that you love and feel deeply connected to. The time and devotion you put into this project or relationship will fill you with joy and inner strength."
+      },
+      "meta": {
+        "symbols": [
+          "cup",
+          "caduceus",
+          "lion",
+          "wing",
+          "flowers"
+        ],
+        "planet": [
+          "venus"
+        ],
+        "zodiac": [
+          "cancer"
+        ],
+        "colors": [
+          "blue",
+          "red",
+          "green"
+        ]
+      }
+    },
+    {
+      "id": "tarot_c03",
+      "xmlId": 39,
+      "number": 3,
+      "title": "Three of Cups",
+      "image": "tarot_c03.png",
+      "arcana": "minor",
+      "suit": "cups",
+      "element": "water",
+      "keywords": {
+        "upright": "Tiệc tùng. Tình bạn, xã giao.",
+        "reversed": "Cô đơn. Mối quan hệ không lành mạnh."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "The 3 of Cups là một thẻ bài của những bữa tiệc, với hình ảnh 3 người bạn đang nôn ở nhà vệ sinh vì tiệc tùng quá nhiều. Dù trong hoàn cảnh nào, bạn cũng sẽ có niềm vui khi bạn dự tiệc, trước khi bạn bước đến phần cuối của bữa tiệc. Và thi thoảng, bữa tiệc kết thúc với những hình ảnh giống như trên lá bài. Tiệc tùng với bạn bè là một niềm vui, đặc biệt nếu nó kết thúc bằng việc ai đó phải lén lút trốn người yêu với bộ mặt thảm hại để đến với những người anh em. Nó thật sự đáng để ăn mừng, và đây có thể là một dấu hiệu tốt khi nói đến vấn đề của bạn.",
+        "daycard": "Today is a day to celebrate with dear friends. Whether the blessings in your life are big or small, when you take time to show your appreciation, the joy in your community multiplies and keeps on flowing."
+      },
+      "meta": {
+        "symbols": [
+          "cup",
+          "fruits and vegetables",
+          "flowers",
+          "grapes"
+        ],
+        "planet": [
+          "mercury"
+        ],
+        "zodiac": [
+          "cancer"
+        ],
+        "colors": [
+          "red",
+          "orange",
+          "yellow"
+        ]
+      }
+    },
+    {
+      "id": "tarot_c04",
+      "xmlId": 40,
+      "number": 4,
+      "title": "Four of Cups",
+      "image": "tarot_c04.png",
+      "arcana": "minor",
+      "suit": "cups",
+      "element": "water",
+      "keywords": {
+        "upright": "Không bằng lòng, bất mãn. Thờ ơ, hờ hững.",
+        "reversed": "Kiệt sức. Từ bỏ, buông tha."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "The 4 of Cups mô tả một anh chàng ở bàn làm việc và anh ta đang không hài lòng với tất cả mọi thứ đã làm được cho tới lúc này. Anh ấy cảm thấy những gì mình làm được là hoàn toàn vô nghĩa. Có bốn chiếc thùng rác đầy những tờ giấy bị vò nát. Anh ta dường như không tìm ra được điều mình muốn. Lá bài nói về sự thờ ơ và sự không hài lòng với tất cả mọi thứ bạn đang có, mọi thứ bạn đang làm. Điều này xảy ra khi chúng ta quá khó khăn đối với chính bản thân mình. Khả năng để anh ấy thoát khỏi tình cảnh ấy cao không, tôi nghĩ là khá thấp. Vì vậy, bạn phải tìm cách để thoát khỏi sự ngu ngốc của chính mình. Bạn có thể giữ những tiêu chuẩn mong muốn cao, nhưng với suy nghĩ rằng không có gì có thể khiến bạn hài lòng, bạn sẽ không bao giờ làm được điều gì. Hãy chấp nhận những thứ có chất lượng tương đương, hài lòng với những thứ mình đang đó và tiếp tục làm những điều mình đang làm.",
+        "daycard": "Today might be one of those days where nothing interests you. It's not that you're sad; it's more that you are not feeling much of anything. Take this opportunity to notice what it feels like to just be. You may want to return to this emotionally stable feeling in the future."
+      },
+      "meta": {
+        "symbols": [
+          "cloud",
+          "cup",
+          "mountain"
+        ],
+        "planet": [
+          "moon"
+        ],
+        "zodiac": [
+          "cancer"
+        ],
+        "colors": [
+          "blue",
+          "green",
+          "yellow"
+        ]
+      }
+    },
+    {
+      "id": "tarot_c05",
+      "xmlId": 41,
+      "number": 5,
+      "title": "Five of Cups",
+      "image": "tarot_c05.png",
+      "arcana": "minor",
+      "suit": "cups",
+      "element": "water",
+      "keywords": {
+        "upright": "Mất mát, thất bại. Hối tiếc, ân hận.",
+        "reversed": "Đắm mình trong nỗi buồn. Cái gì quá cũng tệ."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "5 of Cups diễn tả một người ngồi tuyệt vọng trên cầu thang. Có 3 ly rượu vỡ ở đó và người này đang hối tiếc vì điều đó. Anh ta thậm chí không nhìn thấy hai chiếc cốc còn lại đang ở đó. Từ khóa của lá bài là mất mát và sự hối tiếc. Đây là suy nghĩ về những thứ mà bạn không có hoặc những thứ mà bạn đã đánh mất thay vì nghĩ về những thứ đang có ngay trước mắt bạn. Khi bạn lập trình lại tâm trí của bạn để có những suy nghĩ tích cực hơn, bạn sẽ đạt được nhiều thành công hơn khi bạn suy nghĩ tiêu cực. Điều này đã được khoa học chứng minh. Nhìn lên phía trước sẽ luôn có những thứ tích cực hơn. Vì vậy, hãy suy nghĩ tích cực. Trở ngại lớn nhất chính là tâm trí của bạn. Điều này áp dụng cho tất cả mọi việc trong cuộc sống. Nếu bạn tin rằng bạn chưa thành công, với suy nghĩ tiêu cực, bạn sẽ chỉ làm những việc để chứng tỏ bạn không có thành công. Vì vậy hãy tin rằng bạn sẽ thành công và tập trung vào sự tích cực. Khi đó, điều kỳ diệu sẽ xảy ra.",
+        "daycard": "If you're feeling sad or down today, honour those feelings. Don't try to push them away. Whatever loss or disappointment you've experienced lately deserves to be felt. When you take the time to really feel your feelings, you can process them, learn from them, and then move forward, with greater self-awareness and wisdom."
+      },
+      "meta": {
+        "symbols": [
+          "cup",
+          "castle",
+          "river",
+          "bridge",
+          "arch"
+        ],
+        "planet": [
+          "mars"
+        ],
+        "zodiac": [
+          "scorpio"
+        ],
+        "colors": [
+          "black",
+          "grey",
+          "blue",
+          "green"
+        ]
+      }
+    },
+    {
+      "id": "tarot_c06",
+      "xmlId": 42,
+      "number": 6,
+      "title": "Six of Cups",
+      "image": "tarot_c06.png",
+      "arcana": "minor",
+      "suit": "cups",
+      "element": "water",
+      "keywords": {
+        "upright": "Nuối tiếc quá khứ, nhớ nhà. Niềm vui.",
+        "reversed": "Kỷ niệm. Sự tụt lùi, sự quay trở lại."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "The 6 of Cups là một lời nhắc nhở về những khoảng thời gian tốt đẹp, những kỷ niệm vui vẻ, tuyệt vời. Trong rất nhiều hoàn cảnh, lá bài đại diện cho những ký ức từ thời thơ ấu của chúng ta, nhưng về cơ bản, nó đại diện cho bất cứ điều gì là quá khứ, vì cơ bản ký ức là quá khứ. Lá bài này thực hiện một trong hai điều sau: thứ nhất, nó báo hiệu một điều gì đó trong quá khứ sắp ghé qua, dù đó là một người bạn cũ hay một kỷ niệm nào đó từng bị lãng quên; thứ hai, nó có thể đang nhắc nhở bạn đừng quên những khoảng thời gian tốt đẹp mà bạn đã có. Làm thế nào để liên hệ lá bài này với tình trạng của bạn? Đó là hãy nhìn lại những thứ khiến bạn vui vẻ khi bắt đầu, tập trung vào những điều đó, và có thể quay trở lại thực hiện chúng.",
+        "daycard": "Let 'kindness' be your guiding word for today. When you let your happiness flow through gentle, friendly interactions with others, it multiplies in the world, and will keep coming back to you. So reach out to someone from your heart today. Even the smallest gesture of kindness could make a big difference to them."
+      },
+      "meta": {
+        "symbols": [
+          "cup",
+          "child",
+          "castle",
+          "staff",
+          "lily",
+          "flowers"
+        ],
+        "planet": [
+          "sun"
+        ],
+        "zodiac": [
+          "scorpio"
+        ],
+        "colors": [
+          "yellow",
+          "red",
+          "blue"
+        ]
+      }
+    },
+    {
+      "id": "tarot_c07",
+      "xmlId": 43,
+      "number": 7,
+      "title": "Seven of Cups",
+      "image": "tarot_c07.png",
+      "arcana": "minor",
+      "suit": "cups",
+      "element": "water",
+      "keywords": {
+        "upright": "Sự do dự. Những lựa chọn.",
+        "reversed": "Thoát ly thực tại. Thiếu trí tưởng tượng."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "The 7 of Cups nói về sự thiếu quyết đoán từ việc có quá nhiều lựa chọn. Hình ảnh cho thấy có 7 cái lọ khác nhau, mỗi lọ chưa một thứ khác nhau. Giống như việc bạn đứng trước tủ lạnh và nhìn chằm chằm vào những đồ trong đó, mọi thứ đều có vẻ tốt, nhưng cũng không có thứ gì trong đó có vẻ tốt cho bạn. Bởi vì bạn sợ rằng nếu đưa ra quyết định thì có thể nó sẽ sai, và bạn sẽ hối hận, ước rằng mình đã chọn thứ khác. Nếu không có vấn đề gì về cơ hội, tại sao bạn không chọn một thứ và thử nó? Nếu thực sự nó không ổn, bạn sẽ học được điều gì đó và bạn có thể quay lại chọn thứ khác. Đây là bản chất của sự trải nghiệm và những lỗi lầm. Sự đổi mới. Không ai có được mọi thứ tuyệt vời ngay lần chọn đầu tiên. Nhà bác học Edinson được cho là thử nghiệm 10.000 lần trước khi anh ta tạo ra được một chiếc bóng đèn. Anh ta có thể đã thổi phòng chuyện đó, nhưng quan điểm về sự trải nghiệm vẫn đúng và không hề thay đổi. Vậy, đâu là điều tồi tệ nhất có thể xảy ra nếu bạn đưa ra một quyết định sai lầm?",
+        "daycard": "Today is a day to dream of possibilities. Imagine if there were no limitations to stop you. Dream big! There's no need to be realistic or practical. Exercise your imagination. Every amazing thing you've created began as a dream."
+      },
+      "meta": {
+        "symbols": [
+          "cloud",
+          "cup",
+          "snake",
+          "castle",
+          "jewels",
+          "laurel",
+          "dragon",
+          "angel"
+        ],
+        "planet": [
+          "venus"
+        ],
+        "zodiac": [
+          "scorpio"
+        ],
+        "colors": [
+          "blue",
+          "yellow"
+        ]
+      }
+    },
+    {
+      "id": "tarot_c08",
+      "xmlId": 44,
+      "number": 8,
+      "title": "Eight of Cups",
+      "image": "tarot_c08.png",
+      "arcana": "minor",
+      "suit": "cups",
+      "element": "water",
+      "keywords": {
+        "upright": "Tìm kiếm. Tiến lên phía trước.",
+        "reversed": "Bám víu. Sợ hãi."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "The 8 of Cups mô tả hình ảnh một chiếc xe jeep với 8 bình nhiên liệu. Nó có nghĩa là đi tìm kiếm một điều gì đó tốt hơn. Bạn sẽ không bao giờ biết điều đó có thực sự tốt không cho đến khi bạn làm nó. Các từ khóa của lá bài là Tìm kiếm và sự tiếp tục. Vì vậy, nó chỉ ra rằng, bạn thực sự cần phải trải nghiệm điều này để xem liệu nó có giúp bạn tốt lên không. Bộ cốc đại diện cho nguyên tố nước, là cảm xúc và các mối quan hệ, vì vậy các hành động và cảm xúc của lá bài này thường xuất phát từ mong muốn đi tìm kiếm những điều mới mẻ. Ngay cả khi bạn không có mong muốn đó, đây vẫn là một dấu hiệu của việc xem xét các ý tưởng mới như một trong các sự lựa chọn của mình. Hoặc nó cũng đại diện cho một ai đó đang cố gắng vượt qua chuyện cũ để tiếp tục. Điều khiến hầu hết mọi người thất bại, đó là nghĩ rằng những thứ họ có là điều tốt nhất họ có thể nhận được, hoặc ít nhất là họ muốn điều đó là điều tốt nhất kể cả khi thực tế cho thấy rằng họ đã sai. Luôn có một điều gì đó tốt hơn ở ngoài kia. Luôn có một người tốt hơn ở ngoài kia. Thực tế là vậy.",
+        "daycard": "Something that was once close to your heart, now feels uninteresting or draining. Today take some distance from that project or relationship. You may come back to it; you may not. What's important now is to replenish yourself emotionally and spiritually."
+      },
+      "meta": {
+        "symbols": [
+          "cup",
+          "moon",
+          "mountain",
+          "path",
+          "staff",
+          "pool"
+        ],
+        "planet": [
+          "saturn"
+        ],
+        "zodiac": [
+          "pisces"
+        ],
+        "colors": [
+          "blue",
+          "red",
+          "yellow"
+        ]
+      }
+    },
+    {
+      "id": "tarot_c09",
+      "xmlId": 45,
+      "number": 9,
+      "title": "Nine of Cups",
+      "image": "tarot_c09.png",
+      "arcana": "minor",
+      "suit": "cups",
+      "element": "water",
+      "keywords": {
+        "upright": "Trọn vẹn. Hài lòng.",
+        "reversed": "Bạc bẽo. Đặt mình làm trung tâm của mọi thứ."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "The 9 of Cups mô tả hình ảnh một tháp cốc được sắp xếp công phu, khi rót rượu từ trên, rượu sẽ chảy xuống và làm đầy tất cả các chiếc cốc từ trên xuống. Tất cả những chiếc cốc được xếp thành một tòa tháp tuyệt vời, hoàn hảo, để chỉ cần rót tại 1 điểm, tất cả các chiếc cốc đều sẽ được đổ đầy. Lá bài này thường được coi là lá bài của điều ước, bởi lẽ thường khi lá bài này xuất hiện, điều ước của bạn sẽ thành hiện thực. Các từ khóa của lá bài là sự thỏa mãn và niềm vui. Về cơ bản, có là lá bài xuất hiện ngay trước lá The 10 of Cups, nó cho thấy rằng bạn đang hạnh phúc với những gì bạn có. Lá bài này giống như thời điểm ngay trước lá mười cốc, khi mà bạn được trao những gì bạn muốn. Giống như một món quà bất ngờ từ hư không khi bạn đang muốn một điều gì đó. Vì vậy, hãy thưởng thức nó. Đây sẽ là khoảng thời gian mà mọi thứ được sắp xếp khiến bạn cảm thấy cực kỳ hài lòng. Ngay lúc này, những điều tốt đẹp đang đi ngang qua đời bạn!",
+        "daycard": "Today, delight in your senses and emotions. Taste the delicious food you eat, feel the comfort of your home, appreciate the amazing gifts of music and art that have been created for our pleasure, feel the amazing love that flows in and out of your heart. What an amazing world! What an amazing thing to be alive! Choose to be happy today; it really is a choice."
+      },
+      "meta": {
+        "symbols": [
+          "cup",
+          "feather",
+          "bench"
+        ],
+        "planet": [
+          "jupiter"
+        ],
+        "zodiac": [
+          "pisces"
+        ],
+        "colors": [
+          "yellow"
+        ]
+      }
+    },
+    {
+      "id": "tarot_c10",
+      "xmlId": 46,
+      "number": 10,
+      "title": "Ten of Cups",
+      "image": "tarot_c10.png",
+      "arcana": "minor",
+      "suit": "cups",
+      "element": "water",
+      "keywords": {
+        "upright": "Niềm vui, hân hoan. Gia đình.",
+        "reversed": "Bội bạc. Mơ mộng, những giấc mơ ảo tưởng."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "The 10 of Cups thường đại diện cho niềm vui, gia đình và những khoảng thời gian hạnh phúc. Lá bài mô tả một chiếc bàn tròn với đầy những chiếc cốc, nơi gia đình đoàn tụ bên nhau. Không quan trọng cái gì trong những chiếc cốc kia, lá bài tượng trưng cho một hình ảnh của một cuộc đoàn tụ, và đó là nơi khiến cảm xúc của bạn trở nên tốt hơn. Đó là cuộc sống mơ ước đối với nhiều người, và ngay cả khi bạn không quan tâm tới toàn bộ gia đình, nhưng tinh thần của bạn mới là điều quan trọng. Nó mang lại một cảm giác mãn nguyện khi nhìn mọi thứ xung quanh bạn và hạnh phúc với những gì bạn đang có. Khi mà tình yêu trở nên có ý nghĩa, đó là sự bình yên và thanh thản, không còn sự căng thẳng nữa. Một lần nữa, bạn thoát khỏi những chuyện không đâu trong cuộc sống. Đó là sự hoàn thiện của cảm xúc. Điều này cũng báo hiệu tích cực về mặt tài chính, đặc biệt là khi bạn có thể thư giãn và tận hưởng những thứ tốt đẹp mà cuộc sống mang lại. Bạn có thể dành nhiều thời gian hơn để làm những việc bạn yêu thích và bên cạnh những người mà bạn quan tâm.",
+        "daycard": "Share your joy and love today. Let your heart lead you to truly express yourself. Whatever you put out into the world, whether it a piece of art or writing, a heartfelt conversation with a friend, or an invitation to share some pleasure, will cause happiness and love to multiply."
+      },
+      "meta": {
+        "symbols": [
+          "cup",
+          "rainbow",
+          "river",
+          "arch"
+        ],
+        "planet": [
+          "mars"
+        ],
+        "zodiac": [
+          "pisces"
+        ],
+        "colors": [
+          "blue",
+          "green"
+        ]
+      }
+    },
+    {
+      "id": "tarot_c11",
+      "xmlId": 47,
+      "number": 11,
+      "title": "Page of Cups",
+      "image": "tarot_c11.png",
+      "arcana": "minor",
+      "suit": "cups",
+      "element": "water",
+      "keywords": {
+        "upright": "Tình cảm. Cảm xúc.",
+        "reversed": "Cảm xúc non nớt. Thiếu thốn tình cảm."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "The Page of Cups nói về tình cảm và cảm xúc. Nó cho thấy hình ảnh một đứa trẻ, không có khuôn mặt, ngồi trên một chiếc ghế cao và uống một ly nước. Ý tưởng của bức tranh là để cho mọi người thấy tất cả những đứa trẻ luôn tràn đầy cảm xúc, niềm vui và tình cảm. Đó là những gì chúng có. Sức cuốn hút của chúng còn lớn hơn những con thú cưng. Rất ít người có thể cưỡng lại sự thu hút của một đứa trẻ nhỏ. The Page of Cups rất tình cảm, và nó thể hiện chúng một cách tự do. Điều quan trọng hơn, lá bài cũng đại diện cho những mối quan hệ mới. Đó là ý chính lá bài muốn nói tới. Bạn có khả năng gặp một người mới, cho dù đó là một người bạn hay một người tiềm năng. Định mệnh đang đưa đến cho bạn một lối thoát khỏi thực tại, vậy nên hãy sửa sang lại bản thân và chuẩn bị đón nhận một ai đó mới trong cuộc đời bạn, bất kể đó là loại mối quan hệ nào.",
+        "daycard": "Be gentle with yourself today and be sure to set aside some time for daydreaming. It's ok to say \"no\" to invitations, or to leave an unpleasant or uncomfortable situation. Having good emotional boundaries is essential to restoring your energy on days like today."
+      },
+      "meta": {
+        "symbols": [
+          "cup",
+          "fish",
+          "lily",
+          "pool"
+        ],
+        "colors": [
+          "blue",
+          "pink"
+        ]
+      }
+    },
+    {
+      "id": "tarot_c12",
+      "xmlId": 48,
+      "number": 12,
+      "title": "Knight of Cups",
+      "image": "tarot_c12.png",
+      "arcana": "minor",
+      "suit": "cups",
+      "element": "water",
+      "keywords": {
+        "upright": "Lịch sự, tao nhã. Nhạy cảm.",
+        "reversed": "Đa cảm, quá nhạy cảm. Mơ mộng."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "The Knight of Cups mô tả một chàng trai trẻ, lịch lãm bên trong bộ vest Tuxedo, tay cầm một ly rượu Martini. Các từ khóa của lá bài là sự tinh tế và nhạy cảm. Anh chàng đó rất quyến rũ. Những chiếc cốc đại diện cho cảm xúc và các mối quan hệ, đó là những gì con người ta giữ ở bên trong họ. Cảm xúc giống như chất lỏng ở bên trong chiếc cốc, các mối quan hệ là chiếc cốc, giúp xác định hình dáng của chất lỏng. Vậy, trở lại với lá Knight này, anh ta là sự điển hình của một người rất lãng mạn, người có thể làm thơ, tạo nên những câu ngôn tình. Anh ta có một sự quyến rũ đặc biệt. Anh ta thường cho đi nhiều hơn nhận lại. Anh ấy quan tâm tới những nhu cầu của bạn, hoặc ít nhất khiến cuộc sống của bạn trở nên thoải mái hơn. Vì vậy, hãy đánh giá cao tất cả những gì anh ấy đã làm. Nhược điểm của anh chàng này, đó có thể là sự thiếu thiếu chắc chắn trong cảm xúc, điều này khiến cho mọi người khó có thể biết được ý muốn thực sự của anh ta là gì. Lúc mọi chuyện tồi tệ, anh ta có thể rất bất ổn, có thể dẫn đến sự bất cần và ghen tuông. Nhưng anh ta là một chàng trai tốt bụng. Đôi khi anh ta có thể không nhận ra mình chưa hề trưởng thành, và các cô gái rất dễ sa vào cám dỗ của anh ấy, vì anh ta rất ngọt ngào. Đôi khi, điều anh chàng này cần nhất, đó là có ai đó nói thẳng cho anh ta nghe những sự thật phũ phàng. Anh ấy không biết đón nhận những thông điệp hay gợi ý, chỉ có sự thật phũ phàng mới có thể giúp anh ấy tỉnh ngộ. Mọi người đều tìm được chiến thắng của mình bằng cách nhìn vào thực tế, còn bạn? Nếu đây là bạn, đừng tự lừa dối chính mình.",
+        "daycard": "Today is a great day for creative play and for spending time with people you love. You have a lot of love and passion flowing through you, find ways to share it. It's not a great day for big decisions however; the dreamy energy surrounding you today could make something seem better than it actually is."
+      },
+      "meta": {
+        "symbols": [
+          "cup",
+          "horse",
+          "fish",
+          "river",
+          "mountain",
+          "armor",
+          "wing"
+        ],
+        "zodiac": [
+          "pisces"
+        ],
+        "colors": [
+          "blue",
+          "grey"
+        ]
+      }
+    },
+    {
+      "id": "tarot_c13",
+      "xmlId": 49,
+      "number": 13,
+      "title": "Queen of Cups",
+      "image": "tarot_c13.png",
+      "arcana": "minor",
+      "suit": "cups",
+      "element": "water",
+      "keywords": {
+        "upright": "Thương yêu. Thấu cảm.",
+        "reversed": "Băng vệ sinh cảm xúc. Mối quan hệ không rõ ràng."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "The Queen of Cups là một kiểu người mẹ, yêu thương và nhân từ. Cô ấy luôn mỉm cười và tìm cách giúp đỡ người khác. Cô ấy sẽ nuôi cả một khu phố nếu cô ấy có thể. Cô ấy sẽ nhận nuôi những con thú đáng thương nếu có thể. Cô ấy biết rằng cuộc sống quá ngắn để nói không với những gì bạn muốn, và cô ấy luôn tìm cách mang tình yêu thương đến tất cả mọi người. Con người này ấm áp, tràn đầy tình yêu và cô ấy biết chia sẻ điều này cùng với sự thành thật là cách tuyệt vời nhất để cải thiện đời sống của mọi người. Cô ấy là người vị tha nhất trong các lá bài hoàng gia. Cũng có lúc cô ấy quá sức, giống như thể cô ấy cố gắng trao đi tình yêu của mình cho những người không bao giờ đáp lại điều gì cả. Tại sao cô ấy luôn không được đáp lại tình cảm? Đây có thể là bất cứ ai. Và bài học cho bạn, đó là bạn cần phải quyết đoán hơn, lựa chọn những người biết trân trọng tình cảm của bạn, đáp lại tình cảm đó, nếu không, họ sẽ chỉ lợi dụng nó. Bạn không cần thay đổi con người bạn, bạn chỉ cần sáng suốt hơn về việc lựa chọn ai là người xứng đáng để trao tình cảm.",
+        "daycard": "Today is a day to nourish and nurture your self. Spending time in or near water will be especially soothing, so go to the beach or have a long bath. By caring for your self now, you will build the strength to be there for others when they need you. Don't underestimate the importance of self-care!"
+      },
+      "meta": {
+        "symbols": [
+          "cup",
+          "crown",
+          "throne",
+          "river"
+        ],
+        "zodiac": [
+          "cancer"
+        ],
+        "colors": [
+          "blue",
+          "purple"
+        ]
+      }
+    },
+    {
+      "id": "tarot_c14",
+      "xmlId": 50,
+      "number": 14,
+      "title": "King of Cups",
+      "image": "tarot_c14.png",
+      "arcana": "minor",
+      "suit": "cups",
+      "element": "water",
+      "keywords": {
+        "upright": "Quan tâm, cảm thông. Ngoại giao.",
+        "reversed": "Vô cảm. Hống hách."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "The King of Cups chỉ ra một hoàn cảnh mà con người ta tự kiểm soát cảm xúc. Con người đó kiểm soát hoàn toàn cảm xúc của bản thân, điều hướng nó phù hợp hoàn hảo với hoàn cảnh. Không giống như những kẻ bị thao túng, thù hận hay bị kiểm soát, con người này học được cách yêu chính mình để không cần những thứ tình cảm nhảm nhí. Hãy tưởng tượng như đứa trẻ nhỏ phải ăn vạ hoặc hờn dỗi để có được điều chúng muốn. Đó là điều mà The King of Cups không làm được, bởi vì nó không cần thiết, anh ấy không cần nó. Không giống như những người nhắn tin hàng trăm lần chỉ vì không nhận được câu trả lời tin nhắn đầu tiên trong vòng 10 giây và chẳng thèm quan tâm đến lý do. The King of Cups cho thấy sự hợp lý. Anh ấy không cho phép cảm xúc kiểm soát bản thân, nhưng ai cũng nhận ra được rằng anh ấy sống rất tình cảm và đam mê.",
+        "daycard": "If there is a difficult conversation you've been putting off, today is a good day to have it. You have a very good understanding of your emotions. You can feel deeply without being swept away by those feelings. You can also listen easily, with compassion and empathy to another's point of view. Maybe the difficult conversation you need to have is with your self."
+      },
+      "meta": {
+        "symbols": [
+          "crown",
+          "cup",
+          "throne",
+          "fish",
+          "ocean",
+          "boat"
+        ],
+        "zodiac": [
+          "scorpio"
+        ],
+        "colors": [
+          "blue",
+          "red",
+          "yellow"
+        ]
+      }
+    },
+    {
+      "id": "tarot_s01",
+      "xmlId": 51,
+      "number": 1,
+      "title": "Ace of Swords",
+      "image": "tarot_s01.png",
+      "arcana": "minor",
+      "suit": "swords",
+      "element": "air",
+      "keywords": {
+        "upright": "Những ý tưởng. Kiến thức, hiểu biết.",
+        "reversed": "Sự dối trá, lừa gạt. Thiếu sót thông tin."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "The Ace of Swords mô tả hình ảnh một chiếc cưa máy, bởi vì chiếc cưa này thực sự rất tuyệt. Kiếm là một vật dụng dùng để cắt, và chiếc cưa cũng vậy. Lá bài nói về những ý tưởng và kiến thức. Bạn sẽ nhận được một tín hiệu, một thông tin tuyệt vời nào đó đến với não bạn bằng một cách nào đó. Như thể ai đó cấy ghép những ý tưởng, những suy nghĩ tuyệt vời và những biểu tượng xuất sắc vào trong đầu bạn. Và tất cả những thứ đó bạn đều có thể sử dụng, rất tuyệt, không có gì thừa cả. Vì vậy, điều đúng đắn mà bạn nên làm là đưa những suy nghĩ đó thành hành động, bởi vì bộ kiếm cũng nói về những hành như là kết quả của suy nghĩ trong chúng ta. Một thái độ tích cực về sự chiến thắng là khía cạnh rất quan trọng của bất kỳ sự nỗ lực nào. Henry Ford đã nói: \"Cho dù bạn nghĩ mình có thể hay không thể, bạn đã đúng\".",
+        "daycard": "You are very clear headed today. It's a good time to look at the big picture of your life. What do you most deeply value? Are your values reflected in how you spend your time and energy? If not, today is a great day to rearrange your priorities."
+      },
+      "meta": {
+        "symbols": [
+          "sword",
+          "crown",
+          "yod",
+          "cloud",
+          "hand",
+          "mountain",
+          "olive branch",
+          "palm"
+        ],
+        "colors": [
+          "white",
+          "blue",
+          "yellow"
+        ]
+      }
+    },
+    {
+      "id": "tarot_s02",
+      "xmlId": 52,
+      "number": 2,
+      "title": "Two of Swords",
+      "image": "tarot_s02.png",
+      "arcana": "minor",
+      "suit": "swords",
+      "element": "air",
+      "keywords": {
+        "upright": "Né tránh. Bế tắc.",
+        "reversed": "Tình thế ép buộc. Sự im lặng."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "The 2 of Swords nói về sự tránh né, bế tắc và thiếu quyết đoán. Trên lá bài là hình ảnh một chiếc kéo, có một đứa trẻ đang cầm một quả bom hẹn giờ với hai sợi dây. Bạn sẽ cắt sợi dây nào? Một sợi sẽ cứu thoát cả hai, còn sợi kia thì ngược lại. Nếu không cắt, trái bom cũng sẽ nổ và giết đứa bé. Cũng có thể đó chỉ là một cú lừa. Đây là một loại diễn biến tâm lý xảy ra trong đầu chúng ta khi bản thân không thể quyết định điều gì đó. Chúng ta quá sợ hãi khi đưa ra quyết định chọn một cái gì đó, vì chúng ta sợ sẽ làm hỏng mọi chuyện. Mỗi sự lựa chọn đều có những ưu nhược điểm, vậy nên để đưa ra quyết định thực sự là một khó khăn. Nhưng đôi khi điều này không có thật. Chỉ đơn giản là mọi người không muốn đưa ra quyết định. Vì vậy, bạn phải tự hỏi bản thân, điều gì sẽ xảy ra nếu bạn không đưa ra quyết định? Và điều tồi tệ nhất sẽ xảy ra là gì nếu bạn lựa chọn 1 trong 2 cách? Hãy trung thực với bản thân. Điều gì thực sự ngăn cản bạn thực hiện lựa chọn này? Có phải chỉ là bạn đang thiếu sự quyết đoán? Nếu vậy, chỉ cần chọn một cách và đi, chạy theo con đường đó. Đừng trở thành một kẻ hèn kém, hãy cứ chọn một, nếu sai, hãy điều chỉnh nó sau.",
+        "daycard": "Think before you communicate today. It's likely that you'll decide to say nothing at all, or hold off on making a decision until another day. That's OK. Give yourself the space and time you need to think things through clearly."
+      },
+      "meta": {
+        "symbols": [
+          "ocean",
+          "sword",
+          "mountain",
+          "moon",
+          "blindfold"
+        ],
+        "planet": [
+          "moon"
+        ],
+        "zodiac": [
+          "libra"
+        ],
+        "colors": [
+          "yellow",
+          "grey",
+          "blue"
+        ]
+      }
+    },
+    {
+      "id": "tarot_s03",
+      "xmlId": 53,
+      "number": 3,
+      "title": "Three of Swords",
+      "image": "tarot_s03.png",
+      "arcana": "minor",
+      "suit": "swords",
+      "element": "air",
+      "keywords": {
+        "upright": "Nỗi đau, sự buồn phiền. Sự mất mát, sự thất bại.",
+        "reversed": "Sự hi sinh vô nghĩa. Không thể buông bỏ."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "The 3 of Swords cho thấy hình ảnh một con búp bê voodoo với ba chiếc đinh xuyên qua tim. Nó chủ yếu đại diện cho nỗi buồn và sự mất mát. Và vì bộ kiếm nói về những suy nghĩ, ý tưởng, nên đây thực sự là một loại \"xung đột\" - nỗi đau và sự mâu thuẫn. Nó hoàn toàn nằm trong tầm kiểm soát của bạn. Bởi lẽ, điều này là cách bạn cảm nhận khi đối mặt với bất kỳ sự mất mát nào. Ví dụ, khi bạn làm tốt điều gì đó và trở nên phấn khích về suy nghĩ mình là \"the one\", đó là cách dễ dàng nhất để tạo nên một sự thất vọng lớn. Điều này cũng có thể bắt nguồn từ một niềm hi vọng hay sự kỳ vọng về một ai đó khi còn chưa chịu suy nghĩ \"Tôi sẽ xem liệu người này có phải là người tôi muốn bên cạnh hay không\". Bạn có thấy những gì bạn nhận được bây giờ? Ngoài ra, một số người trải qua một thất bại và họ phải mất cả đời để vượt qua chỉ vì họ tin rằng họ không thể. Đau lắm phải không? Nhưng họ không chịu nghĩ về những lần khác, những lần tương tự, họ cũng đã đau, và đã vượt qua. Họ đã sống sót vượt qua những điều đó. Lần này cũng vậy. Vì vậy, hãy nghĩ về nó ở lần tới khi bạn lại rơi vào đau buồn.",
+        "daycard": "Something in your life is harmful and you know it. Today it is time to let it go. It's going to hurt, but this release is also going to create beautiful space for something better. The sooner you can let go, the sooner you'll be able to heal."
+      },
+      "meta": {
+        "symbols": [
+          "sword",
+          "cloud",
+          "heart"
+        ],
+        "planet": [
+          "saturn"
+        ],
+        "zodiac": [
+          "libra"
+        ],
+        "colors": [
+          "grey",
+          "red"
+        ]
+      }
+    },
+    {
+      "id": "tarot_s04",
+      "xmlId": 54,
+      "number": 4,
+      "title": "Four of Swords",
+      "image": "tarot_s04.png",
+      "arcana": "minor",
+      "suit": "swords",
+      "element": "air",
+      "keywords": {
+        "upright": "Nghỉ ngơi. Khôi phục, bình phục.",
+        "reversed": "Căng thẳng quá mức. Cần sự nghỉ ngơi."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "The 4 of Swords cho ta thấy hình ảnh của một đội ngũ bác sĩ. Các từ khóa của lá bài là nghỉ ngơi và phục hồi. Vậy làm thế nào để áp dụng điều này cho tình huống của bạn? Lá bài nhắc nhở rằng bạn cần cân nhắc giữa bộn bề công việc và thời gian nghỉ ngơi của mình. Nếu không, bạn sẽ kiệt sức. Bạn sẽ muốn tránh điều đó, bởi vì nó khiến bạn mất đi sự sáng suốt khi đối mặt với những tình huống. Vì thế, bạn cần phải thoát khỏi thói quen của bản thân, để giảm bớt căng thẳng, nó giúp bạn luôn có năng lượng khi làm việc. Một cách để thực hiện điều này, đó là giữ cho mọi thứ quanh bạn vui vẻ, và vui vẻ dường như không giống công việc. Nếu bạn đang vui vẻ, điều này dường như không có ích với bạn. Nếu mọi thứ quá khó khăn, hãy lùi lại một bước, bình phục bản thân rồi quay lại cuộc chơi của mình. Rũ sạch rồi thử lại. Một điều khác cần chú ý trong lá bài là bộ kiếm, nó cũng có thể biểu thị việc bạn đang suy nghĩ quá nhiều về một vấn đề, đặc biệt là những thứ bạn cảm thấy bế tắc, không tìm ra câu trả lời. Đôi khi điều tốt nhất bạn có thể làm là cho tâm trí nghỉ ngơi một thời gian để những câu trả lời tìm đến với bạn. Nó giống như việc cố gắng đuổi theo một con mèo. Nếu để con mèo yên một mình, nó sẽ đến với bạn.",
+        "daycard": "Calm your mind today. Take time to let your thoughts settle and your ideas mature. Taking time for mental restoration now, will help you focus and stay motivated in the days to come."
+      },
+      "meta": {
+        "symbols": [
+          "sword",
+          "stained glass",
+          "tomb"
+        ],
+        "planet": [
+          "jupiter"
+        ],
+        "zodiac": [
+          "libra"
+        ],
+        "colors": [
+          "grey",
+          "yellow"
+        ]
+      }
+    },
+    {
+      "id": "tarot_s05",
+      "xmlId": 55,
+      "number": 5,
+      "title": "Five of Swords",
+      "image": "tarot_s05.png",
+      "arcana": "minor",
+      "suit": "swords",
+      "element": "air",
+      "keywords": {
+        "upright": "Vụ lợi cá nhân. Điều ô nhục, mất danh dự.",
+        "reversed": "Đánh giá thiệt hại. Sự quyết tâm, nghị quyết, quyết định."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "The 5 of Swords mô tả một ninja tấn công một người phụ nữ không có sự phòng bị. Các ninja bị coi là không có danh dự trong xã hội Nhật Bản, nhưng đó là những hiểu nhầm cũng như các mặt tiêu cực trong văn hóa Nhật Bản. Các từ khóa của lá bài là sự vụ lợi cá nhân và không có danh dự. Lá bài cho thấy ai đó đang làm những việc lén lút và không trung thực, và ninja rất giỏi trong việc này. Đó là cách mà họ hoạt động. Cách để đánh bật sự mất cân bằng của một người không trung thực, đó là chiếu ánh sáng vào sự thật. Chú ý vào những điều nổi bật. Bạn càng sử dụng trí tuệ và tìm ra những bằng chứng cho sự không trung thực, bạn càng dễ dàng khiến cho kẻ này phải lộ diện và dần đi đến sự thật. Họ sẽ bị mất cân bằng và trượt đi. Công việc của bạn chỉ là gọi họ ra để ngừng những hoạt động lén lút của họ.",
+        "daycard": "Watch out for a need to win or be right today. Though \"winning\" may be gratifying in the moment, your ego-based stubbornness will get in your own way eventually. It's OK to say, \"Actually, you're right\" or \"I need your help\". It's not a sign of incompetency or weakness; it's a sign of growth."
+      },
+      "meta": {
+        "symbols": [
+          "sword",
+          "cloud",
+          "ocean",
+          "mountain"
+        ],
+        "planet": [
+          "venus"
+        ],
+        "zodiac": [
+          "aquarius"
+        ],
+        "colors": [
+          "blue",
+          "grey",
+          "red",
+          "green"
+        ]
+      }
+    },
+    {
+      "id": "tarot_s06",
+      "xmlId": 56,
+      "number": 6,
+      "title": "Six of Swords",
+      "image": "tarot_s06.png",
+      "arcana": "minor",
+      "suit": "swords",
+      "element": "air",
+      "keywords": {
+        "upright": "Trốn thoát, lối thoát. Sự giải thoát.",
+        "reversed": "Không lối thoát. Trì hoãn chuyến đi."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "The 6 of Swords nói về sự chạy trốn và giải thoát. Lá bài cho thấy hình ảnh một chiếc trực thăng được sử dụng bởi lực lượng giải cứu đặc biệt của không quân Hoa Kỳ với 6 chiếc cánh quạt. Ở bất kỳ hoàn cảnh nào, lá bài cho thấy một lối thoát khỏi những tình huống bất lợi, đưa bản thân sang một tình huống thuận lợi hơn. Với lá bài Raider-Waite truyền thống, chúng ta thấy hình ảnh một người phụ nữ và một đứa trẻ trên chiếc thuyền, nó thể hiện một sự bỏ đi để trì hoãn hoặc trốn tránh tạm thời. Một điều quan trọng khác, đó là bạn không nên mang theo quá nhiều hành lý cho chuyến đi này. Bởi vậy, trong bất kỳ hoàn cảnh khó khăn nào, khi thực hiện lá bài này, bạn đều thấy những gánh nặng được vơi đi rất nhiều. Hãy bỏ đi và đừng mang theo những gánh nặng không cần thiết từ quá khứ. Nhìn về tương lai để bạn không lặp lại sai lầm của quá khứ và hãy bắt đầu đi lên từ chính những sai lầm đó.",
+        "daycard": "You don't have to do everything yourself today. You are not alone; there are people that care about you. Reach out and ask for help. It's amazing how comforting a little support can feel."
+      },
+      "meta": {
+        "symbols": [
+          "boat",
+          "ocean",
+          "sword",
+          "staff"
+        ],
+        "planet": [
+          "mercury"
+        ],
+        "zodiac": [
+          "aquarius"
+        ],
+        "colors": [
+          "blue",
+          "grey",
+          "yellow"
+        ]
+      }
+    },
+    {
+      "id": "tarot_s07",
+      "xmlId": 57,
+      "number": 7,
+      "title": "Seven of Swords",
+      "image": "tarot_s07.png",
+      "arcana": "minor",
+      "suit": "swords",
+      "element": "air",
+      "keywords": {
+        "upright": "Bất lương, nhục nhã, dối trá. Ẩn trốn.",
+        "reversed": "Bị phát hiện. Đối diện với hậu quả."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "The 7 of Swords cho thấy một bóng hình của một sát thủ giấu mặt cùng với 7 thanh kiếm. Các từ khóa của lá bài là sự ẩn trốn và sự không trung thực. Thông thường, nó đề cập đến một người đang lừa dối bạn. Sự lừa dối có thể ở bất kỳ hình thức nào. Có những điều mà mọi người không muốn bạn biết, có kẻ lợi dụng, có rất nhiều loại hành động khác nhau và thật khó để bạn nhận ra tất cả chúng. Vì vậy, cách dễ dàng nhất để nhận ra điều này là chỉ chú ý tới những hành động của họ thay vì lời nói của họ. Nếu hành động của họ không trùng khớp với lời nói, thì họ đang nói dối bạn. Vì vậy, hãy đặc biệt chú ý tới những điều đó. Cách tốt nhất để chống lại những người này là chiếu ánh sáng vào sự thật mà họ đang giấu diếm, đặc biệt khi bạn có bằng chứng. Đôi khi những kẻ này sẽ cố đóng vai nạn nhân, giống như việc họ thể hiện để có được lòng thương hại từ những người khác. Đó là lý do tại sao bạn cần bằng chứng. Đừng ngại ngần lôi chúng ra ánh sáng, nếu không trong mắt chúng, bạn sẽ mãi chỉ là nạn nhân.",
+        "daycard": "Today is a good day to keep things to yourself. Spend time examining your thoughts carefully before speaking out. You may find that your motivation is less than honourable, or that more research is required to learn the truth."
+      },
+      "meta": {
+        "symbols": [
+          "sword"
+        ],
+        "planet": [
+          "moon"
+        ],
+        "zodiac": [
+          "aquarius"
+        ],
+        "colors": [
+          "yellow",
+          "red"
+        ]
+      }
+    },
+    {
+      "id": "tarot_s08",
+      "xmlId": 58,
+      "number": 8,
+      "title": "Eight of Swords",
+      "image": "tarot_s08.png",
+      "arcana": "minor",
+      "suit": "swords",
+      "element": "air",
+      "keywords": {
+        "upright": "Sự hạn chế, bế tắc. Ngờ vực, do dự.",
+        "reversed": "Giải phóng, tự do. Sự đột phá."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "The 8 of Swords cho thấy một chiếc áo dành cho các tù nhân nguy hiểm bị ghim vào tường bởi 8 mũi nhọn. Các từ khóa của lá bài là sự hạn chế và sự ngờ vực. Các lá bài thường tượng trưng cho một dạng lời tiên tri tự hoàn thành hoặc một sự áp đặt. Tất cả điều này liên quan đến diễn biến tâm lý và suy nghĩ của bạn. Hoặc đôi khi là cách thức bạn hành động trong cuộc sống. Thực tế của vấn đề nằm ở kết quả cuối cùng của nó. Thành công tùy thuộc vào bạn. Liệu bạn có chấp nhận bất cứ kết quả nào mà số phận đưa đến cho bạn hay bạn sẽ quyết định rèn giũa vận mệnh của mình? Nó có thể được hoàn thành, chỉ cần bạn sẵn sàng nỗ lực thử một cách mới và thực hiện điều đó một cách chăm chỉ. Vì vậy, nhà tù này chính là tâm trí của bạn. Bạn sẽ chấp nhận bất kỳ kết cục nào, hay phá vỡ vòng lặp đó bằng cách can thiệp vào vận mệnh của chính mình?",
+        "daycard": "If you're feeling limited or victimized today, examine the stories you tell yourself. It's likely that you'll discover that it's your own inner critic, or wounded inner child, that is stopping you from moving forward more than any external force. You hold the key to your own progress."
+      },
+      "meta": {
+        "symbols": [
+          "blindfold",
+          "sword",
+          "castle",
+          "pool"
+        ],
+        "planet": [
+          "jupiter"
+        ],
+        "zodiac": [
+          "gemini"
+        ],
+        "colors": [
+          "grey",
+          "blue",
+          "red"
+        ]
+      }
+    },
+    {
+      "id": "tarot_s09",
+      "xmlId": 59,
+      "number": 9,
+      "title": "Nine of Swords",
+      "image": "tarot_s09.png",
+      "arcana": "minor",
+      "suit": "swords",
+      "element": "air",
+      "keywords": {
+        "upright": "Lo lắng. Cảm giác tội lỗi.",
+        "reversed": "Nghi ngờ bản thân. Không tin vào trực giác."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "Sự thất bại trước một đối thủ mạnh hơn. Sự chậm chạp, sự chuẩn bị không hoàn hảo trước một thử thách.",
+        "deckNote": "Trong lá bài 9 of Swords, chúng ta thấy hình ảnh một đứa bé nằm trong một chiếc cũi, ngay phía trên là một chiếc đu quay treo đồ chơi treo đầy những thanh kiếm. Các từ khóa của lá bài là sự lo lắng và tội lỗi. Vì vậy, trong hoàn cảnh đó, có hai điều cần chú ý tới. Thứ nhất, đó là sự lo lắng rằng chiếc đu quay sẽ rơi, hoặc em bé sẽ tự làm mình bị thương khi chơi với chiếc đu quay đó. Và cảm giác tội lỗi giống như tất cả những chuyện xảy ra là do lỗi của bạn, rằng bạn vốn đã có thể ngăn chặn chuyện này, hoặc cảm giác chính bạn đã khiến mọi chuyện rơi vào tình cảnh này. Có một vài bài học được rút ra từ lá bài. Đầu tiên, phải nhớ rằng, lo lắng không bao giờ thay đổi được kết quả. Mặc dù bạn có thể lo lắng chuyện gì đó xảy ra, nhưng chuyện đó sẽ chỉ là sự ảo tưởng cho tới khi nó thực sự xảy ra. Tất cả những gì bạn đang lo lắng chỉ là hư cấu, tưởng tượng. Nó ở trong đầu bạn. Rất nhiều sự căng thẳng sẽ được giải tỏa khi bạn nhận ra sự lo lắng không hề giúp ích gì cho bạn. Nó không giúp được gì cả, không cho bạn sự lạc quan, cũng không giúp bạn trở nên tốt hơn. Vậy nên, đừng lo lắng nữa. Đừng lo lắng những điều mà nó chưa hề xảy ra. Bởi bạn càng lo lắng, chuyện đó sẽ càng xảy ra nhanh hơn như việc hoàn thành một lời tiên tri, một sự dự báo. Nhớ rằng, cho tới khi điều đó xảy ra, tất cả chỉ là sự tưởng tượng của bạn.",
+        "daycard": "It's time to start getting to the roots of your worry. There is something you've been pushing down or trying to ignore, but it's not working for you anymore. Your worries creep in when you're trying to sleep, disrupt your appetite, create so much noise in your mind. A good way to start facing what's bothering you is to write it down. From there you can decide if there's something you can do about it, or choose to just let it go."
+      },
+      "meta": {
+        "symbols": [
+          "sword",
+          "rose"
+        ],
+        "planet": [
+          "mars"
+        ],
+        "zodiac": [
+          "gemini"
+        ],
+        "colors": [
+          "black",
+          "blue"
+        ]
+      }
+    },
+    {
+      "id": "tarot_s10",
+      "xmlId": 60,
+      "number": 10,
+      "title": "Ten of Swords",
+      "image": "tarot_s10.png",
+      "arcana": "minor",
+      "suit": "swords",
+      "element": "air",
+      "keywords": {
+        "upright": "Tâm lý nạn nhân",
+        "reversed": "Sự tái phạm, sự trở lại. Khởi đầu mới."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "The 10 of Swords cho thấy hình ảnh hiện trường vụ án được vẽ bằng sơn trắng và 10 thanh kiếm cắm ở đó, nó sẽ cho chúng ta thấy một vài điều. Thứ nhất, nó là thẻ số 10, là lá cuối cùng trong bộ số, vì vậy nó hàm ý rằng \"đây là sự kết thúc\". Từ đó, nó có thể là một sự kết thúc của một điều gì đó khủng khiếp. Một điều khác mà lá bài ngụ ý, đó là \"không có gì có thể tệ hơn thế này được nữa\". Điều tồi tệ nhất đã xảy ra rồi. Người chết cũng đã chết. Từ khóa của lá bài là \"tâm lý nạn nhân\". Đó là một khía cạnh khác. Người ta sẽ cảm thấy mình là một nạn nhân, và tiếp tục cảm thấy như vậy dù bất kể chuyện gì đang xảy ra hay đã xảy ra. Nó giống như ngày tận thế. Bởi thanh kiếm là đại diện cho ý tưởng và kiến thức, vậy nên tất cả chuyện này có thể là vấn đề của tâm trí và sự nhận thức. Điều cuối cùng mà lá bài đưa ra là một cái gì đó sẽ kết thúc một cách rất tồi tệ. Cũng như vậy, nếu bạn đang lao theo con đường này, kết thúc của bạn cũng sẽ giống như người chết trong lá bài. Nó sẽ rất khó chịu và mất một khoảng thời gian để phục hồi. Nó như một lời cảnh báo bạn chuẩn bị phải đối mặt với một hoàn cảnh đầy khó khăn. Hãy chuẩn bị thật kỹ. Và lần này, đừng đóng vai nạn nhân.",
+        "daycard": "It's time to admit that something is over. It's time to let it go. Stop thinking about it. Stop talking about it. There's no need to get in the last word. Let it go and move on. If you don't you'll only be dragging out your own suffering. \nSomething new is awaiting you! Create space to let it in."
+      },
+      "meta": {
+        "symbols": [
+          "mountain",
+          "sword",
+          "ocean",
+          "sun"
+        ],
+        "planet": [
+          "sun"
+        ],
+        "zodiac": [
+          "gemini"
+        ],
+        "colors": [
+          "black",
+          "brown",
+          "red",
+          "yellow"
+        ]
+      }
+    },
+    {
+      "id": "tarot_s11",
+      "xmlId": 61,
+      "number": 11,
+      "title": "Page of Swords",
+      "image": "tarot_s11.png",
+      "arcana": "minor",
+      "suit": "swords",
+      "element": "air",
+      "keywords": {
+        "upright": "Suy ngẫm. Lo lắng, thận trọng. Trung thực.",
+        "reversed": "Sự hiểu lầm. Tự đánh lừa bản thân."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "The Page of Swords mô tả một anh chàng trinh sát trẻ và một bộ dao Thụy Sĩ. Các từ khóa của lá bài là sự suy nghĩ và tính trung thực. Nhân vật này cho cảm giác là một con người rất khéo léo. Một người giải quyết các vấn đề một cách rõ ràng. Khía cạnh trung thực được thể hiện qua chàng trai trinh sát, đó là con người đáng tin cậy, dũng cảm, trung thành,... Họ là những con người có tiềm năng lớn, và thích học hỏi cách sử dụng các công cụ. Lá bài nói rằng: Hãy thu thập kiến thức, nếu bạn muốn. Chìa khóa của sự thành công nằm ở sự trải nghiệm, đặc biệt là trải nghiệm trong suy nghĩ. Họ cần từ tìm tòi, khám phá ra mọi thứ thay vì những câu trả lời có sẵn. Giải quyết vấn đề là điều mà The Page of Swords thích, nó trở thành một thử thách cá nhân. Họ chỉ đơn giản là muốn xem liệu họ có thể tìm ra cách sử dụng các công cụ. Nếu có cần sự giúp đỡ, điều tốt nhất nên làm là chỉ cho họ những dụng cụ giúp họ giải quyết vấn đề hơn là nói cho họ biết họ phải làm gì, ngay kể cả khi bạn biết rõ câu trả lời. Bạn phải dẫn dắt họ tới câu trả lời để họ cảm thấy như chính mình đã tìm ra nó.",
+        "daycard": "Today is a day for insights about your self and your life. There is the possibility you realize some truth that is difficult or painful. Be compassionate with yourself. You may want to seek guidance from a wise and trusted friend or teacher."
+      },
+      "meta": {
+        "symbols": [
+          "sword",
+          "cloud",
+          "bird",
+          "mountain"
+        ],
+        "colors": [
+          "blue",
+          "grey"
+        ]
+      }
+    },
+    {
+      "id": "tarot_s12",
+      "xmlId": 62,
+      "number": 12,
+      "title": "Knight of Swords",
+      "image": "tarot_s12.png",
+      "arcana": "minor",
+      "suit": "swords",
+      "element": "air",
+      "keywords": {
+        "upright": "Trực tiếp, nhắm về mục tiêu. Dứt khoát.",
+        "reversed": "Bảo vệ cho những điều sai trái. Bối rối."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "The Knight of Swords là sự trực tiếp và dứt khoát. Rất sắc bén và trung thực tới mức phũ phàng. Mặc dù anh ta có thể hơi quá trung thực đối với một số người, những lời nói của anh ta có thể gây tổn thương, nhưng nó mang theo sự thật và sự khôn ngoan nếu chúng ta đủ mạnh mẽ để xem xét về những lời nói đó. Vì vậy, nhiều người không thể chịu được những lời nói đó sẽ nghĩ anh ta là kẻ tệ chứ không thực sự lắng nghe những sự thật mà anh ta nói. Người hiệp sĩ này không quan tâm tới chiến thuật, nhưng sẽ nói cho bạn những điều bạn cần phải nghe. Đó chính là vấn đề, vì đa số mọi người sẽ bỏ qua nó, bởi đơn giản nó làm tổn thương tới cảm xúc của họ. Những gì bạn cần vào lúc này cũng giống như lá bài. Đừng ngại nói lên suy nghĩ của mình. Bạn có thể khéo léo sử dụng nghệ thuật giao tiếp, nó sẽ hữu ích trong nhiều tình huống, nhưng điều quan trọng là phải có sự kiên quyết. Hãy đứng lên vì chính mình và quyết đoán hơn. Đó chính là chìa khóa. Đừng trở nên quá hung hăng hay đẩy mọi người vào thế phòng thủ, cũng đừng thụ động hoặc để mọi người lợi dụng bạn. Quyết đoán, khẳng định bản thân và bạn sẽ loại bỏ được những người chỉ muốn lợi dụng bạn. Hãy thông minh và tính toán với những gì bạn nói.",
+        "daycard": "You know what you want today, and have the determination to get it. However, you should slow down and think your plan through. Though planning may seem boring to you right now, it could ultimately save you a lot of trouble in the long run. If you rush ahead, without considering the details, you are likely to say or do something that you'll regret later."
+      },
+      "meta": {
+        "symbols": [
+          "horse",
+          "armor",
+          "feather",
+          "sword",
+          "cloud",
+          "butterfly"
+        ],
+        "zodiac": [
+          "gemini"
+        ],
+        "colors": [
+          "blue",
+          "red",
+          "grey"
+        ]
+      }
+    },
+    {
+      "id": "tarot_s13",
+      "xmlId": 63,
+      "number": 13,
+      "title": "Queen of Swords",
+      "image": "tarot_s13.png",
+      "arcana": "minor",
+      "suit": "swords",
+      "element": "air",
+      "keywords": {
+        "upright": "Sắc sảo, tinh khôn. Thẳng thắn, quả quyết.",
+        "reversed": "Thiếu cái nhìn sâu sắc. Sự phê bình khắc nghiệt."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "The Queen of Swords là nữ hoàng của ý tưởng, tri thức, suy nghĩ và thông tin. Cô ấy luôn cho thấy sự hợp lý và trực quan. Cô ấy suy nghĩ về mọi thứ trước khi thực hiện chúng. Đôi khi cô ấy có vẻ lạnh lùng, như một vị thẩm phán, nhưng chỉ vì cô ấy đưa ra quyết định dựa trên việc cân nhắc mọi thứ trong đầu. Cô ấy nhìn vào những bằng chứng. Vì vậy, đúng, giống như một vị thẩm phán, cô ấy có thể cân nhắc những chuyện có lợi ích cho người mà cô ấy không thích hơn người mà cô ấy thích, dựa trên những bằng chứng và hoàn cảnh. Không có gì là việc tư cả. Các từ khóa trong lá bài này là sự sâu sắc, thấu đáo và sự thẳng thắn. Cô ấy không sợ làm tổn thương người khác khi nói ra sự thật. Cô ấy có thể khéo léo, nhưng cô ấy không hi sinh sự rõ ràng hay sự trực tiếp cho nghệ thuật giao tiếp. Cô ấy nói điều đó vì nó đúng. Mọi người phản ứng như thế nào với điều đó là việc của họ.",
+        "daycard": "Today is a day to think about what you really want, and to set yourself up to achieve it. Start eliminating the behaviours and distractions that keep interfering with your dreams.  Be honest with yourself about how you spend your time, and take action to start using it better."
+      },
+      "meta": {
+        "symbols": [
+          "crown",
+          "throne",
+          "bird",
+          "cloud",
+          "butterfly",
+          "angel"
+        ],
+        "zodiac": [
+          "libra"
+        ],
+        "colors": [
+          "blue",
+          "red",
+          "grey"
+        ]
+      }
+    },
+    {
+      "id": "tarot_s14",
+      "xmlId": 64,
+      "number": 14,
+      "title": "King of Swords",
+      "image": "tarot_s14.png",
+      "arcana": "minor",
+      "suit": "swords",
+      "element": "air",
+      "keywords": {
+        "upright": "Hợp lý. Chân thật.",
+        "reversed": "Suy nghĩ không rõ ràng. Những lời nói ác ý."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "The King of Swords là bậc thầy trong lĩnh vực của mình, đó là tư duy phân tích, tư duy phê bình, giải quyết vấn đề, khớp nối các dữ kiện và lý trí. Người này có khả năng là một nhà lý luận gia tuyệt vời, đôi khi những lý lẽ có thể hơi cùn, nhưng anh ấy có một cái đầu lạnh và suy nghĩ thông suốt mọi thứ. Anh ấy là một người giao tiếp tuyệt vời và có cách giải thích mọi thứ khiến chúng trở nên hợp lý. Người này có thể là một giáo viên, một lập trình viên, triết tra, luật sư hay một thẩm phán viên. Bởi vì anh ấy đặt lý trí cao hơn tình cảm, khiến cho đôi lúc anh ấy có vẻ xa cách với mọi người. Thậm chí đôi lúc anh ấy gặp khó khăn trong việc diễn đạt cảm xúc, nhất là những cảm xúc anh ấy không hiểu rõ. Vậy nên điều quan trọng khi tiếp xúc với những con người như thế này, đó là phải nhớ rằng họ không thể thể hiện cảm xúc như những người khác không có nghĩa là họ không có cảm xúc. Bạn phải học cách cảm nhận từ hành động thay vì lời nói của họ. Họ sẽ tìm cách để cho bạn thấy họ cảm thấy như thế nào. Nếu đây là bạn, hãy tìm cách để giải thích cho người khác hiểu điều này. Nếu họ vẫn không hiểu, bạn cần phải xem xét lại. Chỉ cần sử dụng những đánh giá của bạn. Nếu mọi người quá vô lý, vậy có đáng để bạn phải ở bên họ?",
+        "daycard": "If you have a difficult problem to solve, or a serious decision to make, today is a good day to do that. Your mind is calm and clear, and you'll be able to separate your feelings from the facts easily."
+      },
+      "meta": {
+        "symbols": [
+          "crown",
+          "throne",
+          "sword",
+          "bird",
+          "cloud",
+          "butterfly"
+        ],
+        "zodiac": [
+          "aquarius"
+        ],
+        "colors": [
+          "blue",
+          "red",
+          "grey",
+          "purple"
+        ]
+      }
+    },
+    {
+      "id": "tarot_p01",
+      "xmlId": 65,
+      "number": 1,
+      "title": "Ace of Pentacles",
+      "image": "tarot_p01.png",
+      "arcana": "minor",
+      "suit": "pentacles",
+      "element": "earth",
+      "keywords": {
+        "upright": "Sự thịnh vượng. Sự tín nhiệm, lòng tin.",
+        "reversed": "Yếu kém. Bỏ lỡ cơ hội."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "The Ace of Pentacles gợi ý cho bạn những cơ hội tiềm năng có thể mang lại cho bạn sự phát triển thịnh vượng trong cuộc sống của bạn. Đó có thể là tiền bạc hoặc cảm giác có nền tảng vững chắc. Điều này có thể là một dự án mới bắt đầu được thực hiện, có thể là một sự phát triển thuận lợi về tài chính, hoặc bạn sẽ trải nghiệm cảm giác thay đổi bản thân và bắt đầu hòa nhập hơn với môi trường xung quanh. Bạn có thể bắt đầu nhìn nhận mọi thứ theo một cách khác, nó cho phép cuộc sống của bạn bước sang một trang mới. Hình ảnh ngôi sao năm cánh to lớn giữa tấm bài như một biểu tượng kêu gọi bạn. Hãy nghĩ về điều đó. Vũ trụ đang gửi cho bạn một thông điệp về cơ hội mới, con đường mới, và mọi sự giúp đỡ đã được chuẩn bị sẵn trên con đường đó.",
+        "daycard": "Today is a day to nurture the seeds for what you want to have in the future. This can literally mean working in your garden. It can also mean beginning to learn a new skill or craft, starting to save money, arranging your living space in a new way, or doing something else that takes you closer to a future goal, particularly a goal related to security and abundance."
+      },
+      "meta": {
+        "symbols": [
+          "rose",
+          "path",
+          "pentacle",
+          "cloud",
+          "garden",
+          "lily",
+          "mountain",
+          "hand",
+          "flowers",
+          "arch"
+        ],
+        "colors": [
+          "white",
+          "yellow",
+          "green"
+        ]
+      }
+    },
+    {
+      "id": "tarot_p02",
+      "xmlId": 66,
+      "number": 2,
+      "title": "Two of Pentacles",
+      "image": "tarot_p02.png",
+      "arcana": "minor",
+      "suit": "pentacles",
+      "element": "earth",
+      "keywords": {
+        "upright": "Tung hứng, lừa gạt. Đình trệ.",
+        "reversed": "Vô ích. Không có kết quả."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "The 2 of Pentacles mô tả hình ảnh một con chuột chạy trong vòng bánh xe. Nó không đi đâu khác, không phải vì nó không có khả năng, mà vì nó đang kẹt trong một bánh xe xoay tròn, không đi tới đâu cả. Lá bài nói về trò tung hứng, sự đình trệ, và những sự kiện tương tự cứ lặp đi lặp lại. Bạn có thể tránh khỏi hoàn cảnh đó bằng cách làm một cái gì đó khác đi. Nó cũng gợi ý rằng nhiều chuyện tương tự sẽ xảy đến với bạn trong một thời gian ngắn, nhưng quan trọng, bạn phải nhận ra rằng điều này không xảy ra mãi mãi. Mọi thứ trong cuộc sống của bạn không thể chỉ dựa vào định mệnh. Bạn phải tự viết lên chính số phận của mình. Có một câu nói khác: \"Bạn càng làm việc chăm chỉ, bạn càng nhận được nhiều may mắn.\". Đừng cố gắng cho những thứ không thể có kết quả. Bạn phải thử những con đường mới, tiếp tục thử chúng và tiếp tục kiên trì cho đến khi có kết quả.",
+        "daycard": "Today will require you to be flexible. You have an end in mind, but the road to get there may be different from what you thought. As long as you don't get too attached to one way of doing things, you're going to be fine. Stay nimble. Enjoy the journey."
+      },
+      "meta": {
+        "symbols": [
+          "pentacle",
+          "infinity",
+          "boat",
+          "ocean"
+        ],
+        "planet": [
+          "jupiter"
+        ],
+        "zodiac": [
+          "capricorn"
+        ],
+        "colors": [
+          "blue",
+          "red",
+          "brown"
+        ]
+      }
+    },
+    {
+      "id": "tarot_p03",
+      "xmlId": 67,
+      "number": 3,
+      "title": "Three of Pentacles",
+      "image": "tarot_p03.png",
+      "arcana": "minor",
+      "suit": "pentacles",
+      "element": "earth",
+      "keywords": {
+        "upright": "Sự cộng tác. Làm việc.",
+        "reversed": "Sự phê bình khắc nghiệt. Sự không hợp tác."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "The 3 of Pentacles nói về sự hợp tác và công việc. Lá bài thường cho rằng bạn nên hoặc sẽ làm việc cùng với những người khác để hoàn thành một mục tiêu chung. Điều này thường có nghĩa là mọi người sẽ làm cả phần của bạn, và bạn cũng sẽ làm cả phần của họ chứ không chỉ riêng phần của bạn. Đôi khi, vì lợi ích nhóm, bạn phải truyền cảm hứng của mình cho những người khác hoặc là người đứng ra giải quyết vấn đề. Không có lý do gì để bạn phải làm tất cả công việc, cũng như không có lý do gì để bạn hi vọng ai đó làm tất cả công việc thay bạn. Hãy làm việc cùng với nhau. Hãy là một thành viên trong nhóm. Và khẳng định bản thân để những người khác thấy và cùng làm việc như một đội. Và giống như cách thức của bất kỳ nhóm nào, bạn có thể loại bỏ bất kỳ ai gây ra rắc rối nhiều hơn những gì họ làm được.",
+        "daycard": "Whatever you are currently working on, today take a step back to look at your long term vision. There is a good energy today for practical planning. Use it to make sure you are setting the right priorities and approaching your project in the best way. Don't be afraid to seek advice from a more experienced person; not only is asking for help not shameful, it's smart!"
+      },
+      "meta": {
+        "symbols": [
+          "pentacle",
+          "bench",
+          "rose",
+          "hammer",
+          "arch"
+        ],
+        "planet": [
+          "mars"
+        ],
+        "zodiac": [
+          "capricorn"
+        ],
+        "colors": [
+          "grey",
+          "brown"
+        ]
+      }
+    },
+    {
+      "id": "tarot_p04",
+      "xmlId": 68,
+      "number": 4,
+      "title": "Four of Pentacles",
+      "image": "tarot_p04.png",
+      "arcana": "minor",
+      "suit": "pentacles",
+      "element": "earth",
+      "keywords": {
+        "upright": "Tham lam. Kiểm soát.",
+        "reversed": "Lãng phí. Keo kiệt."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "The 4 of Pentacles mô tả bốn đồng tiền được khóa chặt bởi các dây xích. Số 4 thường nói về sự ổn định hơn số 3. Nó nói về sự ổn định trong tài chính, hoặc ít nhất là hướng sự tập trung về điều đó. Các từ khóa của lá bài là tham lam và kiểm soát. Ý tưởng của nó là giành quyền kiểm soát tài chính của bạn. Trở thành kẻ keo kiệt, hoặc ít nhất là có trách nhiệm hơn với đồng tiền bạn đang có. Mọi thứ trở thành sự tham lam chỉ khi bạn đẩy trách nhiệm này lên mức cực đoan và cố gắng tích trữ. Chìa khóa để làm chủ vấn đề tài chính là việc sử dụng số tiền bạn đang có, hoặc gia tăng số tiền bạn đang có. Cách nào hấp dẫn bạn hơn?",
+        "daycard": "Today be cautious about your health and finances. Remember how important your well being and long-term goals are to you. Even if you've slipped into some unhealthy habit or frivolous spending lately, you've still made some amazing progress and built a solid foundation for success. Today is a great day to get back on track."
+      },
+      "meta": {
+        "symbols": [
+          "crown",
+          "pentacle",
+          "town",
+          "castle",
+          "bench"
+        ],
+        "planet": [
+          "sun"
+        ],
+        "zodiac": [
+          "capricorn"
+        ],
+        "colors": [
+          "grey",
+          "red",
+          "yellow",
+          "black"
+        ]
+      }
+    },
+    {
+      "id": "tarot_p05",
+      "xmlId": 69,
+      "number": 5,
+      "title": "Five of Pentacles",
+      "image": "tarot_p05.png",
+      "arcana": "minor",
+      "suit": "pentacles",
+      "element": "earth",
+      "keywords": {
+        "upright": "Nghèo túng, tồi tàn. Thất vọng.",
+        "reversed": "Tâm lý của nạn nhân. Tuyệt vọng."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "The 5 of Pentacles cho ta thấy hình ảnh của một chiếc xe lăn. Nó là biểu thị cho sự nghèo đói, thất vọng, đôi khi cả bệnh tật. Có khả năng một hoặc nhiều trong số những điều đó khiến chúng ta rơi vào cảm giác tuyệt vọng. Chiếc xe lăn mô tả rất thích hợp về một tình huống nhất định mà chúng ta phải giành lấy niềm hạnh phúc, bởi lẽ mọi người đều quên rằng hạnh phúc là một sự lựa chọn. Mỗi ngày đều có những tai nạn, những điều đáng tiếc xảy ra khiến mọi người phải ngồi lên chiếc xe lăn. Điều này khiến họ mất đi tinh thần trong cuộc sống, đẩy họ vào sự trầm cảm. Nhưng đây có thực là sự kết thúc cho thế giới của họ? Không! Có rất nhiều người đã ngồi trên xe lăn và đi khắp thế giới, một số vẫn lướt sóng, nhảy dù. Cái nạng chống duy nhất, đó chính là tâm trí. Vậy, phải làm gì để biến tình huống bạn gặp phải trở thành một cái gì đó tốt hơn? Ngay cả những người nằm liệt giường cũng tìm thấy mục đích, đôi khi họ viết sách, chơi nhạc,... Giờ nhìn lại bản thân, vấn đề của bạn là gì, và làm sao bạn có thể để những vấn đề đó phiền tới mình như thế?",
+        "daycard": "Today let your fears and insecurities be a catalyst for change. If you've been feeling incompetent in your work, think about what skills or new work habits will help you feel more confident. If you've been ill, take a look at your lifestyle and make some practical plans for healthy changes. Though it may not feel good, your fear is a valuable tool showing where you need to make changes."
+      },
+      "meta": {
+        "symbols": [
+          "pentacle",
+          "snow",
+          "stained glass"
+        ],
+        "planet": [
+          "mercury"
+        ],
+        "zodiac": [
+          "taurus"
+        ],
+        "colors": [
+          "black",
+          "white",
+          "brown",
+          "yellow"
+        ]
+      }
+    },
+    {
+      "id": "tarot_p06",
+      "xmlId": 70,
+      "number": 6,
+      "title": "Six of Pentacles",
+      "image": "tarot_p06.png",
+      "arcana": "minor",
+      "suit": "pentacles",
+      "element": "earth",
+      "keywords": {
+        "upright": "Sự hào phóng. Lòng khoan dung.",
+        "reversed": "Tích trữ, dành dụm. Mong chờ vào sự bố thí."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "The 6 of Pentacles là hình ảnh một thẻ chơi BINGO với 6 biểu tượng Pentacles được sử dụng để che các con số. Lá bài đại diện cho sự hào phóng, từ thiện và giúp đỡ mọi người (hoặc là được nhận sự giúp đỡ). Hầu hết những lần lá bài xuất hiện, nó đề cập đến tiền bạc. Ý tưởng đằng sau lá bài này liên quan đến Nghiệp và những hoàn cảnh mà chuyện tài chính không quá tệ và bạn có thể hào phóng một chút với tiền bạc của mình. Và việc cho đi này có thể được thực hiện theo cách mà bạn muốn, chẳng có giới hạn nào ở đây cả, vậy nên dù chỉ là giúp đỡ những người xung quanh, hay mua một thanh kẹo cho một đứa trẻ, điều đó không thành vấn đề. Nó thậm chí có thể chỉ là đi hiến máu hoặc dành chút thời gian cho một người mà bạn không thích. Ý tưởng ở đây là về Nghiệp, vì vậy bằng cách cho đi thứ gì đó trong khi bạn đang ở một hoàn cảnh thuận lợi để làm điều đó, bạn sẽ có thể được nhận lại ở tương lai, trong những hoàn cảnh khó khăn của bản thân. Về mặt lý thuyết, tất cả mọi thứ bạn cho đi, bạn sẽ được nhận lại. Nó cũng ngụ ý rằng ai đó có thể có hành động giúp đỡ bạn.",
+        "daycard": "Be generous today. Give time or money as a way of expressing gratitude for all you've been given in the past. Your physical resources and health are both forms of energy. Keep that stream of energy flowing. It will keep coming back to you."
+      },
+      "meta": {
+        "symbols": [
+          "pentacle",
+          "scale",
+          "castle"
+        ],
+        "planet": [
+          "moon"
+        ],
+        "zodiac": [
+          "taurus"
+        ],
+        "colors": [
+          "red",
+          "yellow",
+          "purple"
+        ]
+      }
+    },
+    {
+      "id": "tarot_p07",
+      "xmlId": 71,
+      "number": 7,
+      "title": "Seven of Pentacles",
+      "image": "tarot_p07.png",
+      "arcana": "minor",
+      "suit": "pentacles",
+      "element": "earth",
+      "keywords": {
+        "upright": "Kiên nhẫn. Phần thưởng, sự báo ân.",
+        "reversed": "Từ bỏ. Không có phần thưởng, không nhận được gì."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "The 7 of Pentacles cho thấy một người đi bộ trên sườn núi. 7 đồng tiền được xếp dọc trên đường, vì vậy nếu người đó muốn lấy được tất cả, họ phải đi bộ dọc hết con đường đó. Anh ấy đi thu thập những đồng tiền như một người chủ. Các từ khóa của lá bài là sự kiên trì và phần thưởng. Đây là một lá bài rất đơn giản. Nỗ lực = phần thưởng. Nếu anh ta bỏ cuộc, anh ta sẽ không nhận được bất cứ phần thưởng nào cả. Điều này không chỉ áp dụng cho trường hợp của bạn, mà còn áp dụng được cho rất nhiều trường hợp khác nữa. Mọi thứ đều có thể được hoàn thành thông qua sự quyết tâm và chăm chỉ. Hãy nhìn người này một lần nữa, nếu anh ấy mệt mỏi và chỉ ngồi xuống đó, nhìn ngắm những đồng tiền, anh ấy sẽ chẳng thu về được gì cả. Phần thưởng là để nhận lấy, nó ở sẵn đó, bạn chỉ cần đứng dậy và đi lấy chúng. Vì vậy, hãy đứng dậy và đi. Các phần thưởng đang chờ bạn ở phía trước.",
+        "daycard": "Today pay attention to the feedback you're getting. Whether it's a work project, a new health plan, or a financial investment, look objectively at what's working well, and what could use adjustment. Don't let perceived failure get you down. Instead learn from your errors, make the necessary changes, and carry on."
+      },
+      "meta": {
+        "symbols": [
+          "staff",
+          "pentacle",
+          "leaves",
+          "mountain"
+        ],
+        "planet": [
+          "saturn"
+        ],
+        "zodiac": [
+          "taurus"
+        ],
+        "colors": [
+          "green",
+          "yellow",
+          "orange"
+        ]
+      }
+    },
+    {
+      "id": "tarot_p08",
+      "xmlId": 72,
+      "number": 8,
+      "title": "Eight of Pentacles",
+      "image": "tarot_p08.png",
+      "arcana": "minor",
+      "suit": "pentacles",
+      "element": "earth",
+      "keywords": {
+        "upright": "Cần cù. Sự tiến bộ.",
+        "reversed": "Thiếu sự công nhận. Không có tiến bộ."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "The 8 of Pentacles miêu tả một nghệ sĩ guitar huyền thoại. 8 biểu tượng Pentacles đại diện cho những nốt nhạc được đặt ở phía sau người nghệ sĩ. Các từ khóa là sự chăm chỉ và sự tiến bộ. Lá bài nói rằng bạn là một bậc thầy, nhưng là bậc thầy của chính bạn. Đó là việc bạn làm việc chăm chỉ để có thể làm chủ một công cụ nào đó, một điều nào đó, sau đó sử dụng kỹ năng và tài năng của mình để tiến bộ, đổi mới, và trở thành một huyền thoại. Khoa học đã chứng minh phải mất 10.000 giờ thực hành để bạn có thể thực sự thành thạo một cái gì đó. Bất kể điều gì, bất kể tài năng nào. Vì vậy, bạn có thể từ một người không biết gì, và sau 10.000 giờ học piano, bạn sẽ là một bậc thầy. Thực tế, hãy nhớ lấy điều này: không có gì là tài năng cả! Bất kể điều gì bạn muốn giỏi, hãy làm việc chăm chỉ và bạn sẽ đạt được nó. Không có vấn đề gì với chuyện này cả, nó là một sự chắc chắn. Vậy, bạn muốn tiếp tục giải lao, vui chơi, hay muốn làm chủ, trở thành bậc thầy của một điều gì đó?",
+        "daycard": "Today is a day to focus on your craft. Don't be lazy. Don't cut corners. What you are creating or doing is a reflection of who you are. Put in the work you know you are capable of. It is so worth it."
+      },
+      "meta": {
+        "symbols": [
+          "path",
+          "pentacle",
+          "castle",
+          "hammer",
+          "bench"
+        ],
+        "planet": [
+          "sun"
+        ],
+        "zodiac": [
+          "virgo"
+        ],
+        "colors": [
+          "brown",
+          "yellow"
+        ]
+      }
+    },
+    {
+      "id": "tarot_p09",
+      "xmlId": 73,
+      "number": 9,
+      "title": "Nine of Pentacles",
+      "image": "tarot_p09.png",
+      "arcana": "minor",
+      "suit": "pentacles",
+      "element": "earth",
+      "keywords": {
+        "upright": "Giàu có, sung túc. Tinh túy.",
+        "reversed": "Những sự nếm trải tệ. Chi tiêu lãng phí."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "The 9 of Pentacles mô tả một người phụ nữ xinh đẹp trong bộ váy truyền thống cùng với chiếc ô. Từ khóa của lá bài là sự sung túc và tinh túy. Đây là lá bài gần cuối của bộ Pentacles, nó cho biết đây là khoảng thời gian của cuộc sống sang trọng, hoặc ít nhất là thư giãn và tận hưởng mọi thứ trong cuộc sống ở mức độ cao hơn trước. Bạn có thể đến một số nơi bạn muốn để tránh xa mọi thứ. Và bạn chắc chắn có thể làm được điều đó. Bạn không chỉ có khả năng tài chính, mà bạn còn có cả thời gian để làm điều đó, và đó là một sự xa xỉ khác, bởi lẽ với một số người, họ còn không thể tìm thấy một khoảng thời gian để thoát khỏi thực tại mệt mỏi. Bạn sẽ ổn thôi. Và ngay cả khi tiền bạc có eo hẹp, bạn luôn có thể tìm cách tận hưởng thời gian của mình để thư giãn và vui vẻ. Hãy tự hào với bản thân vì điều đó.",
+        "daycard": "Today, reward yourself for all the good, hard work you've done lately. Be proud of what you've accomplished and treat yourself well! By making the effort to celebrate now, you'll be reinforcing your good work and replenishing your energy for even more success in the future."
+      },
+      "meta": {
+        "symbols": [
+          "pentacle",
+          "garden",
+          "bird",
+          "castle",
+          "grapes",
+          "snail",
+          "leaves"
+        ],
+        "planet": [
+          "venus"
+        ],
+        "zodiac": [
+          "virgo"
+        ],
+        "colors": [
+          "green"
+        ]
+      }
+    },
+    {
+      "id": "tarot_p10",
+      "xmlId": 74,
+      "number": 10,
+      "title": "Ten of Pentacles",
+      "image": "tarot_p10.png",
+      "arcana": "minor",
+      "suit": "pentacles",
+      "element": "earth",
+      "keywords": {
+        "upright": "Thành công. Sự an toàn.",
+        "reversed": "Ích kỷ. Cảm giác không an toàn."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "Trong lá 10 of Pentacles, chúng ta thấy một gia đình tuyệt vời đứng phía trước một cây thông giáng sinh lấp lánh. Điều này ngụ ý tới sự thành công và sự an toàn, một cảm giác thư giãn, thoải mái, không còn phải căng thẳng vật lộn với những khó khăn ngoài cuộc sống. Bạn có thể nhận được một sự gia tăng tài chính khiến cho bạn giải quyết các vấn đề trong cuộc sống dễ chịu hơn nhiều, hoặc đó có thể là sự thành công đỉnh cao của những công việc khó khăn bạn đã vượt qua. Dù bằng cách nào, hãy trân trọng tất cả mọi thứ bạn đang có. Lá bài cũng có thể dự báo một cơ hội giúp bạn đạt được đỉnh cao của sự thành công. Các biểu tượng Pentacles không chỉ nói về tiền, mà còn về nền tảng và sự thực tế. Hãy xem xét kỹ lưỡng các cơ hội như một doanh nhân thông minh. Đừng sợ rủi ro, bởi nó không phải là kẻ thù. Rủi ro là một thứ luôn song hành với cơ hội. Vì vậy, chỉ cần giảm thiểu rủi ro bằng sự thận trọng của bạn. Và thêm nữa, vì lá bài đại diện cho sự tận hưởng thành quả, vậy nên hãy tận dụng mọi thời gian rảnh bạn có cho bạn bè và gia đình. Nó sẽ giúp bạn nạp lại năng lượng, và bạn sẽ mang năng lượng đó cho phát triển sự nghiệp của mình. Hãy thử và xem điều này hoạt động ra sao.",
+        "daycard": "Today, chances are you are feeling like you have everything you need, maybe even everything you want. Give thanks for the gifts and experiences of your ancestors, or the vast body of knowledge created by the masters in your vocation. This is the legacy that has brought you to where you are now. You are taking your place in this lineage. How do you want to be remembered?"
+      },
+      "meta": {
+        "symbols": [
+          "dog",
+          "pentacle",
+          "castle",
+          "grapes",
+          "leaves",
+          "child",
+          "arch"
+        ],
+        "planet": [
+          "mercury"
+        ],
+        "zodiac": [
+          "virgo"
+        ],
+        "colors": [
+          "yellow",
+          "green",
+          "red"
+        ]
+      }
+    },
+    {
+      "id": "tarot_p11",
+      "xmlId": 75,
+      "number": 11,
+      "title": "Page of Pentacles",
+      "image": "tarot_p11.png",
+      "arcana": "minor",
+      "suit": "pentacles",
+      "element": "earth",
+      "keywords": {
+        "upright": "Thực hành, thực tiễn. Thuận lợi.",
+        "reversed": "Không thực tế. Lãng phí."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "The Page of Pentacles thường mang đến những cơ hội mới, dự án mới để kiếm tiền. Các từ khóa của lá bài là thực tiễn, thuận lợi và sự thịnh vượng. Nó cho ta thấy hình ảnh của một đứa trẻ phía sau một quầy bán nước chanh. Hãy thử tưởng tượng, khi chúng ta lớn lên, chúng ta học tập, cố gắng tìm kiếm một công việc phù hợp và làm nó giống như bao người khác mà quên đi một ý tưởng nhỏ, một niềm đam mê nhỏ nào đó. Đứa bé được bố mẹ cho tiền để tiêu, hoặc nó dành dụm để mua những chiếc cốc, những quả chanh, đặt một chiếc bàn cùng với một tấm biển tự chế. Sau đó, bán nước chanh. Nếu một đứa trẻ có thể làm được điều này, tại sao không có nhiều người lớn làm điều tương tự? Câu trả lời chính là sự sợ hãi. Mọi người không nghĩ rằng nó sẽ hoạt động, hoặc họ bị cuốn theo vòng xoáy của cuộc sống đến mức không có đủ thời gian để thử một cái gì đó mới. Hãy tự giúp bản thân mình. Luôn hướng ánh mắt tới các cơ hội xung quanh. Tạo một cơ hội cho riêng bạn và thực hiện nó. Tại sao không?",
+        "daycard": "If there's something you've been wanting to learn, today is a good day to start. The best learning for you now is hands-on, so sign up for a class that involves creating something, or read a book that includes activities and exercises for you to do. You will enjoy it!"
+      },
+      "meta": {
+        "symbols": [
+          "pentacle",
+          "mountain",
+          "flowers"
+        ],
+        "colors": [
+          "yellow",
+          "green",
+          "red",
+          "brown"
+        ]
+      }
+    },
+    {
+      "id": "tarot_p12",
+      "xmlId": 76,
+      "number": 12,
+      "title": "Knight of Pentacles",
+      "image": "tarot_p12.png",
+      "arcana": "minor",
+      "suit": "pentacles",
+      "element": "earth",
+      "keywords": {
+        "upright": "Ngoan cố. Ám ảnh.",
+        "reversed": "Cầu toàn. Đi vào lối mòn suy nghĩ."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "The Knight of Pentacles cho ta thấy hình ảnh một badboy ngồi trên một chiếc xe máy. Các từ khóa của lá bài là \"cứng đầu\" và \"ám ảnh\". Hãy nghĩ về những doanh nhân trẻ hiện nay, họ không biết mọi thứ về kinh doanh. Họ chỉ biết đủ, và phần còn lại để có được thành công, đó là sự tự tin. Khía cạnh khác của sự cứng đầu, đó là sự kiên trì và cứng rắn. Sự kiên trì giúp bạn hoàn thành nhiều thứ. Nỗi ám ảnh thường được xem là một sự nguy hiểm. Nhưng cũng giống như mọi thứ khác, nó có thể có ích nếu bạn khai thác chúng đúng cách. Bạn phải được rèn luyện. Giống như sự tức giận, nó có thể trở thành động lực mạnh mẽ giúp bạn thay đổi bản thân mình. Nó chỉ tiêu cực khi bạn khai thác nó sai cách hoặc để nó kiểm soát bản thân bạn. Hãy nhớ điều đó, hãy tự tin. Đừng chờ đợi cho đến khi bạn biết tất cả mọi thứ, bởi vì điều đó sẽ không xảy ra. Đừng sợ mắc sai lầm, bởi vì tất cả chúng ta đều phạm sai lầm.",
+        "daycard": "Work on a project that is important to you today. You have a very practical and strategic mindset that will serve you well. Don't get caught up in little details -- keep on moving and producing. You can come back to refine later."
+      },
+      "meta": {
+        "symbols": [
+          "pentacle",
+          "horse",
+          "armor",
+          "mountain"
+        ],
+        "zodiac": [
+          "virgo"
+        ],
+        "colors": [
+          "yellow",
+          "brown",
+          "red",
+          "green"
+        ]
+      }
+    },
+    {
+      "id": "tarot_p13",
+      "xmlId": 77,
+      "number": 13,
+      "title": "Queen of Pentacles",
+      "image": "tarot_p13.png",
+      "arcana": "minor",
+      "suit": "pentacles",
+      "element": "earth",
+      "keywords": {
+        "upright": "Sắc bén. Đáng tin cậy.",
+        "reversed": "Mất kiểm soát. Lãng phí."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "The Queen of Pentacles có thể cân bằng giữa công việc và sự nghỉ ngơi đồng thời để khiến không thứ gì bị bỏ lỡ. Cô ấy có thể phát triển trong bất kỳ điều kiện kinh tế nào, luôn tìm ra cách để tài chính được đảm bảo. Cô ấy nghĩ về việc thực hiện công việc và giải trí trong dài hạn, như vậy, cô ấy khiến mọi thứ trở nên dễ dàng hơn đối với cô ấy, kể cả khi chúng không hề dễ dàng. Cô ấy biết cách phân chia công việc và đơn giản hóa chúng, đó là hai chiếc chìa khóa để giảm bớt sự căng thẳng. Một trong những phương trình trong đầu của cô, đó là Làm việc = Kết quả, thậm chí còn tốt hơn: làm việc với những kết quả đạt được. Vì vậy, nếu bạn nhìn vào hoàn cảnh của mình và thấy điều này, hãy làm việc cùng với cả những kết quả bạn đã đạt được. Bạn cần xem xét lại những gì mình đang làm và thực hiện một số điều chỉnh nhỏ. Nữ hoàng trong lá bài biết làm thế nào để có được kết quả tối đa với công sức bỏ ra nhỏ nhất. Nếu đây không phải là bạn, bạn có thể đang bị tập trung vào những sai lầm của mình, hoặc đang quá căng thẳng bởi những điều nhỏ nhặt khi nó không quyết định quá nhiều đến kết quả toàn cục. Đây là thời điểm tuyệt vời nhất để đề cập tới nguyên tắc Pareto. Về cơ bản, nó nói rằng 20% công việc bạn đang làm mang lại 80% kết quả. Vậy nhiều người vẫn đang quá tập trung vào 80% kia với kết quả không thực sự nhiều. Vì vậy, nếu bạn nhận ra 20% quan trọng ấy trong công việc, bạn sẽ giảm bớt 80% căng thẳng của mình. Bạn nên tìm hiểu điều đó. Bởi khái niệm này áp dụng cho tất cả mọi thứ. Hãy giảm căng thẳng của bạn bằng cách làm những gì thực sự quan trọng.",
+        "daycard": "Nurture yourself and your loved ones today through practical, loving action. Think of your chores as sacred. Honor your environment by cleaning it. Bless your body by eating some nutritious and delicious food and enjoying some gorgeous exercise. Bestow a little extra care upon your family, housemates, or pets. The care you invest today will only serve to multiply your abundance."
+      },
+      "meta": {
+        "symbols": [
+          "crown",
+          "pentacle",
+          "mountain",
+          "rose",
+          "throne",
+          "garden",
+          "rabbit",
+          "flowers",
+          "river"
+        ],
+        "zodiac": [
+          "capricorn"
+        ],
+        "colors": [
+          "green",
+          "red",
+          "yellow"
+        ]
+      }
+    },
+    {
+      "id": "tarot_p14",
+      "xmlId": 78,
+      "number": 14,
+      "title": "King of Pentacles",
+      "image": "tarot_p14.png",
+      "arcana": "minor",
+      "suit": "pentacles",
+      "element": "earth",
+      "keywords": {
+        "upright": "Sự ghép nối, sắp xếp, liên kết. Sự phân tích.",
+        "reversed": "Thực dụng, coi trọng vật chất. Tham công tiếc việc."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "The King of Pentacles mô tả hình ảnh một doanh nhân ngồi trên ghế. Anh ta đeo một chiếc đồng hồ lớn với biểu tượng Pentacles trên đó. Tại sao ư? Chỉ đơn giản là vì anh ấy làm những gì anh ấy muốn. Các từ khóa của lá bài là sự phân tích và khớp nối. Các vị vua là những người đã thành thạo lĩnh vực chuyên môn mà họ đã chọn, và vì đây là bộ tiền, chúng ta sẽ có một người đàn ông giỏi kinh doanh, tài chính. Anh ấy rất thực tế, làm mọi thứ đều có căn cứ. Anh ấy biết tiền của mình đến từ đâu và sẽ đi đâu. Anh ta cân nhắc trong từng quyết định. Anh ấy phân tích rủi ro, chấp nhận nó, nhưng hoàn toàn nằm trong tính toán. Một ví dụ thực tế về một người doanh nhân giỏi, đó là họ không bao giờ sử dụng tiền của họ để trả nợ từ việc tiêu xài. Anh ta chỉ mua những thứ mang lại cho anh ta nhiều tiền hơn, để anh ta có thể hoàn toàn kiểm soát được tiền bạc của mình.",
+        "daycard": "Today spend some time thinking about your financial situation. You have a good practical energy around you, that is great for organizing your finances and making money decisions. Be sure to use some of that energy to notice and appreciate your many blessings as well."
+      },
+      "meta": {
+        "symbols": [
+          "crown",
+          "pentacle",
+          "armor",
+          "throne",
+          "castle",
+          "garden",
+          "bull",
+          "grapes",
+          "leaves",
+          "sphere"
+        ],
+        "zodiac": [
+          "taurus"
+        ],
+        "colors": [
+          "green",
+          "yellow",
+          "purple"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="referrer" content="no-referrer">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self' https://pika-proxy.taducanhbkhn.workers.dev http://localhost:2446 http://127.0.0.1:2446 http://localhost:2444 http://127.0.0.1:2444; object-src 'none'; base-uri 'self';">
+    <meta name="theme-color" content="#121111">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <title>Tarot Reader</title>
+    <link rel="manifest" href="manifest.json">
+    <link rel="stylesheet" href="css/flip.css">
+    <link rel="stylesheet" href="css/spread.css">
+    <link rel="stylesheet" href="css/app-ui.css">
+
+    <link rel="stylesheet" href="css/gothic.css" data-theme="gothic">
+    <link rel="stylesheet" href="css/rider-waite.css" data-theme="rider-waite" disabled>
+    <link rel="stylesheet" href="css/darkana.css" data-theme="darkana" disabled>
+
+    <link rel="icon" href="images/gothic/icon.png" type="image/png">
+    <script src="js/sw-register.js"></script>
+    <script src="js/utils.js"></script>
+    <script src="js/storage.js"></script>
+    <script src="js/auth-sync.js"></script>
+    <script src="js/custom-spread.js"></script>
+    <script src="js/history.js"></script>
+    <script src="js/chat-ui.js"></script>
+    <script src="js/spread.js"></script>
+</head>
+<body class="bgr">
+    <header id="upper">
+        <div class="controls-row">
+            <div class="selectBox">
+                <select name="tarotDecks" id="tarotDecks" aria-label="Chọn bộ bài Tarot"></select>
+            </div>
+            <div class="selectBox">
+                <select name="spreads" id="spreads" aria-label="Chọn trải bài"></select>
+            </div>
+            <div class="toolbar-menu-wrap" id="toolbarMenuWrap">
+                <button type="button" id="btnMenuToggle" class="menu-toggle-btn" aria-expanded="false" aria-controls="toolbarMenu" aria-haspopup="true" aria-label="Mở menu công cụ" title="Menu công cụ">
+                    <span class="menu-toggle-icon" aria-hidden="true">☰</span>
+                    <span class="status-dot guest menu-auth-dot" id="menuAuthDot" aria-hidden="true"></span>
+                </button>
+                <div id="toolbarMenu" class="toolbar-dropdown" role="menu" hidden>
+                    <button type="button" id="btnQuickDraw" class="tool-chip menu-item" role="menuitemcheckbox" aria-checked="false" aria-pressed="false" title="Bật/tắt rút nhanh không hiện hộp câu hỏi">⚡ Rút nhanh: TẮT</button>
+                    <button type="button" id="btnCustomSpread" class="tool-chip menu-item" role="menuitem" title="Thiết kế trải bài tùy chỉnh">✦ Trải bài riêng</button>
+                    <button type="button" id="btnHistory" class="tool-chip menu-item" role="menuitem" title="Xem lịch sử các lần trải bài">🕘 Lịch sử</button>
+                    <button type="button" id="btnAccount" class="tool-chip menu-item" role="menuitem" title="Đăng nhập OAuth, Đồng bộ & Credit">
+                        <span class="status-dot guest"></span>👤 Tài khoản
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div id="readingStatusBanner" class="reading-status-banner"></div>
+    </header>
+
+    <main class="table-spread" id="spread">
+        <div class="spread-stage" id="spreadStage"></div>
+    </main>
+
+    <footer class="butR">
+        <button type="button" class="butReset">ĐẶT LẠI</button>
+    </footer>
+</body>
+</html>

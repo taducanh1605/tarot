@@ -1,0 +1,474 @@
+.hidden {
+    display: none !important;
+}
+.tarot-modal-backdrop {
+    position: fixed;
+    inset: 0;
+    background: rgba(8, 8, 12, 0.76);
+    backdrop-filter: blur(4px);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 12px;
+    z-index: 1200;
+}
+.tarot-modal-backdrop.open {
+    display: flex;
+}
+.tarot-modal {
+    width: 100%;
+    max-height: 92dvh;
+    background: var(--ui-bg, #18171a);
+    color: var(--ui-text, #f2ece4);
+    border: 1px solid var(--ui-border, rgba(255, 255, 255, 0.18));
+    border-radius: 14px;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.65);
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    text-align: left;
+}
+.tarot-modal-sm { max-width: 460px; }
+.tarot-modal-md { max-width: 600px; }
+.tarot-modal-lg { max-width: 920px; }
+.tarot-modal-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 12px 16px;
+    border-bottom: 1px solid var(--ui-border, rgba(255, 255, 255, 0.12));
+    background: rgba(255, 255, 255, 0.03);
+}
+.tarot-modal-title {
+    margin: 0;
+    font-size: 16px;
+    font-weight: 700;
+}
+.tarot-close-btn {
+    width: 28px;
+    height: 28px;
+    border-radius: 999px;
+    border: 1px solid var(--ui-border, rgba(255, 255, 255, 0.22));
+    background: rgba(255, 255, 255, 0.08);
+    color: var(--ui-text, #f2ece4);
+    font-size: 18px;
+    line-height: 1;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+.tarot-close-btn:hover {
+    background: var(--ui-accent, #a84444);
+    color: #fff;
+}
+.tarot-modal-body {
+    padding: 14px 16px;
+    overflow-y: auto;
+    flex: 1 1 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+.tarot-btn {
+    padding: 8px 14px;
+    border-radius: 8px;
+    border: 1px solid transparent;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    touch-action: manipulation;
+}
+.tarot-btn:disabled { opacity: 0.55; cursor: not-allowed; }
+.tarot-btn-sm { padding: 6px 10px; font-size: 12px; }
+.tarot-btn-xs { padding: 4px 8px; font-size: 11px; }
+.tarot-btn-primary {
+    background: var(--ui-accent, #a84444);
+    color: #fff;
+}
+.tarot-btn-secondary {
+    background: rgba(255, 255, 255, 0.09);
+    color: var(--ui-text, #f2ece4);
+    border-color: var(--ui-border, rgba(255, 255, 255, 0.18));
+}
+.tarot-btn-danger {
+    background: #8d2626;
+    color: #fff;
+}
+.tarot-btn-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    align-items: center;
+}
+.tarot-btn-row.end { justify-content: flex-end; }
+.tarot-row-between {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+.tarot-field {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+.tarot-field label, .tarot-label {
+    font-size: 12px;
+    font-weight: 600;
+    opacity: 0.88;
+}
+.tarot-input {
+    width: 100%;
+    padding: 8px 10px;
+    border-radius: 8px;
+    border: 1px solid var(--ui-border, rgba(255, 255, 255, 0.22));
+    background: rgba(0, 0, 0, 0.35);
+    color: var(--ui-text, #f2ece4);
+    font-size: 13px;
+    font-family: inherit;
+}
+.tarot-muted { opacity: 0.78; font-size: 13px; }
+.tarot-muted.small { font-size: 12px; }
+.tarot-card-box {
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid var(--ui-border, rgba(255, 255, 255, 0.12));
+    border-radius: 10px;
+    padding: 10px 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+.tarot-section-title {
+    margin: 0;
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--ui-accent, #d87070);
+}
+.tarot-badge {
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 999px;
+    font-size: 11px;
+    font-weight: 700;
+    background: rgba(255, 255, 255, 0.12);
+}
+.tarot-badge.admin { background: #2e7d32; color: #fff; }
+.tarot-badge.locked { background: #5c5346; color: #f5d68a; }
+.tarot-alert {
+    padding: 8px 12px;
+    border-radius: 8px;
+    font-size: 13px;
+}
+.tarot-alert.error { background: rgba(180, 40, 40, 0.28); border: 1px solid #d45555; }
+.tarot-alert.success { background: rgba(46, 125, 50, 0.28); border: 1px solid #59b65e; }
+.tarot-alert.info { background: rgba(42, 130, 190, 0.24); border: 1px solid #4ca3dd; }
+.tarot-tab-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+.tarot-tab {
+    padding: 5px 10px;
+    border-radius: 999px;
+    border: 1px solid var(--ui-border, rgba(255, 255, 255, 0.18));
+    background: transparent;
+    color: var(--ui-text, #f2ece4);
+    font-size: 12px;
+    cursor: pointer;
+}
+.tarot-tab.active {
+    background: var(--ui-accent, #a84444);
+    border-color: var(--ui-accent, #a84444);
+    color: #fff;
+}
+.tarot-check {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 12px;
+    cursor: pointer;
+}
+.tarot-divider {
+    text-align: center;
+    font-size: 12px;
+    opacity: 0.7;
+    margin: 4px 0;
+}
+.meaning-hero {
+    display: grid;
+    grid-template-columns: 150px 1fr;
+    gap: 14px;
+    align-items: start;
+}
+@media (max-width: 560px) {
+    .meaning-hero { grid-template-columns: 1fr; }
+    .meaning-img-wrap { max-width: 140px; margin: 0 auto; }
+}
+.meaning-card-img {
+    width: 100%;
+    border-radius: 8px;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.5);
+}
+.meaning-card-img.is-reversed { transform: rotate(180deg); }
+.meaning-summary { display: flex; flex-direction: column; gap: 10px; }
+.meaning-keywords { margin: 4px 0 0; font-weight: 600; font-size: 14px; }
+.meaning-section { display: flex; flex-direction: column; gap: 4px; }
+.meaning-para { margin: 0; font-size: 14px; line-height: 1.55; }
+.picker-controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    align-items: center;
+}
+.picker-controls .tarot-input { flex: 1 1 220px; }
+.picker-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(92px, 1fr));
+    gap: 10px;
+}
+.picker-card-item {
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid var(--ui-border, rgba(255, 255, 255, 0.14));
+    border-radius: 8px;
+    padding: 6px;
+    color: var(--ui-text, #f2ece4);
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+}
+.picker-card-item:hover { border-color: var(--ui-accent, #a84444); }
+.picker-card-item img {
+    width: 100%;
+    aspect-ratio: 0.6;
+    object-fit: cover;
+    border-radius: 5px;
+}
+.picker-card-title { font-size: 11px; line-height: 1.25; text-align: center; }
+.custom-builder-layout {
+    display: grid;
+    grid-template-columns: 230px 1fr;
+    gap: 14px;
+}
+@media (max-width: 720px) {
+    .custom-builder-layout { grid-template-columns: 1fr; }
+}
+.builder-saved-panel {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    border-right: 1px solid var(--ui-border, rgba(255, 255, 255, 0.12));
+    padding-right: 12px;
+}
+@media (max-width: 720px) {
+    .builder-saved-panel { border-right: none; border-bottom: 1px solid var(--ui-border, rgba(255, 255, 255, 0.12)); padding-right: 0; padding-bottom: 10px; }
+}
+.builder-saved-list { display: flex; flex-direction: column; gap: 6px; max-height: 220px; overflow-y: auto; }
+.builder-saved-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 6px;
+    padding: 6px 8px;
+    border-radius: 8px;
+    border: 1px solid var(--ui-border, rgba(255, 255, 255, 0.12));
+    cursor: pointer;
+}
+.builder-saved-item.active { border-color: var(--ui-accent, #a84444); background: rgba(255, 255, 255, 0.06); }
+.builder-saved-name { font-size: 12px; font-weight: 600; }
+.builder-saved-actions { display: flex; gap: 4px; }
+.builder-editor-panel { display: flex; flex-direction: column; gap: 10px; }
+.builder-meta-grid { display: grid; grid-template-columns: 1fr auto; gap: 10px; align-items: end; }
+.builder-count-input { width: 64px; text-align: center; }
+.builder-tools { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+.builder-canvas {
+    position: relative;
+    width: 100%;
+    height: 300px;
+    border-radius: 10px;
+    border: 1px dashed var(--ui-border, rgba(255, 255, 255, 0.25));
+    background: radial-gradient(circle at center, rgba(255, 255, 255, 0.05), rgba(0, 0, 0, 0.38));
+    overflow: hidden;
+    touch-action: none;
+    user-select: none;
+}
+.builder-card {
+    position: absolute;
+    border-radius: 6px;
+    border: 2px solid rgba(255, 255, 255, 0.45);
+    background: rgba(168, 68, 68, 0.28);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    cursor: grab;
+    touch-action: none;
+}
+.builder-card.selected {
+    border-color: #ffd166;
+    background: rgba(255, 209, 102, 0.22);
+    z-index: 5;
+}
+.builder-card-num { font-size: 13px; font-weight: 800; }
+.builder-card-deg { font-size: 10px; opacity: 0.85; }
+.builder-rotate-handle {
+    position: absolute;
+    top: -12px;
+    right: -12px;
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    background: #ffd166;
+    color: #121111;
+    font-size: 13px;
+    font-weight: 800;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: crosshair;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.5);
+}
+.builder-rotation-bar {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    font-size: 12px;
+}
+.builder-rotation-bar input[type="range"] { flex: 1 1 130px; }
+.builder-questions-list {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    max-height: 180px;
+    overflow-y: auto;
+}
+.builder-q-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+.builder-q-badge {
+    min-width: 28px;
+    font-weight: 700;
+    font-size: 12px;
+    text-align: center;
+}
+.history-list { display: flex; flex-direction: column; gap: 10px; }
+.history-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.history-chip {
+    font-size: 11px;
+    padding: 3px 8px;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.08);
+}
+.history-chip.rev { border: 1px solid rgba(255, 160, 120, 0.5); }
+.tarot-credit-balance { font-size: 20px; font-weight: 800; color: #ffd166; }
+.tarot-ledger-list { display: flex; flex-direction: column; gap: 4px; margin-top: 6px; }
+.tarot-ledger-item {
+    display: flex;
+    justify-content: space-between;
+    font-size: 12px;
+    padding: 4px 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+}
+.tarot-ledger-item .pos { color: #59d97b; }
+.tarot-ledger-item .neg { color: #f28b82; }
+.tarot-pkg-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 8px;
+}
+.tarot-pkg-item {
+    padding: 8px;
+    border-radius: 8px;
+    border: 1px solid var(--ui-border, rgba(255, 255, 255, 0.14));
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+.ai-chat-bubble {
+    position: fixed;
+    right: max(16px, env(safe-area-inset-right, 16px));
+    bottom: max(16px, env(safe-area-inset-bottom, 16px));
+    z-index: 900;
+    padding: 11px 16px;
+    border-radius: 999px;
+    border: 1px solid rgba(255, 255, 255, 0.28);
+    background: var(--ui-accent, #a84444);
+    color: #fff;
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.55);
+    animation: aiPulse 2.2s infinite;
+}
+@keyframes aiPulse {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.04); }
+}
+.ai-head-left { display: flex; align-items: center; gap: 8px; }
+.ai-chat-drawer { height: 86dvh; }
+.ai-chat-body { gap: 10px; }
+.ai-msg {
+    max-width: 92%;
+    padding: 10px 12px;
+    border-radius: 10px;
+    font-size: 13px;
+    line-height: 1.5;
+}
+.ai-msg.assistant {
+    align-self: flex-start;
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+}
+.ai-msg.user {
+    align-self: flex-end;
+    background: var(--ui-accent, #a84444);
+    color: #fff;
+}
+.ai-msg.err {
+    align-self: stretch;
+    background: rgba(180, 40, 40, 0.25);
+    border: 1px solid #d45555;
+}
+.ai-msg-meta { font-size: 11px; opacity: 0.65; margin-top: 4px; }
+.md-heading { font-weight: 700; margin: 6px 0 4px; color: #ffd166; }
+.md-p { margin: 4px 0; }
+.md-list { margin: 4px 0; padding-left: 18px; }
+.ai-debug-box {
+    background: rgba(0, 0, 0, 0.38);
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    border-radius: 8px;
+    padding: 8px;
+    font-size: 12px;
+}
+.ai-debug-box pre {
+    margin: 6px 0 0;
+    max-height: 220px;
+    overflow: auto;
+    font-size: 11px;
+}
+.ai-chat-footer {
+    padding: 10px 14px;
+    border-top: 1px solid var(--ui-border, rgba(255, 255, 255, 0.12));
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    background: rgba(255, 255, 255, 0.03);
+}
+.ai-input-form {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+.ai-input-form.inline {
+    flex-direction: row;
+    align-items: center;
+}
