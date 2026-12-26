@@ -1,0 +1,28 @@
+:root {
+    --ui-bg: #1d1b24;
+    --ui-surface: rgba(42, 39, 52, 0.86);
+    --ui-accent: #1d96c4;
+    --ui-border: rgba(42, 187, 243, 0.45);
+    --ui-text: #eef6fa;
+    --ui-muted: rgba(238, 246, 250, 0.82);
+    --tarot-cloth-img: url('../images/rider-waite/cloth.jpg');
+}
+.bgr {
+    background-image: url('../images/rider-waite/background.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center center;
+}
+.butReset {
+    border: 2px solid #2abbf3;
+    background-color: rgb(76, 72, 78);
+    color: #2abbf3;
+}
+.butReset:hover {
+    color: rgb(76, 72, 78);
+    background-color: #2abbf3;
+}
+.selectBox select {
+    background-color: rgb(76, 72, 78);
+    color: #2abbf3;
+}

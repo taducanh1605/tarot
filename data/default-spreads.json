@@ -1,0 +1,777 @@
+{
+  "version": 2,
+  "note": "Tệp cấu hình các trải bài mặc định. Khai báo nhóm trong 'groups', sau đó gán 'group' cho từng trải bài (có thể có nhiều trải bài cùng bố cục/số lá nhưng khác id, group, name và cards[].question).",
+  "groups": [
+    {
+      "id": "general",
+      "name": "Cơ bản",
+      "i18n": {
+        "en": { "name": "General" },
+        "fr": { "name": "Général" }
+      }
+    },
+    {
+      "id": "overview",
+      "name": "Tổng quan",
+      "i18n": {
+        "en": { "name": "Overview" },
+        "fr": { "name": "Vue d'ensemble" }
+      }
+    },
+    {
+      "id": "career",
+      "name": "Công việc & Sự nghiệp",
+      "i18n": {
+        "en": { "name": "Career & Work" },
+        "fr": { "name": "Carrière & Travail" }
+      }
+    },
+    {
+      "id": "love",
+      "name": "Tình cảm & Mối quan hệ",
+      "i18n": {
+        "en": { "name": "Love & Relationships" },
+        "fr": { "name": "Amour & Relations" }
+      }
+    }
+  ],
+  "spreads": [
+    {
+      "id": "default_1",
+      "key": "1",
+      "group": "general",
+      "name": "Trải bài 1 lá",
+      "description": "Trả lời nhanh cho vấn đề hiện tại",
+      "i18n": {
+        "en": {
+          "name": "1-Card Draw",
+          "description": "A quick insight for your current situation"
+        },
+        "fr": {
+          "name": "Tirage à 1 carte",
+          "description": "Une réponse rapide pour votre situation actuelle"
+        }
+      },
+      "isDefault": true,
+      "cards": [
+        {
+          "index": 1,
+          "x": 0.0,
+          "y": 0.0,
+          "rotation": 0,
+          "question": "Hãy ghi câu hỏi chi tiết:",
+          "i18n": {
+            "en": "Write your detailed question:",
+            "fr": "Saisissez votre question détaillée :"
+          }
+        }
+      ]
+    },
+    {
+      "id": "default_2",
+      "key": "2",
+      "group": "general",
+      "name": "Trải bài 2 Lá",
+      "description": "So sánh hai khía cạnh, hai hướng đi hoặc nguyên nhân và hành động cần thiết.",
+      "i18n": {
+        "en": {
+          "name": "2-Card Spread",
+          "description": "Compare two perspectives, two paths, or cause and needed action."
+        },
+        "fr": {
+          "name": "Tirage à 2 cartes",
+          "description": "Comparez deux aspects, deux voies ou la cause et l'action nécessaire."
+        }
+      },
+      "isDefault": true,
+      "cards": [
+        {
+          "index": 1,
+          "x": -0.36,
+          "y": 0.0,
+          "rotation": 0,
+          "question": "Lá thứ nhất",
+          "i18n": {
+            "en": "First card",
+            "fr": "Première carte"
+          }
+        },
+        {
+          "index": 2,
+          "x": 0.36,
+          "y": 0.0,
+          "rotation": 0,
+          "question": "Lá thứ hai",
+          "i18n": {
+            "en": "Second card",
+            "fr": "Deuxième carte"
+          }
+        }
+      ]
+    },
+    {
+      "id": "default_3",
+      "key": "3",
+      "group": "general",
+      "name": "Trải bài 3 Lá",
+      "description": "Trải bài với 3 lá",
+      "i18n": {
+        "en": {
+          "name": "3-Card Spread",
+          "description": "A 3-card spread"
+        },
+        "fr": {
+          "name": "Tirage à 3 cartes",
+          "description": "Un tirage à 3 cartes"
+        }
+      },
+      "isDefault": true,
+      "cards": [
+        {
+          "index": 1,
+          "x": -0.72,
+          "y": 0.0,
+          "rotation": 0,
+          "question": "Lá thứ nhất",
+          "i18n": {
+            "en": "First card",
+            "fr": "Première carte"
+          }
+        },
+        {
+          "index": 2,
+          "x": 0.0,
+          "y": 0.0,
+          "rotation": 0,
+          "question": "Lá thứ hai",
+          "i18n": {
+            "en": "Second card",
+            "fr": "Deuxième carte"
+          }
+        },
+        {
+          "index": 3,
+          "x": 0.72,
+          "y": 0.0,
+          "rotation": 0,
+          "question": "Lá thứ ba",
+          "i18n": {
+            "en": "Third card",
+            "fr": "Troisième carte"
+          }
+        }
+      ]
+    },
+    {
+      "id": "default_4",
+      "key": "4",
+      "group": "general",
+      "name": "Trải bài 4 lá",
+      "description": "Dùng 4 lá bài cho 4 câu hỏi để phân tích vấn đề",
+      "i18n": {
+        "en": {
+          "name": "4-Card Spread",
+          "description": "Use 4 cards for 4 questions to analyze the situation"
+        },
+        "fr": {
+          "name": "Tirage à 4 cartes",
+          "description": "Utilisez 4 cartes pour 4 questions afin d'analyser la situation"
+        }
+      },
+      "isDefault": true,
+      "cards": [
+        {
+          "index": 1,
+          "x": -1.08,
+          "y": 0.0,
+          "rotation": 0,
+          "question": "Lá thứ nhất",
+          "i18n": {
+            "en": "First card",
+            "fr": "Première carte"
+          }
+        },
+        {
+          "index": 2,
+          "x": -0.36,
+          "y": 0.0,
+          "rotation": 0,
+          "question": "Lá thứ hai",
+          "i18n": {
+            "en": "Second card",
+            "fr": "Deuxième carte"
+          }
+        },
+        {
+          "index": 3,
+          "x": 0.36,
+          "y": 0.0,
+          "rotation": 0,
+          "question": "Lá thứ ba",
+          "i18n": {
+            "en": "Third card",
+            "fr": "Troisième carte"
+          }
+        },
+        {
+          "index": 4,
+          "x": 1.08,
+          "y": 0.0,
+          "rotation": 0,
+          "question": "Lá thứ tư",
+          "i18n": {
+            "en": "Fourth card",
+            "fr": "Quatrième carte"
+          }
+        }
+      ]
+    },
+    {
+      "id": "default_5",
+      "key": "5",
+      "group": "general",
+      "name": "Trải bài 5 lá",
+      "description": "Dùng 5 lá bài để phân tích vấn đề từ nhiều góc độ.",
+      "i18n": {
+        "en": {
+          "name": "5-Card Spread",
+          "description": "Use 5 cards to analyze the situation from multiple angles."
+        },
+        "fr": {
+          "name": "Tirage à 5 cartes",
+          "description": "Utilisez 5 cartes pour analyser la situation sous plusieurs angles."
+        }
+      },
+      "isDefault": true,
+      "cards": [
+        {
+          "index": 1,
+          "x": -1.44,
+          "y": 0.0,
+          "rotation": 0,
+          "question": "Lá thứ nhất",
+          "i18n": {
+            "en": "First card",
+            "fr": "Première carte"
+          }
+        },
+        {
+          "index": 2,
+          "x": -0.72,
+          "y": 0.0,
+          "rotation": 0,
+          "question": "Lá thứ hai",
+          "i18n": {
+            "en": "Second card",
+            "fr": "Deuxième carte"
+          }
+        },
+        {
+          "index": 3,
+          "x": 0.0,
+          "y": 0.0,
+          "rotation": 0,
+          "question": "Lá thứ ba",
+          "i18n": {
+            "en": "Third card",
+            "fr": "Troisième carte"
+          }
+        },
+        {
+          "index": 4,
+          "x": 0.72,
+          "y": 0.0,
+          "rotation": 0,
+          "question": "Lá thứ tư",
+          "i18n": {
+            "en": "Fourth card",
+            "fr": "Quatrième carte"
+          }
+        },
+        {
+          "index": 5,
+          "x": 1.44,
+          "y": 0.0,
+          "rotation": 0,
+          "question": "Lá thứ năm",
+          "i18n": {
+            "en": "Fifth card",
+            "fr": "Cinquième carte"
+          }
+        }
+      ]
+    },
+    {
+      "id": "default_6",
+      "key": "6",
+      "group": "general",
+      "name": "Trải bài 6 lá",
+      "description": "Dùng 6 lá bài để phân tích vấn đề từ nhiều góc độ.",
+      "i18n": {
+        "en": {
+          "name": "6-Card Spread",
+          "description": "Use 6 cards to analyze the situation from multiple angles."
+        },
+        "fr": {
+          "name": "Tirage à 6 cartes",
+          "description": "Utilisez 6 cartes pour analyser la situation sous plusieurs angles."
+        }
+      },
+      "isDefault": true,
+      "cards": [
+        {
+          "index": 1,
+          "x": -1.8,
+          "y": 0.0,
+          "rotation": 0,
+          "question": "Lá thứ nhất",
+          "i18n": {
+            "en": "First card",
+            "fr": "Première carte"
+          }
+        },
+        {
+          "index": 2,
+          "x": -1.08,
+          "y": 0.0,
+          "rotation": 0,
+          "question": "Lá thứ hai",
+          "i18n": {
+            "en": "Second card",
+            "fr": "Deuxième carte"
+          }
+        },
+        {
+          "index": 3,
+          "x": -0.36,
+          "y": 0.0,
+          "rotation": 0,
+          "question": "Lá thứ ba",
+          "i18n": {
+            "en": "Third card",
+            "fr": "Troisième carte"
+          }
+        },
+        {
+          "index": 4,
+          "x": 0.36,
+          "y": 0.0,
+          "rotation": 0,
+          "question": "Lá thứ tư",
+          "i18n": {
+            "en": "Fourth card",
+            "fr": "Quatrième carte"
+          }
+        },
+        {
+          "index": 5,
+          "x": 1.08,
+          "y": 0.0,
+          "rotation": 0,
+          "question": "Lá thứ năm",
+          "i18n": {
+            "en": "Fifth card",
+            "fr": "Cinquième carte"
+          }
+        },
+        {
+          "index": 6,
+          "x": 1.8,
+          "y": 0.0,
+          "rotation": 0,
+          "question": "Lá thứ sáu",
+          "i18n": {
+            "en": "Sixth card",
+            "fr": "Sixième carte"
+          }
+        }
+      ]
+    },
+    {
+      "id": "default_past_present_future",
+      "key": "past_present_future",
+      "group": "overview",
+      "name": "Quá khứ - Hiện tại - Tương lai",
+      "description": "Dòng chảy thời gian của vấn đề qua ba mốc: nền tảng quá khứ, trạng thái hiện tại và xu hướng sắp tới.",
+      "i18n": {
+        "en": {
+          "name": "Past - Present - Future",
+          "description": "The timeline of your situation across three stages: past foundation, present state, and upcoming trend."
+        },
+        "fr": {
+          "name": "Passé - Présent - Futur",
+          "description": "Le fil temporel du sujet en trois étapes : base du passé, situation présente et tendance à venir."
+        }
+      },
+      "isDefault": true,
+      "cards": [
+        {
+          "index": 1,
+          "x": -0.72,
+          "y": 0.0,
+          "rotation": 0,
+          "question": "Quá khứ / Nguyên nhân gốc rễ nào đã dẫn tới tình huống hiện tại?",
+          "i18n": {
+            "en": "What past event or root cause led to the current situation?",
+            "fr": "Quel passé ou quelle cause profonde a mené à la situation actuelle ?"
+          }
+        },
+        {
+          "index": 2,
+          "x": 0.0,
+          "y": 0.0,
+          "rotation": 0,
+          "question": "Vấn đề hiện tại của bạn đang như thế nào?",
+          "i18n": {
+            "en": "What is the current state of your situation?",
+            "fr": "Quel est l'état actuel de votre situation ?"
+          }
+        },
+        {
+          "index": 3,
+          "x": 0.72,
+          "y": 0.0,
+          "rotation": 0,
+          "question": "Xu hướng tương lai gần nếu tiếp tục theo quỹ đạo hiện tại sẽ ra sao?",
+          "i18n": {
+            "en": "What is the near-future trend if things continue on this path?",
+            "fr": "Quelle tendance proche se dessine si la trajectoire actuelle se poursuit ?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "default_6_months",
+      "key": "6_months",
+      "group": "overview",
+      "name": "Trải bài 6 tháng",
+      "description": "Xem diễn biến trong 6 tháng tới cho vấn đề hiện tại",
+      "i18n": {
+        "en": {
+          "name": "6-Month Spread",
+          "description": "Explore how the current situation unfolds over the next 6 months"
+        },
+        "fr": {
+          "name": "Tirage sur 6 mois",
+          "description": "Découvrez l'évolution de la situation actuelle au cours des 6 prochains mois"
+        }
+      },
+      "isDefault": true,
+      "cards": [
+        {
+          "index": 1,
+          "x": -1.8,
+          "y": 0.0,
+          "rotation": 0,
+          "question": "Tháng thứ nhất",
+          "i18n": {
+            "en": "Month 1",
+            "fr": "Mois 1"
+          }
+        },
+        {
+          "index": 2,
+          "x": -1.08,
+          "y": 0.0,
+          "rotation": 0,
+          "question": "Tháng thứ hai",
+          "i18n": {
+            "en": "Month 2",
+            "fr": "Mois 2"
+          }
+        },
+        {
+          "index": 3,
+          "x": -0.36,
+          "y": 0.0,
+          "rotation": 0,
+          "question": "Tháng thứ ba",
+          "i18n": {
+            "en": "Month 3",
+            "fr": "Mois 3"
+          }
+        },
+        {
+          "index": 4,
+          "x": 0.36,
+          "y": 0.0,
+          "rotation": 0,
+          "question": "Tháng thứ tư",
+          "i18n": {
+            "en": "Month 4",
+            "fr": "Mois 4"
+          }
+        },
+        {
+          "index": 5,
+          "x": 1.08,
+          "y": 0.0,
+          "rotation": 0,
+          "question": "Tháng thứ năm",
+          "i18n": {
+            "en": "Month 5",
+            "fr": "Mois 5"
+          }
+        },
+        {
+          "index": 6,
+          "x": 1.8,
+          "y": 0.0,
+          "rotation": 0,
+          "question": "Tháng thứ sáu",
+          "i18n": {
+            "en": "Month 6",
+            "fr": "Mois 6"
+          }
+        }
+      ]
+    },
+    {
+      "id": "default_personal",
+      "key": "personal",
+      "group": "overview",
+      "name": "Người đó là người thế nào?",
+      "description": "Trải bài soi chiếu 1 con người bên trong 1 vấn đề. Gồm bản thân người đó, cách suy nghĩ và cách hành động của họ trong vấn đề đó.",
+      "i18n": {
+        "en": {
+          "name": "What Kind of Person Are They?",
+          "description": "A spread examining one person within a situation: who they are in it, how they think, and how they act."
+        },
+        "fr": {
+          "name": "Quelle sorte de personne est-ce ?",
+          "description": "Un tirage éclairant une personne dans une situation : sa posture, sa façon de penser et sa manière d'agir."
+        }
+      },
+      "isDefault": true,
+      "cards": [
+        {
+          "index": 1,
+          "x": 0.0,
+          "y": 1.12,
+          "rotation": 0,
+          "question": "Lá đại diện cho người cần soi chiếu trong vấn đề",
+          "i18n": {
+            "en": "The card representing the person within this situation",
+            "fr": "La carte représentant la personne dans cette situation"
+          }
+        },
+        {
+          "index": 2,
+          "x": -0.36,
+          "y": 0.0,
+          "rotation": 0,
+          "question": "Cách người đó suy nghĩ trong vấn đề",
+          "i18n": {
+            "en": "How this person thinks about the situation",
+            "fr": "La façon dont cette personne pense dans cette situation"
+          }
+        },
+        {
+          "index": 3,
+          "x": 0.36,
+          "y": 0.0,
+          "rotation": 0,
+          "question": "Cách người đó hành động trong vấn đề",
+          "i18n": {
+            "en": "How this person acts in the situation",
+            "fr": "La façon dont cette personne agit dans cette situation"
+          }
+        }
+      ]
+    },
+    {
+      "id": "default_work",
+      "key": "work",
+      "group": "career",
+      "name": "Trải bài công việc",
+      "description": "Trải bài chữ V 6 lá chuyên sâu cho định hướng công việc, dự án và sự nghiệp.",
+      "i18n": {
+        "en": {
+          "name": "Career Spread",
+          "description": "A 6-card V-shaped spread focused on career direction, projects, and work growth."
+        },
+        "fr": {
+          "name": "Tirage carrière",
+          "description": "Un tirage en V à 6 cartes dédié à l'orientation professionnelle et aux projets."
+        }
+      },
+      "isDefault": true,
+      "cards": [
+        {
+          "index": 1,
+          "x": 0.0,
+          "y": 1.12,
+          "rotation": 0,
+          "question": "Năng lực cá nhân trong công việc hiện tại là gì?",
+          "i18n": {
+            "en": "What are your personal strengths in your current work?",
+            "fr": "Quelles sont vos forces personnelles dans votre travail actuel ?"
+          }
+        },
+        {
+          "index": 2,
+          "x": 0.72,
+          "y": 0.6,
+          "rotation": 0,
+          "question": "Thử thách cần vượt qua là gì?",
+          "i18n": {
+            "en": "What challenge must be overcome?",
+            "fr": "Quel défi faut-il relever ?"
+          }
+        },
+        {
+          "index": 3,
+          "x": -0.72,
+          "y": 0.6,
+          "rotation": 0,
+          "question": "Tác động của ngoại cảnh môi trường đến công việc là gì?",
+          "i18n": {
+            "en": "How is the external environment affecting your work?",
+            "fr": "Quel est l'impact de l'environnement extérieur sur votre travail ?"
+          }
+        },
+        {
+          "index": 4,
+          "x": 0.0,
+          "y": 0.0,
+          "rotation": 0,
+          "question": "Xu thế của công việc trong tương lai gần (3-6 tháng) là gì?",
+          "i18n": {
+            "en": "What is the near-future trend for your career (3–6 months)?",
+            "fr": "Quelle est la tendance proche de votre travail (3 à 6 mois) ?"
+          }
+        },
+        {
+          "index": 5,
+          "x": 0.85,
+          "y": -0.6,
+          "rotation": 0,
+          "question": "Thuận lợi là gì?",
+          "i18n": {
+            "en": "What are the advantages?",
+            "fr": "Quels sont les atouts ?"
+          }
+        },
+        {
+          "index": 6,
+          "x": -0.85,
+          "y": -0.6,
+          "rotation": 0,
+          "question": "Khó khăn là gì?",
+          "i18n": {
+            "en": "What are the difficulties?",
+            "fr": "Quelles sont les difficultés ?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "default_mirror",
+      "key": "mirror",
+      "group": "love",
+      "name": "Mirror (Trải bài gương 8 lá)",
+      "description": "Trải bài hình thoi 8 lá soi chiếu mối quan hệ, sự tương tác hai chiều và nhận thức bản thân.",
+      "i18n": {
+        "en": {
+          "name": "Mirror (8-Card Relationship Spread)",
+          "description": "An 8-card diamond spread reflecting mutual dynamics, feelings, and expectations in a relationship."
+        },
+        "fr": {
+          "name": "Miroir (Tirage relationnel 8 cartes)",
+          "description": "Un tirage en losange à 8 cartes reflétant la dynamique réciproque et les attentes d'une relation."
+        }
+      },
+      "isDefault": true,
+      "cards": [
+        {
+          "index": 1,
+          "x": 0.0,
+          "y": 2.24,
+          "rotation": 0,
+          "question": "Tổng quan mối quan hệ hoặc vấn đề là gì?",
+          "i18n": {
+            "en": "What is the overview of the relationship or issue?",
+            "fr": "Quelle est la vue d'ensemble de la relation ou de la situation ?"
+          }
+        },
+        {
+          "index": 2,
+          "x": -0.72,
+          "y": 1.72,
+          "rotation": 0,
+          "question": "Tình trạng của người thứ nhất trong mối quan hệ là gì?",
+          "i18n": {
+            "en": "What is the first person's current state in the relationship?",
+            "fr": "Quel est l'état de la première personne dans la relation ?"
+          }
+        },
+        {
+          "index": 3,
+          "x": 0.72,
+          "y": 1.72,
+          "rotation": 0,
+          "question": "Tình trạng của người thứ hai trong mối quan hệ là gì?",
+          "i18n": {
+            "en": "What is the second person's current state in the relationship?",
+            "fr": "Quel est l'état de la seconde personne dans la relation ?"
+          }
+        },
+        {
+          "index": 4,
+          "x": -1.44,
+          "y": 1.12,
+          "rotation": 0,
+          "question": "Tình cảm của người thứ nhất trong mối quan hệ là gì?",
+          "i18n": {
+            "en": "What are the first person's feelings in the relationship?",
+            "fr": "Quels sont les sentiments de la première personne ?"
+          }
+        },
+        {
+          "index": 5,
+          "x": 1.44,
+          "y": 1.12,
+          "rotation": 0,
+          "question": "Tình cảm của người thứ hai trong mối quan hệ là gì?",
+          "i18n": {
+            "en": "What are the second person's feelings in the relationship?",
+            "fr": "Quels sont les sentiments de la seconde personne ?"
+          }
+        },
+        {
+          "index": 6,
+          "x": -0.72,
+          "y": 0.52,
+          "rotation": 0,
+          "question": "Mong muốn của người thứ nhất trong mối quan hệ là gì?",
+          "i18n": {
+            "en": "What does the first person wish for in the relationship?",
+            "fr": "Que souhaite la première personne dans cette relation ?"
+          }
+        },
+        {
+          "index": 7,
+          "x": 0.72,
+          "y": 0.52,
+          "rotation": 0,
+          "question": "Mong muốn của người thứ hai trong mối quan hệ là gì?",
+          "i18n": {
+            "en": "What does the second person wish for in the relationship?",
+            "fr": "Que souhaite la seconde personne dans cette relation ?"
+          }
+        },
+        {
+          "index": 8,
+          "x": 0.0,
+          "y": 0.0,
+          "rotation": 0,
+          "question": "Xu thế tương lai của mối quan hệ là gì?",
+          "i18n": {
+            "en": "What is the future direction of the relationship?",
+            "fr": "Quelle est la direction future de la relation ?"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="referrer" content="no-referrer">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' blob:; connect-src 'self' https://pika-proxy.taducanhbkhn.workers.dev http://localhost:2446 http://127.0.0.1:2446 http://localhost:2444 http://127.0.0.1:2444; object-src 'none'; base-uri 'self'; form-action 'self';">
+    <meta name="theme-color" content="#121111">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <title>Tarot Reader</title>
+    <link rel="manifest" href="manifest.json?v=34">
+    <link rel="stylesheet" href="css/flip.css?v=34">
+    <link rel="stylesheet" href="css/spread.css?v=34">
+    <link rel="stylesheet" href="css/app-ui.css?v=34">
+
+    <link rel="stylesheet" href="css/gothic.css?v=34" data-theme="gothic">
+    <link rel="stylesheet" href="css/rider-waite.css?v=34" data-theme="rider-waite" disabled>
+    <link rel="stylesheet" href="css/darkana.css?v=34" data-theme="darkana" disabled>
+
+    <link rel="icon" href="images/gothic/icon.png" type="image/png">
+    <link rel="apple-touch-icon" href="images/gothic/icon-192.png">
+    <script src="js/sw-register.js?v=34"></script>
+    <script src="js/i18n.js?v=34"></script>
+    <script src="js/utils.js?v=34"></script>
+    <script src="js/storage.js?v=34"></script>
+    <script src="js/tts.js?v=34"></script>
+    <script src="js/auth-sync.js?v=34"></script>
+    <script src="js/custom-spread.js?v=34"></script>
+    <script src="js/history.js?v=34"></script>
+    <script src="js/chat-ui.js?v=34"></script>
+    <script src="js/spread.js?v=34"></script>
+</head>
+<body class="bgr">
+    <header id="upper">
+        <div class="controls-row">
+            <div class="selectBox">
+                <select name="tarotDecks" id="tarotDecks" aria-label="Chọn bộ bài Tarot" data-i18n-aria-label="deck.selectAria"></select>
+            </div>
+            <div class="selectBox">
+                <select name="spreads" id="spreads" aria-label="Chọn trải bài" data-i18n-aria-label="spread.selectAria"></select>
+            </div>
+            <div class="toolbar-menu-wrap" id="toolbarMenuWrap">
+                <button type="button" id="btnMenuToggle" class="menu-toggle-btn" aria-expanded="false" aria-controls="toolbarMenu" aria-haspopup="true" aria-label="Mở menu công cụ" title="Menu công cụ" data-i18n-aria-label="menu.toggleAria" data-i18n-title="menu.toggleTitle">
+                    <span class="menu-toggle-icon" aria-hidden="true">☰</span>
+                    <span class="status-dot guest menu-auth-dot" id="menuAuthDot" aria-hidden="true"></span>
+                </button>
+                <div id="toolbarMenu" class="toolbar-dropdown" role="menu" hidden>
+                    <div class="lang-switcher" role="group" aria-label="Ngôn ngữ" data-i18n-aria-label="menu.language">
+                        <button type="button" class="lang-btn active" data-lang-btn="vi" aria-pressed="true">VI</button>
+                        <button type="button" class="lang-btn" data-lang-btn="en" aria-pressed="false">EN</button>
+                        <button type="button" class="lang-btn" data-lang-btn="fr" aria-pressed="false">FR</button>
+                    </div>
+                    <button type="button" id="btnQuickDraw" class="tool-chip menu-item" role="menuitemcheckbox" aria-checked="false" aria-pressed="false" title="Bật/tắt rút nhanh không hiện hộp câu hỏi" data-i18n="menu.quickDrawOff" data-i18n-title="menu.quickDrawTitle">⚡ Rút nhanh: TẮT</button>
+                    <button type="button" id="btnCustomSpread" class="tool-chip menu-item" role="menuitem" title="Thiết kế trải bài tùy chỉnh" data-i18n="menu.customSpread" data-i18n-title="menu.customSpreadTitle">✦ Trải bài riêng</button>
+                    <button type="button" id="btnHistory" class="tool-chip menu-item" role="menuitem" title="Xem lịch sử các lần trải bài" data-i18n="menu.history" data-i18n-title="menu.historyTitle">🕘 Lịch sử</button>
+                    <button type="button" id="btnAccount" class="tool-chip menu-item" role="menuitem" title="Đăng nhập OAuth, Đồng bộ & Credit" data-i18n-title="menu.accountTitle">
+                        <span class="status-dot guest"></span>👤 Tài khoản
+                    </button>
+                    <button type="button" id="btnInstallApp" class="tool-chip menu-item hidden" role="menuitem" title="Cài ứng dụng Tarot lên thiết bị" data-i18n="menu.installApp" data-i18n-title="menu.installAppTitle">📲 Cài đặt ứng dụng</button>
+                </div>
+            </div>
+        </div>
+        <div id="readingStatusBanner" class="reading-status-banner"></div>
+        <div id="aiGuideBar" class="ai-guide-bar hidden" role="status" aria-live="polite"></div>
+    </header>
+
+    <main class="table-spread" id="spread">
+        <div class="spread-stage" id="spreadStage"></div>
+    </main>
+
+    <footer class="butR">
+        <button type="button" class="butReset" data-i18n="footer.reset">ĐẶT LẠI</button>
+        <button type="button" id="btnAiStartWizard" class="ai-start-wizard-btn hidden" title="Nhờ AI gợi ý trải bài phù hợp và hướng dẫn rút bài" data-i18n="footer.aiWizard" data-i18n-title="footer.aiWizardTitle">✦ Xem Tarot với AI</button>
+        <button type="button" id="aiChatBubble" class="ai-chat-bubble hidden" title="Mở trợ lý AI giải bài Tarot" data-i18n="footer.aiChat" data-i18n-title="footer.aiChatTitle">✦ AI Giải Bài</button>
+    </footer>
+</body>
+</html>

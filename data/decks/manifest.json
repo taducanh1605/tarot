@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "decks": [
+    {
+      "id": "gothic",
+      "name": "Gothic Tarot",
+      "cardCount": 78,
+      "aspectRatio": 0.6,
+      "cardBack": "images/gothic/cardback.png",
+      "dataUrl": "data/decks/gothic.json",
+      "dataUrls": {
+        "vi": "data/decks/gothic.json",
+        "en": "data/decks/en/gothic.json",
+        "fr": "data/decks/fr/gothic.json"
+      }
+    },
+    {
+      "id": "rider-waite",
+      "name": "Rider Waite",
+      "cardCount": 78,
+      "aspectRatio": 0.577,
+      "cardBack": "images/rider-waite/cardback.png",
+      "dataUrl": "data/decks/rider-waite.json",
+      "dataUrls": {
+        "vi": "data/decks/rider-waite.json",
+        "en": "data/decks/en/rider-waite.json",
+        "fr": "data/decks/fr/rider-waite.json"
+      }
+    },
+    {
+      "id": "darkana",
+      "name": "Darkana Tarot",
+      "cardCount": 79,
+      "aspectRatio": 0.6094,
+      "cardBack": "images/darkana/cardback.png",
+      "dataUrl": "data/decks/darkana.json",
+      "dataUrls": {
+        "vi": "data/decks/darkana.json",
+        "en": "data/decks/en/darkana.json",
+        "fr": "data/decks/fr/darkana.json"
+      }
+    }
+  ]
+}

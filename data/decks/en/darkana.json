@@ -1,0 +1,3037 @@
+{
+  "version": 1,
+  "deckId": "darkana",
+  "name": "Darkana Tarot",
+  "lang": "en",
+  "cardCount": 79,
+  "aspectRatio": 0.6094,
+  "cardBack": "images/darkana/cardback.png",
+  "cards": [
+    {
+      "id": "tarot_00",
+      "xmlId": 0,
+      "number": 0,
+      "title": "The Fool",
+      "image": "tarot_00.png",
+      "arcana": "major",
+      "suit": null,
+      "element": "air",
+      "keywords": {
+        "upright": "Naivete, innocence. Ignorance.",
+        "reversed": "Foolishness, stupidity. Stubbornness."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "The Fool's keywords are naivete and ignorance. It represents both good things and a warning. The imagery depicts a donkey eating an apple that contains a razor blade. This speaks to how we sometimes act without thinking of the consequences, paying a steep price later. But beyond that danger, the card also represents pure, childlike feelings of innocence. These are people who live happily in a way many people dare not try or have forgotten how to. The ignorance in this card focuses on a lack of experience leading to a failure to recognize hidden dangers. In other contexts, ignorance also prevents them from recognizing opportunities right before their eyes. Thus, this card shows two sides of an issue. As advice, sometimes you need to stop thinking and start joyfully taking action. Metaphorically speaking, sing as though you are all alone.",
+        "daycard": "Today, anything is possible! Open your mind and say \"Yes!\". Your only limitations are your own doubts and fears. So today, shake off all anxieties and seize the opportunity!"
+      },
+      "meta": {
+        "symbols": [
+          "dog",
+          "sun",
+          "staff",
+          "mountain",
+          "rose"
+        ],
+        "planet": [
+          "uranus"
+        ],
+        "colors": [
+          "yellow",
+          "orange"
+        ]
+      }
+    },
+    {
+      "id": "tarot_01",
+      "xmlId": 1,
+      "number": 1,
+      "title": "The Magician",
+      "image": "tarot_01.png",
+      "arcana": "major",
+      "suit": null,
+      "element": "air",
+      "keywords": {
+        "upright": "Skills, techniques. Talent.",
+        "reversed": "Distraction. Loss of control. Lack of willpower."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "The Magician is a person possessing all skills and talents. He can make things appear out of thin air as if by magic. Whatever he desires seems to be within his grasp. He holds the symbols of all elements in his hands, showing that he commands the power of all elements within himself. In reality, however, he possesses no magic; it is merely illusion. Yet, his skills and talents are real. With sufficient mastery and his tools, he can accomplish anything. This is the result of hard work and perseverance. He understands clearly that what happens does not stem from magic. All he does is visualize what he wants, then finds a way to achieve it. What truly makes this card powerful is that he knows everything is possible. He believes in himself and his abilities. Therefore, there is no reason to fail.",
+        "daycard": "You are truly magical! You can turn an idea into tangible reality. Today, set an intention and take action to pursue it to the end. Dream. Create. You can definitely do it!"
+      },
+      "meta": {
+        "symbols": [
+          "cup",
+          "wand",
+          "sword",
+          "pentacle",
+          "rose",
+          "lily",
+          "infinity"
+        ],
+        "planet": [
+          "mercury"
+        ],
+        "colors": [
+          "yellow",
+          "red",
+          "white"
+        ]
+      }
+    },
+    {
+      "id": "tarot_02",
+      "xmlId": 2,
+      "number": 2,
+      "title": "The Popess",
+      "image": "tarot_02.png",
+      "arcana": "major",
+      "suit": null,
+      "element": "water",
+      "keywords": {
+        "upright": "Intuition. Mystery, the occult.",
+        "reversed": "Coldness. Acting in silence."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "The High Priestess refers to intuition and mysteries. Therefore, walking alongside you are mysterious forces operating beyond your clear vision. This means you must trust yourself rather than relying solely on superficial perceptions and judgments. Seeing things clearly sometimes helps you make better decisions. The card can also mean that you are treating a matter as a mystery, yet it remains a mystery that can be solved. Uncovering the secrets behind whatever worries you will help you improve and achieve results with what you care about. Understanding the things that confuse you and neutralizing them is a way for you to understand yourself. As you gain more experience, your subconscious will provide better warnings. There is no reason to blindly rush into situations hoping things will magically get better! Truly understand the path you are walking. Life remains a mystery until you find the answers for yourself.",
+        "daycard": "What you need to know most today lies deep within your innermost self. The answers will come if you know how to calm your mind. Find a peaceful, quiet place and listen to the voice speaking from the bottom of your heart."
+      },
+      "meta": {
+        "symbols": [
+          "veil",
+          "scroll",
+          "cross",
+          "pomegranate",
+          "crown",
+          "pillar",
+          "moon",
+          "bench"
+        ],
+        "planet": [
+          "moon"
+        ],
+        "colors": [
+          "blue",
+          "white",
+          "black"
+        ]
+      }
+    },
+    {
+      "id": "tarot_03",
+      "xmlId": 3,
+      "number": 3,
+      "title": "The Empress",
+      "image": "tarot_03.png",
+      "arcana": "major",
+      "suit": null,
+      "element": "earth",
+      "keywords": {
+        "upright": "Nurturing. Nature.",
+        "reversed": "Overindulgence, sensuality. Fatigue, exhaustion."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "The Empress depicts a woman expecting a child, even though she has just given birth. Yet she does not harm any of the babies or do anything terrible to them. The card's keywords are nurturing and naturalness. She is a person who lives very comfortably. The card suggests that we nourish the things we care about in order to help them grow. You must be the one to tend to them or else leave them to perish there. Much like having a pet but never feeding it—it will starve, and you will no longer have that pet. That is a reality many people overlook. Therefore, re-examine your thoughts and see them through to completion. On the other hand, the imagery of the child wearing a gas mask implies that sometimes you must let the things important to you find their own way to survive. If you are overly protective, they will not be able to grow, much like suffocating them.",
+        "daycard": "Today is a time to nurture your creativity. Do what you love: paint, cook a meal, beautify your home, spend time with children, or tend to a small garden. Wherever you pour your heart and love today, that place will bear fruit."
+      },
+      "meta": {
+        "symbols": [
+          "crown",
+          "star",
+          "heart",
+          "wheat",
+          "pomegranate",
+          "venus symbol",
+          "leaves"
+        ],
+        "planet": [
+          "venus"
+        ],
+        "colors": [
+          "yellow",
+          "green",
+          "red"
+        ]
+      }
+    },
+    {
+      "id": "tarot_04",
+      "xmlId": 4,
+      "number": 4,
+      "title": "The Emperor",
+      "image": "tarot_04.png",
+      "arcana": "major",
+      "suit": null,
+      "element": "fire",
+      "keywords": {
+        "upright": "Authority. Achievements, legacy. Organized.",
+        "reversed": "Dogmatic. Disorganized."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "The Emperor is the card of authority and legacy. It is something very much needed at this time. If you cannot control or take responsibility, you should delegate that task to someone you know can. For example, a leader figure in the image, a wonderful person recognized by everyone except for the lies of the envious. You will need someone who can think thoroughly, or sometimes be firm if you cannot be firm with yourself. You are justifying your lifestyle, sometimes it is good, and sometimes it makes you live irresponsibly. Therefore, someone is needed to tell you when you are deceiving yourself. However, the card can also refer to who you are; in other words, you need to start becoming a leader and take control of your own life, or else others will do it for you. Do you like it when others step in and dictate your life? No? Then take control of it or someone else will do it for you.",
+        "daycard": "Today, make a to-do list and get to work right away. No excuses. No distractions. You can accomplish a lot of meaningful work today, but only if you truly take responsibility for yourself."
+      },
+      "meta": {
+        "symbols": [
+          "crown",
+          "ankh",
+          "armor",
+          "throne",
+          "ram",
+          "sphere",
+          "mountain"
+        ],
+        "zodiac": [
+          "aries"
+        ],
+        "colors": [
+          "red"
+        ]
+      }
+    },
+    {
+      "id": "tarot_05",
+      "xmlId": 5,
+      "number": 5,
+      "title": "The Pope",
+      "image": "tarot_05.png",
+      "arcana": "major",
+      "suit": null,
+      "element": "earth",
+      "keywords": {
+        "upright": "Customs, conventions. Tradition.",
+        "reversed": "Dogma. Rebellion, defiance."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "The Hierophant speaks of customs and traditions. Society's structure is designed to maintain the status quo. The Hierophant often reminds us of religious or academic institutions, but it goes far beyond that, as it also includes basic cultural and social norms. Mostly it refers to all obsolete customs in society, the traditions that keep people controlled and constrained. Much like someone commanding how everything should be. There will be times when you resist old customs, do what you want, and even rebel. But sometimes, following the rules, using traditional knowledge, and going with the flow makes things run more smoothly. Therefore, this is a time when you should act moderately to avoid stirring up trouble. You can always express your own views later.",
+        "daycard": "Today is a day for learning. Ask yourself: \"Is there anything I can learn right now to improve my life?\". Once you have chosen a topic, dive into books. Seek out reputable experts and listen to every word they teach. Once you have grasped the foundational knowledge, you can innovate on your own, but for now, just be a diligent student ready to listen."
+      },
+      "meta": {
+        "symbols": [
+          "crown",
+          "pillar",
+          "throne",
+          "cross",
+          "key",
+          "staff"
+        ],
+        "zodiac": [
+          "taurus"
+        ],
+        "colors": [
+          "red",
+          "yellow",
+          "grey"
+        ]
+      }
+    },
+    {
+      "id": "tarot_06",
+      "xmlId": 6,
+      "number": 6,
+      "title": "The Lovers",
+      "image": "tarot_06.png",
+      "arcana": "major",
+      "suit": null,
+      "element": "air",
+      "keywords": {
+        "upright": "Passion. Romance.",
+        "reversed": "Unrequited love. Hesitation."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "The Lovers is one of the most beloved cards because most people, for some reason, desire fairytale romance more than anything else. No one bothers about how to develop themselves into someone worthy of what they want. Most people are lazy and just expect fate to drop a perfect person into the whirlwind of their lives. The Lovers is not about someone handing you a pot of gold. It is an opportunity to meet, expand relationships, and the potential of a connection. So seize the opportunity and avoid missing it by stopping your irresponsibility in relationships. Improve yourself, respect yourself. Those two things will help you find the person you want. Do not be lazy!",
+        "daycard": "When making choices today, look at them from a long-term perspective and from the heart. Put your own emotions and happiness, as well as those of your loved ones, first. A decision based purely on reason, running counter to your intuition or inner feeling, will not be the right choice at this time."
+      },
+      "meta": {
+        "symbols": [
+          "sun",
+          "angel",
+          "flame",
+          "snake",
+          "nudity",
+          "mountain",
+          "cloud"
+        ],
+        "zodiac": [
+          "gemini"
+        ],
+        "colors": [
+          "beige",
+          "yellow"
+        ]
+      }
+    },
+    {
+      "id": "tarot_07",
+      "xmlId": 7,
+      "number": 7,
+      "title": "The Chariot",
+      "image": "tarot_07.png",
+      "arcana": "major",
+      "suit": null,
+      "element": "water",
+      "keywords": {
+        "upright": "Victory. Willpower.",
+        "reversed": "Lack of confidence. Stagnation."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "The Chariot is a symbol of victory and willpower. This means your victory is brought about because you take control of the situation and adjust it to your will. Therefore, in the situations you encounter, your every step needs to be driven like a car. Your position is sitting behind the steering wheel and directing the vehicle according to your wishes. It can go as fast or as slow as you want. A good thing is that, like a regular car, it can carry someone else. So, essentially, your victory can benefit many other people. The card highlights the certainty of success. However, there is one thing you cannot accept, which is letting circumstances dictate to you. Do not let the car control you. Do not fear anything you are going through. Just like driving, the car is completely under your control. It will still happen the same way whether you are confident or afraid. But if you worry, you will make mistakes. And that is not the car's fault, it is your fault. So, take control of it!",
+        "daycard": "You can achieve great accomplishments today, but discipline is the key. Keep your focus firmly on your goals and do not let external factors distract you. You have enough skills and resources to achieve what you want, but effort is indispensable."
+      },
+      "meta": {
+        "symbols": [
+          "armor",
+          "moon",
+          "crown",
+          "laurel",
+          "staff",
+          "sphinx",
+          "star",
+          "river",
+          "castle"
+        ],
+        "zodiac": [
+          "cancer"
+        ],
+        "colors": [
+          "yellow",
+          "blue"
+        ]
+      }
+    },
+    {
+      "id": "tarot_08",
+      "xmlId": 8,
+      "number": 8,
+      "title": "Fortitude",
+      "image": "tarot_08.png",
+      "arcana": "major",
+      "suit": null,
+      "element": "fire",
+      "keywords": {
+        "upright": "Patience, endurance, perseverance. Compassion.",
+        "reversed": "Energy imbalance. Helplessness."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "Fortitude depicts a woman receiving a tattoo with the Latin words \"Nil desperandum,\" meaning \"Never despair.\" It represents inner strength, and the card often appears during times of emotional fluctuation or chaos. It embodies perseverance in the face of adversity. Think of that tattoo; it may not be as painful as major wounds, but to get it, you have to sit and endure until it is finished. But the important thing to remember is that it does not last forever, and once you get through that period, you will see wonderful things waiting for you. With a tattoo, this is easy to see. But in life, this is much harder, yet never hopeless. Instead of thinking about getting a tattoo, think about the troubled times you have faced before, and this time will be just like that—you will get through it. Life will not give you what you cannot handle, so rising to the peak through painful experiences elevates our nature and makes things easier the next time. Of course, provided you do not forget those previous experiences. So do not despair. You have overcome many things, and you will do it again.",
+        "daycard": "Your greatest strength today lies in your openness and vulnerability. Lower your defenses a little. Stop hiding, especially from yourself. With unconditional love and self-compassion, experience all your emotions fully and authentically."
+      },
+      "meta": {
+        "symbols": [
+          "lion",
+          "infinity",
+          "flowers"
+        ],
+        "zodiac": [
+          "leo"
+        ],
+        "colors": [
+          "yellow",
+          "orange",
+          "green",
+          "white"
+        ]
+      }
+    },
+    {
+      "id": "tarot_09",
+      "xmlId": 9,
+      "number": 9,
+      "title": "The Hermit",
+      "image": "tarot_09.png",
+      "arcana": "major",
+      "suit": null,
+      "element": "earth",
+      "keywords": {
+        "upright": "Solitude. Self-discovery.",
+        "reversed": "Resisting society. Willful ignorance."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "The Hermit depicts an old man with a beard and a pipe. He looks quite cool. His identity is hidden. He is a symbol of solitude and self-discovery. Not many people know much about him because he keeps to himself. Some people might think he is a fool, but that is only because they haven't spoken to him. This is an appropriate card for someone struggling with many questions. Understand yourself! Humans have a unique ability: knowing nothing about themselves. Therefore, the card serves as a reminder that you need to reflect more on yourself. What is it that you dare not face, dare not admit within yourself? Now is the right time to find it, and you will overcome it. Find your flaws, acknowledge them, and move past them. Also, what are your strengths? Make the most of them. The Hermit can also be a grumpy old man who doesn't like people around him, which is why he is solitary. Every beginning is hard, but with the desire to find answers, you will overcome it. Look for the answers deep within yourself, and you will find that you know much more than you think.",
+        "daycard": "Solitude is your best friend today. Make sure you carve out plenty of time for yourself to gain a deeper understanding of who you are. What you discover will help you much more than you realize."
+      },
+      "meta": {
+        "symbols": [
+          "mountain",
+          "staff",
+          "ice",
+          "lamp"
+        ],
+        "zodiac": [
+          "virgo"
+        ],
+        "colors": [
+          "grey",
+          "blue",
+          "white"
+        ]
+      }
+    },
+    {
+      "id": "tarot_10",
+      "xmlId": 10,
+      "number": 10,
+      "title": "Wheel of Fortune",
+      "image": "tarot_10.png",
+      "arcana": "major",
+      "suit": null,
+      "element": "fire",
+      "keywords": {
+        "upright": "Luck. Destiny.",
+        "reversed": "Stagnation. Bad luck."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "The Wheel of Fortune is always a tricky card. It implies things like luck and destiny. It can lend you a hand in solving problems, or bring terrible things your way. Sure, life goes up and down, and fate spins around, but this is the best time to do what you want. Why? Because if you are waiting for the right conditions, you will NEVER do it. Never ever, because fortune favors the bold. Do it! Shape your own destiny. There is no such thing as a bad idea, only poor execution. Need proof? Look at the junk on the internet; some things are truly silly yet widely popular. If someone asked you to do silly things, you wouldn't do it. But look, there are now over 7 billion people in the world and most of them are connected online. Someone out there will be ready to buy what you are making or get excited about your idea. So don't wait for timing or luck. Luck has nothing to do with destiny. Create your own destiny. We all experience ups and downs, but not everyone dares to pursue their dreams.",
+        "daycard": "Today, you may feel a sudden urge to do something different. Listen to and follow that feeling. By expanding your world in new directions, you are making space for the universe to bestow new blessings upon you."
+      },
+      "meta": {
+        "symbols": [
+          "angel",
+          "sphinx",
+          "anubis",
+          "bull",
+          "lion",
+          "eagle",
+          "snake",
+          "sword",
+          "cloud",
+          "circle"
+        ],
+        "planet": [
+          "jupiter"
+        ],
+        "colors": [
+          "orange",
+          "red",
+          "yellow"
+        ]
+      }
+    },
+    {
+      "id": "tarot_11",
+      "xmlId": 11,
+      "number": 11,
+      "title": "Justice",
+      "image": "tarot_11.png",
+      "arcana": "major",
+      "suit": null,
+      "element": "air",
+      "keywords": {
+        "upright": "Responsibility. Decisiveness.",
+        "reversed": "Against morality. Unreasonable, absurd."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "Justice is the ability to weigh matters fairly, with reason and understanding. This will also affect the rights of others. Therefore, you should know when a situation becomes unreasonable so that you can make adjustments. Being fair to others is also being fair to yourself. This means you must examine and consider all pros and cons, observe the issue from all angles, look at the evidence, and above all, do not rush to judgment. Because making a sensible decision is also an act of fairness to yourself. The card also suggests that you will receive what you deserve, good or bad. In other words, you reap what you sow. Note that Justice does not represent punishment, although punishment is often the result of justice. Justice treats everyone fairly, with no bias and no exceptions. Much like the law of cause and effect, it does not evaluate matters purely by what is seen on the surface, but rather examines everything impartially.",
+        "daycard": "Pay special attention to the small details today. Oversight and poor choices can come back to haunt you later. At the same time, the good efforts and hard work you put in will also be duly rewarded."
+      },
+      "meta": {
+        "symbols": [
+          "crown",
+          "pillar",
+          "bench",
+          "sword",
+          "scale",
+          "veil"
+        ],
+        "zodiac": [
+          "libra"
+        ],
+        "colors": [
+          "red",
+          "yellow",
+          "purple"
+        ]
+      }
+    },
+    {
+      "id": "tarot_12",
+      "xmlId": 12,
+      "number": 12,
+      "title": "The Hanged Man",
+      "image": "tarot_12.png",
+      "arcana": "major",
+      "suit": null,
+      "element": "water",
+      "keywords": {
+        "upright": "Pause. Inversion.",
+        "reversed": "Lack of perspective. Reactive, conflicting impact."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "The Hanged Man is about perceiving things from different perspectives. Take a step back, the sky is high and the sea is wide, hold yourself back, be patient and observe. Do not lose your composure. The keywords for the card are pause and inversion. The card depicts an athlete holding himself in a difficult pose in gymnastics: \"The inverted cross\". It is hard to do, but he will get a higher score if he manages to hold it like that for a long time, and even higher if he holds that pose without shaking or wavering. Remember that our view of this world is limited to what we have experienced. Imagine you are in a dark room with a flashlight and you start exploring that room. Everything you know is just what you see. Imagine someone else also in the room, also exploring just like you; the room they know will be different from your room. Therefore, their world will be different. Some things they will see just like you, other things different; even their flashlight might shine broader than yours, which also means it will take you longer to see what they have already seen. Some people never try to expand their world. There is a saying: \"The fish thinks it knows what is best for the crow\". That reminds you that what is in your world may not be ideal in someone else's world, or even ideal for yourself, because what you see is also a limitation. The Hanged Man is about turning your perspective upside down. You will see things like in a Matrix. Why do that? Ask yourself: \"How can I know I am wrong if no one tells me\". What better way than to view yourself from another perspective.",
+        "daycard": "Today, you may feel restless because things are not moving as fast as you would like. Be patient; do not try to force things to happen. Consider this waiting period as an opportunity to practice stillness and reconnect with yourself. You may realize that when you let go of expectations, things will shift in different directions, even better than what you had hoped for."
+      },
+      "meta": {
+        "symbols": [
+          "cross",
+          "leaves"
+        ],
+        "planet": [
+          "neptune"
+        ],
+        "colors": [
+          "grey",
+          "blue",
+          "red"
+        ]
+      }
+    },
+    {
+      "id": "tarot_13",
+      "xmlId": 13,
+      "number": 13,
+      "title": "Death",
+      "image": "tarot_13.png",
+      "arcana": "major",
+      "suit": null,
+      "element": "water",
+      "keywords": {
+        "upright": "Rebirth. Change.",
+        "reversed": "Bondage. No end."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "Death is about human transformation. Improving oneself every day. In essence, it signifies the death of your old self. Remember that if you keep doing the same things, you will only get the same results. You must improve something, fine-tune something. And this does not just apply to your work; above all, it applies to yourself. In reality, there are many people who live their whole lives without ever trying to improve themselves. They completely refuse change. We can use a relationship as an example. Imagine someone who always says: \"If someone loves me, they should love me for who I am\". That is true, but only partially, and it is also a kind of selfishness. They will just wait and wait until someone chooses them. Therefore, the optimal plan in that circumstance is to improve oneself in every aspect: exercise, dress well, become more interesting in conversation, improve self-esteem,... The idea here is to bring to others the best version of you that you can, and furthermore, to bring your best self to yourself. It also helps you increase your choices in life. So how can that concept of improvement be applied to other issues in life? What can you do to improve yourself?",
+        "daycard": "Something new is trying to emerge in your life, but for that to happen, you must first let go of what has completed its mission. Today, take time to close the chapter on the past -- say goodbye to a relationship, a habit, or an attitude that no longer serves you. Although this ending may be painful, understand that this is a necessary and immensely valuable step for your personal evolution."
+      },
+      "meta": {
+        "symbols": [
+          "crown",
+          "horse",
+          "sun",
+          "boat",
+          "armor",
+          "rose",
+          "tower",
+          "flag"
+        ],
+        "zodiac": [
+          "scorpio"
+        ],
+        "colors": [
+          "black",
+          "white",
+          "yellow"
+        ]
+      }
+    },
+    {
+      "id": "tarot_14",
+      "xmlId": 14,
+      "number": 14,
+      "title": "Temperance",
+      "image": "tarot_14.png",
+      "arcana": "major",
+      "suit": null,
+      "element": "fire",
+      "keywords": {
+        "upright": "Balance. Moderation, patience.",
+        "reversed": "Uncompromising. Imbalance."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "Temperance is something you must possess. This entirely takes place within your inner self, because within it, you have absolute control. It allows you to handle everything skillfully. The keywords of the card are balance and moderation. You may have found a balance between work and play, between going and staying. In everything, there are two extremes: the right and left sides. But right in the middle of those two extremes is a safe place. To do that, you need to use the art of self-control. Act with moderation. Restrain yourself from emotional outbursts of any kind. Adjust yourself to avoid deviation, to avoid plunging yourself into a state of hesitation. Become balanced. That is one of the four most important virtues of humanity. Because it is believed that no one can maintain their good virtues when faced with losing control of themselves, especially when that virtue contradicts their desires. All vices will be overcome by Temperance. Self-control is the only way to keep the demon within you under control. Another component of self-control is patience.",
+        "daycard": "In everything you do today, seek balance. If you are trying something new, you will achieve the greatest success by keeping moderation in your approach. Do a little, then step back to feel how it is. That is how you can create long-lasting, sustainable changes to your relationships, attitudes, or behaviors -- little by little."
+      },
+      "meta": {
+        "symbols": [
+          "cup",
+          "path",
+          "mountain",
+          "pool",
+          "sun",
+          "angel",
+          "iris",
+          "triangle"
+        ],
+        "zodiac": [
+          "sagittarius"
+        ],
+        "colors": [
+          "white",
+          "pink",
+          "yellow",
+          "green",
+          "blue"
+        ]
+      }
+    },
+    {
+      "id": "tarot_15",
+      "xmlId": 15,
+      "number": 15,
+      "title": "The Devil",
+      "image": "tarot_15.png",
+      "arcana": "major",
+      "suit": null,
+      "element": "earth",
+      "keywords": {
+        "upright": "Bondage. Obsession.",
+        "reversed": "Reincarnation. Breakthrough."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "The Devil represents obsession or self-imprisonment by something. It could be anything. Things commonly seen are drugs, alcohol, sex, gambling,... But it can also be anything that engulfs you and controls you. Could it be a person? Or a circumstance? What is destroying you? What is making you obsessed, taking up your time, energy, thoughts? Remember that the demon is not an external object; it resides inside you. It can only control you when you allow it to. It is your inner demon, and the good news is that you can destroy it because you created it yourself. You have the power to fight it, even though it will try to convince you that you cannot. It is very enticing, it is your lust, it is a figure of speech, so no exorcist is needed. So, what have you lost control of?",
+        "daycard": "Today, pay attention to the things that make you feel resentful or heavy. Whatever is weighing you down, remember that it is something you have chosen yourself, and also something you can choose to let go of. Examine whether you truly want to continue clinging to the thing you are bound to. It may seem not, but the choice lies entirely in your hands."
+      },
+      "meta": {
+        "symbols": [
+          "star",
+          "flame",
+          "grapes",
+          "chain"
+        ],
+        "zodiac": [
+          "capricorn"
+        ],
+        "colors": [
+          "black",
+          "beige"
+        ]
+      }
+    },
+    {
+      "id": "tarot_16",
+      "xmlId": 16,
+      "number": 16,
+      "title": "The Tower",
+      "image": "tarot_16.png",
+      "arcana": "major",
+      "suit": null,
+      "element": "fire",
+      "keywords": {
+        "upright": "Upheaval. Sudden change.",
+        "reversed": "Warning. Experiencing stress."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "The Tower is the most terrifying card to some people—precisely most people. Because most people hate change. They fear it. Because change is not comfortable at all. People do not want to rearrange things, follow plan B, or even have to come up with a plan B if they don't have one. The card depicts a huge apartment building, and the top floor of the building is engulfed in flames. The keywords of the card are upheaval and sudden change. It is an upheaval, a difficulty, and it comes completely unexpectedly. Therefore, something happening suddenly will force you to change. Whether this is good or bad depends on you. It can be a pain, or an opportunity. Because \"A pessimist sees the difficulty in every opportunity; an optimist sees the opportunity in every difficulty.\" - Winston Churchill. Another thing you need to know is that progress will never happen without change. If things do not change, we will continue as before, everyone is comfortable. Right! They would rather accept keeping the remaining fragments than endure the discomfort of change, even if it is a better opportunity. So what do you choose? Are you ready to seize the opportunity of change and find a way to make things better?",
+        "daycard": "Unexpected news or an event might shake your world today. You may find yourself doubting what you have long believed to be true. You might feel vulnerable, as if your weaknesses are exposed for everyone to see. Try to view this as an opportunity. Although it may be uncomfortable, you are gaining fresh and immensely valuable insights about yourself in order to grow and become stronger."
+      },
+      "meta": {
+        "symbols": [
+          "crown",
+          "mountain",
+          "tower",
+          "flame",
+          "lightning",
+          "yod",
+          "cloud"
+        ],
+        "planet": [
+          "mars"
+        ],
+        "colors": [
+          "black",
+          "yellow",
+          "red",
+          "grey"
+        ]
+      }
+    },
+    {
+      "id": "tarot_17",
+      "xmlId": 17,
+      "number": 17,
+      "title": "The Star",
+      "image": "tarot_17.png",
+      "arcana": "major",
+      "suit": null,
+      "element": "air",
+      "keywords": {
+        "upright": "Hope. Success.",
+        "reversed": "Inner doubt. Boastfulness."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "The Star depicts the image of a strip dancer. In the card, it is the image of a dancer's shoes along with a bright orb on the dance floor. The card is drawn this way because in the dark night, the strip dancer is the one who receives the most attention, the star of this dance floor. The card The Star serves as a reminder to always have hope. The stars are always there, whether you see them or not. You can make wishes upon them. Because it has a brilliant light in the darkness. And of course, we also cannot see the stars when it is cloudy. Similarly, when life is harsh, we cannot recognize the positive side of the issue. You need to look at the bright side, or look at the light ahead to keep moving forward. Because the light is there, it is always there. You just need to stop focusing so much on the endless darkness.",
+        "daycard": "Today is a new day, opening up new opportunities for joy! Find ways to refresh your living space and your soul. Enjoy a long, relaxing bath, tidy up your room, declutter, and practice forgiveness. Clear the path for wonderful new things to enter your life."
+      },
+      "meta": {
+        "symbols": [
+          "cup",
+          "star",
+          "pool",
+          "garden",
+          "mountain",
+          "nudity",
+          "bird"
+        ],
+        "zodiac": [
+          "aquarius"
+        ],
+        "colors": [
+          "beige",
+          "yellow",
+          "green",
+          "blue"
+        ]
+      }
+    },
+    {
+      "id": "tarot_18",
+      "xmlId": 18,
+      "number": 18,
+      "title": "The Moon",
+      "image": "tarot_18.png",
+      "arcana": "major",
+      "suit": null,
+      "element": "water",
+      "keywords": {
+        "upright": "Illusion, fantasy. Fear.",
+        "reversed": "Self-deception. Petrified with fear."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "The Moon represents illusion and fear. Compared to the sun or the stars, the moon is quite mysterious. Because it does not generate its own light, it acts like a mirror reflecting the sun's light; therefore, moonlight has an ethereal quality, and it reveals another aspect of things. Under the moonlight, it is like a dream world, another world. That is why we see all illusions and daydreams. Viewing everything under the night's moonlight gives people a different perspective on things, and can even bring fear. Therefore, remember that during this time, things are not as they appear; they are merely images reflected in a peculiar light. There is nothing to be afraid of. Pay attention to your dreams and intuition, because they may be urging you to recognize a reality. Ultimately, the card is simply a reminder that reality is not what you see.",
+        "daycard": "Today, instead of reacting immediately to events, take time to contemplate. If someone or something upsets you, ask yourself why you feel so strongly about the issue. Does it remind you of anything in the past? Although looking deeply into hidden inner motives can be scary or painful, doing so will grant you invaluable insights into yourself."
+      },
+      "meta": {
+        "symbols": [
+          "dog",
+          "wolf",
+          "path",
+          "mountain",
+          "moon",
+          "pool",
+          "crayfish",
+          "yod",
+          "tower"
+        ],
+        "zodiac": [
+          "pisces"
+        ],
+        "colors": [
+          "blue",
+          "yellow",
+          "green",
+          "purple"
+        ]
+      }
+    },
+    {
+      "id": "tarot_19",
+      "xmlId": 19,
+      "number": 19,
+      "title": "The Sun",
+      "image": "tarot_19.png",
+      "arcana": "major",
+      "suit": null,
+      "element": "fire",
+      "keywords": {
+        "upright": "Joy. Enlightenment.",
+        "reversed": "Exhaustion. Shyness, withdrawal."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "The Sun speaks of joy and enlightenment. The card depicts a dog playing with a cat under a massive sun. It often represents a warm and comfortable period, much like a happy summer day. But more than that, it symbolizes a brilliant beam of light shining straight into the darkness, eliminating delusions and showing us a clear path ahead. The card appears after The Moon and The Star. The Moon speaks of peculiar and mysterious light. The star speaks of the light of hope and wishes. The sun is the brightest of them all, so when it illuminates everything, you will have all the answers to what you are searching for. But you must embrace whatever you find. In other words, it will light the path, but you must take the journey. Therefore, pay attention to what is being illuminated before you.",
+        "daycard": "Today is a day to feel wonderful, enjoy joy and happiness. Think about what activity brings you the most fulfillment and completeness, and do that. It could be reading a book in the warm sunlight, spending time with a dear close friend, or creating art. It can be very helpful to recall the things you used to love doing when you were a child. Have a wonderful day!"
+      },
+      "meta": {
+        "symbols": [
+          "horse",
+          "sun",
+          "sunflower",
+          "wall",
+          "child",
+          "nudity"
+        ],
+        "planet": [
+          "sun"
+        ],
+        "colors": [
+          "yellow",
+          "orange",
+          "beige",
+          "white"
+        ]
+      }
+    },
+    {
+      "id": "tarot_20",
+      "xmlId": 20,
+      "number": 20,
+      "title": "Prudence",
+      "image": "tarot_20.png",
+      "arcana": "major",
+      "suit": null,
+      "element": "fire",
+      "keywords": {
+        "upright": "Wisdom. Fairness.",
+        "reversed": "Judgment. Hindered by public opinion."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "Prudence is the capacity to evaluate actions and choose the correct course of action at the appropriate time. Prudence speaks of reasonable judgment, thinking before acting, understanding the consequences of one's actions, and knowing how they affect others. It is one of the four cardinal virtues, requiring you to bring rationality into all matters. It is about making the best decision and not being afraid to make that decision. Weigh reality and options, then adjust to create a suitable plan. Put yourself in a position where you are forced to make the right decision, and try to decide wisely. Use your experience along with new information and experiences to enhance your abilities and skills in all areas. The more you know, the better you will become at evaluating and making decisions.",
+        "daycard": "Today, look at the big picture of your life. Where are you on this journey? What are the major lessons you have gathered? What do you feel grateful for? And what has made you tired?\n\nBy taking the time to reconnect with yourself right now, you can calm your mind and soul. When the mind is still, the inner voice speaks more clearly. Therefore, turn inward, nurture your soul, and listen to the wise guidance from deep within."
+      },
+      "meta": {
+        "symbols": [
+          "angel",
+          "flag",
+          "cloud",
+          "mountain",
+          "tomb",
+          "nudity",
+          "trumpet"
+        ],
+        "planet": [
+          "pluto"
+        ],
+        "colors": [
+          "blue",
+          "grey"
+        ]
+      }
+    },
+    {
+      "id": "tarot_21",
+      "xmlId": 21,
+      "number": 21,
+      "title": "The World",
+      "image": "tarot_21.png",
+      "arcana": "major",
+      "suit": null,
+      "element": "earth",
+      "keywords": {
+        "upright": "The culmination of a series of events. Success.",
+        "reversed": "Unfinished. Repetition."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "The World signifies the approaching completion of a process through a long journey, where you will learn all things necessary to move forward and take on greater tasks. Sometimes, it denotes travel, the fruits of nurture, or simply the outcome of a sequence of events. In all aspects, the card fundamentally speaks of the results of experience and expertise. You have been through it, you have seen and learned many things. You know these things. You have taken the time to expand your world and increase your experience. You can use this knowledge to execute and explore what you truly want. Most people do not give themselves enough space and time to learn what they want. They think they will gain that knowledge right after a few tries. You know better than that. There is too much pressure to have a fairy tale, a life partner, a suitable job, or to raise a child. The world is harsher than you think. Knowing what you want means you have the ability to achieve it. If you do not know what you want, perhaps you should start thinking about it. Decide, then make it happen.",
+        "daycard": "Today, recognize how whole and wonderful you are. You are a unique and extraordinary individual. Everything that happened in the past has shaped who you are today, even the challenges... ESPECIALLY those challenges. Take a moment today to reflect on your own story and the wonderful adventure of a journey you've been through. And then, get ready to welcome the next chapter! It is waiting for you."
+      },
+      "meta": {
+        "symbols": [
+          "laurel",
+          "nudity",
+          "wand",
+          "eagle",
+          "bull",
+          "lion",
+          "circle",
+          "angel"
+        ],
+        "planet": [
+          "saturn"
+        ],
+        "colors": [
+          "blue",
+          "beige",
+          "green",
+          "purple"
+        ]
+      }
+    },
+    {
+      "id": "tarot_22",
+      "xmlId": 22,
+      "number": 22,
+      "title": "The Badass",
+      "image": "tarot_22.png",
+      "arcana": "major",
+      "suit": null,
+      "element": null,
+      "keywords": {
+        "upright": "Smooth sailing. Autonomy.",
+        "reversed": "Dependency. Poverty."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "The Badass is an expansion card of the Darkana deck because no other card truly embodies what is found in this one. The World may speak of lessons to achieve great wisdom, but this card is about the self-realization of one's own desires. Becoming the best version of yourself—the one you've always wanted to be. Doing things your own way and focusing entirely on yourself. Pay no attention to what the haters say about you. Try taking a look at their lives for a moment, and you will see. Choose someone you admire, and now think about what that person would do or say if someone told you something. Or did something to you. How is your reaction different from a Badass? Would the Badass in your mind pay attention to those petty little things? Think: does a lion ever care about the buzzing of flies around it? No! It doesn't even bother with such trivialities. The keywords for this card are smoothness and autonomy. So, become the ultimate Badass of your own life.",
+        "daycard": "Today you are exceptionally powerful and unbelievably cool!"
+      }
+    },
+    {
+      "id": "tarot_w01",
+      "xmlId": 23,
+      "number": 1,
+      "title": "Ace of Wands",
+      "image": "tarot_w01.png",
+      "arcana": "minor",
+      "suit": "wands",
+      "element": "fire",
+      "keywords": {
+        "upright": "Passion. Ignition.",
+        "reversed": "Tedium. Fatigue."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "The Ace of Wands depicts a large paintbrush. The keywords here are passion and ignition, and it is usually a fantastic card, especially when you are starting a new project. Thus, you receive the creativity that everyone hopes to have. I like to call it the sowing of inspiration. It is like magic. You have to chase after it, don't miss it or try to force yourself to do something you have no interest in. For example, you have an idea to paint a wonderful picture, but you still force yourself to finish writing a book. If you try to push forward with your book when what you really want is to paint a picture, you will fail at both. If you force yourself to do what you don't want, you won't accomplish anything. Chase your inspiration. Some studies show that relaxation is the catalyst for creativity, contrary to overthinking or psychological inhibition. Truly relax. Have a drink, smoke a cigarette, and you will truly catch fire.",
+        "daycard": "Today, look for inspiration everywhere! Be ready to take notes so you won't miss the flashes of ideas in your head. Even if something seems \"impossible\" or \"out of reach,\" just write it down. You never know what might happen!"
+      },
+      "meta": {
+        "symbols": [
+          "hand",
+          "wand",
+          "yod",
+          "leaves",
+          "cloud",
+          "castle",
+          "mountain"
+        ],
+        "colors": [
+          "white",
+          "brown",
+          "green"
+        ]
+      }
+    },
+    {
+      "id": "tarot_w02",
+      "xmlId": 24,
+      "number": 2,
+      "title": "Two of Wands",
+      "image": "tarot_w02.png",
+      "arcana": "minor",
+      "suit": "wands",
+      "element": "fire",
+      "keywords": {
+        "upright": "Boldness. Command, mastery.",
+        "reversed": "Deadlock, stuck. No choice."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "The 2 of Wands depicts a hand using a wand to grab the world. It is a magnificent hand. The keywords for the card are boldness and mastery. It speaks of taking a chance, being bold, daring, and fearless. Face your fear. Lead the way toward that fear. Be a pioneer. Don't be afraid, because it is the unknown. People are often afraid of things they don't fully understand, but is it really that scary? Do you believe in those things? What about others who have taken bold steps in the past? Did they do well? Move forward. Fear is an illusion. Danger is real, but fear is only a product of the imagination. When you are afraid of something, you are even afraid of things that haven't happened yet, which makes them a fiction. Be brave. Make yourself stand out. Fortune favors the bold. Who dares to challenge victory? Success cannot be achieved by just sitting there and refusing to take risks. Progress only happens when we dare to step out of our comfort zone. Step outside!",
+        "daycard": "Slow down and consider your options today. You possess infinite potential. Carefully calculate how you want to invest your time and energy. Don't rush to chase the first opportunity that appears if it doesn't truly feel right. Take your time, don't rush."
+      },
+      "meta": {
+        "symbols": [
+          "wand",
+          "sphere",
+          "wall",
+          "castle",
+          "ocean",
+          "mountain",
+          "rose",
+          "lily",
+          "leaves"
+        ],
+        "planet": [
+          "mars"
+        ],
+        "zodiac": [
+          "aries"
+        ],
+        "colors": [
+          "brown",
+          "red",
+          "orange"
+        ]
+      }
+    },
+    {
+      "id": "tarot_w03",
+      "xmlId": 25,
+      "number": 3,
+      "title": "Three of Wands",
+      "image": "tarot_w03.png",
+      "arcana": "minor",
+      "suit": "wands",
+      "element": "fire",
+      "keywords": {
+        "upright": "Exploration, scouting. Leadership.",
+        "reversed": "Fear. Lack of preparation."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "The 3 of Wands depicts a cowboy climbing a fence and looking down at a vast plain. The keywords for the card are exploration and leadership. It talks about taking responsibility for your own life and steering it in the direction you want to go. Like that cowboy, you must take responsibility for your own guidance. He has led the cattle thousands of miles, through unfamiliar lands, but he still goes because that is what he needs to do. He is always in control of the situation. So, you must do the same with your life. What are your goals? Why haven't you finished them? What will you gain? What are you making excuses for? What is stopping you? Be like the cowboy, go where you want to go, lead those who follow, take charge of your own life.",
+        "daycard": "Today, invest in your future. Build relationships, cultivate knowledge, and start creating something for the long road ahead. Your future self will say: \"I am so grateful I poured my heart into this beforehand.\" Absolutely.\n\nNo great feat is without the seeds of danger."
+      },
+      "meta": {
+        "symbols": [
+          "wand",
+          "ocean",
+          "mountain",
+          "boat",
+          "leaves"
+        ],
+        "planet": [
+          "sun"
+        ],
+        "zodiac": [
+          "aries"
+        ],
+        "colors": [
+          "red",
+          "green",
+          "brown",
+          "blue"
+        ]
+      }
+    },
+    {
+      "id": "tarot_w04",
+      "xmlId": 26,
+      "number": 4,
+      "title": "Four of Wands",
+      "image": "tarot_w04.png",
+      "arcana": "minor",
+      "suit": "wands",
+      "element": "fire",
+      "keywords": {
+        "upright": "Stability. Structured, grounded.",
+        "reversed": "Unfavorable environment. Stressful preparation."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "The 4 of Wands shows an old house held up by 4 sticks. This represents stability and grounding. The suit of wands represents the element of fire, linked to passion and creativity. Yet, this card relates to stability and foundation. So, the key here is to look at the problem you are facing, examine if there are points that need adjusting or fixing. In other words, perfect the foundation you already have. What are you lacking? A solid foundation will free you from limitations in most areas, because there will be less ambiguity, and less fatigue when some terrible catastrophe occurs. With a solid and stable foundation, you will be less stressed when solving problems.",
+        "daycard": "Today is a day for gratitude and celebration. You are starting to reap the sweet fruits of your efforts. Enjoy them! Remember, you could not have reached this position alone, so express your gratitude."
+      },
+      "meta": {
+        "symbols": [
+          "castle",
+          "wand",
+          "laurel",
+          "flowers",
+          "leaves",
+          "arch"
+        ],
+        "planet": [
+          "venus"
+        ],
+        "zodiac": [
+          "aries"
+        ],
+        "colors": [
+          "red",
+          "brown"
+        ]
+      }
+    },
+    {
+      "id": "tarot_w05",
+      "xmlId": 27,
+      "number": 5,
+      "title": "Five of Wands",
+      "image": "tarot_w05.png",
+      "arcana": "minor",
+      "suit": "wands",
+      "element": "fire",
+      "keywords": {
+        "upright": "Quarreling, dispute, discord. Competition, contest.",
+        "reversed": "Apology. Inner conflict."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "The 5 of Wands depicts four people in a Western gunfight. There are 5 guns being used. The keywords for the card are quarreling and competition. You may have to face people who are always competing in a certain field. Therefore, you must rely on your talents and skills, using them so that no one can make you back down. Another aspect this card points out to you is finding yourself in the middle of an argument or competition and choosing not to participate. Sitting aside and staying out of it. However, the ultimate outcome you will receive is defeat, because you fired no shots, but you will still take hits from others. Sitting still and doing nothing will not help you in this circumstance. You must assert yourself to get what you want. Do not fear competition; you have everything you need to win.",
+        "daycard": "There is a good chance you are feeling quite fiery today. You might get caught up in a heated debate, or crave a little friendly competition. The advice is not to take winning or losing too seriously — keep a light heart, it's all in good fun. Fresh ideas and closer friendships await you."
+      },
+      "meta": {
+        "symbols": [
+          "wand",
+          "leaves"
+        ],
+        "planet": [
+          "saturn"
+        ],
+        "zodiac": [
+          "leo"
+        ],
+        "colors": [
+          "brown",
+          "red",
+          "blue"
+        ]
+      }
+    },
+    {
+      "id": "tarot_w06",
+      "xmlId": 28,
+      "number": 6,
+      "title": "Six of Wands",
+      "image": "tarot_w06.png",
+      "arcana": "minor",
+      "suit": "wands",
+      "element": "fire",
+      "keywords": {
+        "upright": "Victory. Celebration.",
+        "reversed": "Betrayal. Poor leadership."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "The 6 of Wands depicts triumph and celebration. In the card, a man rides a horse carrying a large banner. He is being recognized and honored for his actions, something he expects will last for the foreseeable future. There are others around him cheering him on. Admirers come to him. Upon the horse's back, he is higher than the others. But it is just showing off. Others may genuinely feel happy for him because he is the winner. Yet, he does not need to boast about his achievements; there are others always ready to praise him. Still, he unashamedly puts his victorious image on the flag, something people from afar can recognize. You are about to be recognized for something, so enjoy it. You are very close to victory.",
+        "daycard": "People are admiring you, and your confidence is a source of encouragement and motivation for them today. Enjoy this admiration while remembering that you completely deserve it thanks to your positive actions and attitude. Keep up the great work!"
+      },
+      "meta": {
+        "symbols": [
+          "horse",
+          "wand",
+          "leaves",
+          "laurel"
+        ],
+        "planet": [
+          "jupiter"
+        ],
+        "zodiac": [
+          "leo"
+        ],
+        "colors": [
+          "red",
+          "brown",
+          "green"
+        ]
+      }
+    },
+    {
+      "id": "tarot_w07",
+      "xmlId": 29,
+      "number": 7,
+      "title": "Seven of Wands",
+      "image": "tarot_w07.png",
+      "arcana": "minor",
+      "suit": "wands",
+      "element": "fire",
+      "keywords": {
+        "upright": "Challenge. Attack.",
+        "reversed": "Retracting statements. Stubbornness, resistance."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "The 7 of Wands speaks of challenge and attack. In the Raider-Waite version of the 7 of Wands, you see the image of a person fighting off an invisible attacking group. Usually, this means you need to hold your ground and fight back. The Darkana deck shows a giant Viking ship. It is a ship that is hard to sink, especially for someone alone like you. Facing the enemy, you need time and, above all, high endurance. Similar to this card, but even more so, you can use your own skills and techniques to overcome difficulties and even conquer challenges. There are many ways to fight back, so bowing down in acceptance is not the right move; there are other ways that can help you break down that Viking ship. Do not just sit there and take the attack, because it might never end.",
+        "daycard": "Today, someone or something may challenge your beliefs. Courageously defend your own perspective. There is a valid reason why you feel so passionately about this matter. Unwavering integrity and inner strength will be your powerful allies."
+      },
+      "meta": {
+        "symbols": [
+          "wand",
+          "mountain",
+          "leaves"
+        ],
+        "planet": [
+          "mars"
+        ],
+        "zodiac": [
+          "leo"
+        ],
+        "colors": [
+          "blue",
+          "brown",
+          "green"
+        ]
+      }
+    },
+    {
+      "id": "tarot_w08",
+      "xmlId": 30,
+      "number": 8,
+      "title": "Eight of Wands",
+      "image": "tarot_w08.png",
+      "arcana": "minor",
+      "suit": "wands",
+      "element": "fire",
+      "keywords": {
+        "upright": "Movement. Speed.",
+        "reversed": "Haste. Impatience."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "In the 8 of Wands, we see an archer, with one arrow ready to be fired and seven arrows behind his back, so he can really get someone into trouble if he wants to. The card represents agility and movement. Therefore, things are about to trend upwards, with fewer delays. You will make changes, see progress—perhaps a few things won't go the way you want, but the path ahead is widened and favorable for you. It is like a journey, when you keep walking and start thinking this journey is not worth it, too tedious, with no progress, but right at that moment, you see a new scenery. And that new scenery will make your journey very different.",
+        "daycard": "Take the time to set clear intentions today. Whatever you pour your energy into will take off like a rocket! If your intentions are vague, you may find yourself in a situation you never wanted. But if you focus and have clear direction, the universe will give you an immense boost."
+      },
+      "meta": {
+        "symbols": [
+          "wand",
+          "leaves",
+          "mountain",
+          "river"
+        ],
+        "planet": [
+          "mercury"
+        ],
+        "zodiac": [
+          "sagittarius"
+        ],
+        "colors": [
+          "brown",
+          "blue",
+          "green"
+        ]
+      }
+    },
+    {
+      "id": "tarot_w09",
+      "xmlId": 31,
+      "number": 9,
+      "title": "Nine of Wands",
+      "image": "tarot_w09.png",
+      "arcana": "minor",
+      "suit": "wands",
+      "element": "fire",
+      "keywords": {
+        "upright": "Endurance. Caution, vigilance.",
+        "reversed": "Defensiveness. Despair, exhaustion."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "The 9 of Wands is about endurance, caution, and holding tightly to your life when you are about to plunge into a hundred difficulties that could kill you. It is the time when you hang in there during tough times. Seeing things through to the very end result. Even if things do not happen the way you want, do not give up this fight. Because giving up means success will never come to you. Why try, you ask? Imagine you are trying to climb a mountain and you just sit down, hoping the peak will move closer, yet you will not make any progress. You are in such a reality. You must keep moving. You will not reach where you want to be without continuing toward it. Do it! Take one step forward. No goal is impossible to achieve. The card says you have the energy to do it.",
+        "daycard": "You ARE SO CLOSE to the finish line or about to touch success in some aspect of your life, but this final stretch feels truly grueling today. Past experiences might be stirring up doubts within you. Do not give up! You always harbor the strength and wisdom within to finish it."
+      },
+      "meta": {
+        "symbols": [
+          "wand",
+          "leaves",
+          "mountain"
+        ],
+        "planet": [
+          "moon"
+        ],
+        "zodiac": [
+          "sagittarius"
+        ],
+        "colors": [
+          "brown",
+          "green"
+        ]
+      }
+    },
+    {
+      "id": "tarot_w10",
+      "xmlId": 32,
+      "number": 10,
+      "title": "Ten of Wands",
+      "image": "tarot_w10.png",
+      "arcana": "minor",
+      "suit": "wands",
+      "element": "fire",
+      "keywords": {
+        "upright": "Burdens. Hardship, toil.",
+        "reversed": "Delay, hesitation. Wasted energy."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "The 10 of Wands speaks of burdens and toil. The card depicts an old cart piled high with heavy logs. It represents an impending period of stress and fatigue. Things will not be easy, and at times you may feel like you cannot push through. But that is not true. We can get through anything. The important thing is to find a way to lighten those loads. Much like rolling logs behind a cart, everything becomes easier. Find better ways to solve problems or ask someone for help. Cut out the unessential things right now to reduce stress. Do not try to do too much; take some time to rest and recover. Sometimes the road ahead marks the end of hardship, and things will flow more smoothly. There is a saying that most people give up right before they achieve success. The road may be hard, but think of all the hardships you have already been through. You have survived them all, haven't you? Now is no different. Life may seem full of difficulties and bad times, but remember how many hardships you have overcome before. You made it through them. You are amazing. You can do it again.",
+        "daycard": "All the burdens you have accumulated for so long are slowing you down. When we finish a task, it reenergizes us and restores our momentum. So, dive into tackling your to-do list today. This may mean delegating tasks or crossing off items that truly no longer matter much to you. Clear out the energetic clutter in your life and get ready to welcome fresh vitality."
+      },
+      "meta": {
+        "symbols": [
+          "wand",
+          "town",
+          "leaves"
+        ],
+        "planet": [
+          "saturn"
+        ],
+        "zodiac": [
+          "sagittarius"
+        ],
+        "colors": [
+          "brown"
+        ]
+      }
+    },
+    {
+      "id": "tarot_w11",
+      "xmlId": 33,
+      "number": 11,
+      "title": "Page of Wands",
+      "image": "tarot_w11.png",
+      "arcana": "minor",
+      "suit": "wands",
+      "element": "fire",
+      "keywords": {
+        "upright": "Creativity. Enthusiasm.",
+        "reversed": "Anger. Overwhelm."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "The Page of Wands depicts a child with an umbrella going outside to play in the rain. She happily plays with a kitten, curiously viewing the world through innocent eyes like any other child. The keywords for this card are creativity and enthusiasm. What this card wants you to know is not to fear your true inner self. Like children, they do things that make them happy without fearing whether it is bad or not. Everything becomes more interesting to them. Never hold yourself back; let all your potential be expressed. Do what makes you happy and do not worry about what others think of you. Do you want happiness, or do you want to worry about what people say about you? You can only choose one.",
+        "daycard": "Today is a day to follow your inspiration. Do something new to spark your curiosity and awaken your creativity. A little fear might arise as you take these new steps, but that is part of the fun! There are infinite possibilities waiting for each of us in this wonderful world. Start expanding your horizons!"
+      },
+      "meta": {
+        "symbols": [
+          "feather",
+          "wand",
+          "leaves",
+          "salamander",
+          "pyramid",
+          "desert"
+        ],
+        "colors": [
+          "orange",
+          "yellow",
+          "red",
+          "brown"
+        ]
+      }
+    },
+    {
+      "id": "tarot_w12",
+      "xmlId": 34,
+      "number": 12,
+      "title": "Knight of Wands",
+      "image": "tarot_w12.png",
+      "arcana": "minor",
+      "suit": "wands",
+      "element": "fire",
+      "keywords": {
+        "upright": "Conceited. Hot-tempered.",
+        "reversed": "Tedious. Exhausted, tired."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "The Knight of Wands depicts a hockey player. He has passion, a hot temper, and conceit. He is like a bad boy, knowing how to flaunt his charisma. But unlike the Knight of Cups, his charm does not stem from sensitivity, but from a clearly expressed self-confidence. He is defiant, unafraid to do what makes him happy, even the things others think are terrible. This is the type of person who takes hold of his own life and does not let go until everything is under control. The suit of Wands represents the element of fire, which is why he has passion. His hot temper can burn everything down, but he does not care. His motto is, \"Do not dim your own flame just because others cannot handle it.\" Be yourself, burn brightly, and shine.",
+        "daycard": "You are overflowing with energy and yearning for new things. Shake up your daily routine today. Do something completely different and fun! Go outside, move your body, and follow your spontaneous interests. Although you may not create long-lasting changes right now, a little bit of breaking the mold will bring wonderful benefits to your creative soul."
+      },
+      "meta": {
+        "symbols": [
+          "horse",
+          "armor",
+          "feather",
+          "salamander",
+          "wand",
+          "leaves",
+          "pyramid",
+          "desert"
+        ],
+        "zodiac": [
+          "sagittarius"
+        ],
+        "colors": [
+          "yellow",
+          "brown",
+          "red"
+        ]
+      }
+    },
+    {
+      "id": "tarot_w13",
+      "xmlId": 35,
+      "number": 13,
+      "title": "Queen of Wands",
+      "image": "tarot_w13.png",
+      "arcana": "minor",
+      "suit": "wands",
+      "element": "fire",
+      "keywords": {
+        "upright": "Glamour, temptation. Confidence.",
+        "reversed": "Mediocre, halfway. Messy, chaotic."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "The Queen of Wands in the Darkana deck depicts a dancer performing in high heels. She is the life of the party, the center of attention. She is glamorous, she is confident, she knows how to use things to her advantage, and she knows there is nothing wrong with that. She can use her charm in any way she chooses, because she knows herself and her abilities well. It is a proven fact that attractive people have more opportunities in life. So, go ahead and use your personal magnetism, and ignore those who envy you for it. The only thing to watch out for is not to get so lost in the game that you become irresponsible with your actual life. Do not be like certain celebrities who plunge into the vortex of fame and foolishly throw their lives away.",
+        "daycard": "Today, you know precisely what you need. Trust your intuition—it is likely speaking very loudly right now. Be confident and proud as you do what is best for yourself and pursue your dreams. There is no need to apologize or explain anything. In fact, your confidence and independence hold a strong magnetism that will make others admire you."
+      },
+      "meta": {
+        "symbols": [
+          "cat",
+          "crown",
+          "throne",
+          "lion",
+          "wand",
+          "leaves",
+          "sunflower",
+          "pyramid"
+        ],
+        "zodiac": [
+          "aries"
+        ],
+        "colors": [
+          "yellow",
+          "red",
+          "orange",
+          "brown"
+        ]
+      }
+    },
+    {
+      "id": "tarot_w14",
+      "xmlId": 36,
+      "number": 14,
+      "title": "King of Wands",
+      "image": "tarot_w14.png",
+      "arcana": "minor",
+      "suit": "wands",
+      "element": "fire",
+      "keywords": {
+        "upright": "Inspiration. Enthusiasm, passion.",
+        "reversed": "Fakery. Selfishness, arrogance."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "The King of Wands is about passion and creativity. The King is a master in this field. The keywords of the card are inspiration and passion. Imagine a superstar in creativity and innovation. A Picasso. A Steve Jobs. What is the secret to their success? They have a passion for what they do. They let that fire burn, fueling their dreams. They are also masters at overcoming psychological obstacles, which takes a lot of effort to achieve. Just do it, embrace your creativity, and don't second-guess anything. It doesn't matter what people think. Where would the world be if those leaders were afraid of what people thought of them? But they are masters, experts. Even experts will face criticism, and they themselves are not always an expert from the start. But they did one thing: they simply acted to become leaders. They brought their uniqueness to the world. They understood that someone would like what they are doing. There are 7 billion people in the world. There are always people who like what you do. Be like the King of Wands, do things you are truly passionate about.",
+        "daycard": "Today, take time to sit back and reflect on your goals. You have a very clear understanding of yourself, your capabilities, and what you desire in the future. Harness that energy to live more intentionally. Today, not only can you set wonderful goals, but you also have the energy readily available to start bringing them to life!"
+      },
+      "meta": {
+        "symbols": [
+          "crown",
+          "throne",
+          "wand",
+          "leaves",
+          "salamander",
+          "lion",
+          "desert"
+        ],
+        "zodiac": [
+          "leo"
+        ],
+        "colors": [
+          "red",
+          "green",
+          "yellow",
+          "orange",
+          "brown"
+        ]
+      }
+    },
+    {
+      "id": "tarot_c01",
+      "xmlId": 37,
+      "number": 1,
+      "title": "Ace of Cups",
+      "image": "tarot_c01.png",
+      "arcana": "minor",
+      "suit": "cups",
+      "element": "water",
+      "keywords": {
+        "upright": "Relationships. Emotions.",
+        "reversed": "Sentimental. Numb."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "The Ace of Cups, the ultimate cup, speaks of something wonderful being brought to you in relationships and emotional matters. The card depicts a gorgeous chalice as well as the wine it contains. Whenever it is cold and you crave warmth, it is always at hand—that is the vessel of the Ace of Cups. Something wonderful is about to happen; it could be something old being refreshed or something completely new coming your way. Either way, this special cup is meant just for you. That is what this card is about. You can keep all the wine in the cup for yourself, or share it with others. That is entirely up to you.",
+        "daycard": "Let your emotions flow freely today. You are standing before a wonderful opportunity to create something truly sincere and original. Whether it is a new relationship you are nurturing or a piece of art, your willingness to open up and be vulnerable will make it incredibly special."
+      },
+      "meta": {
+        "symbols": [
+          "cup",
+          "circle",
+          "dove",
+          "hand",
+          "cloud",
+          "pool",
+          "lily",
+          "yod"
+        ],
+        "colors": [
+          "blue",
+          "yellow",
+          "white"
+        ]
+      }
+    },
+    {
+      "id": "tarot_c02",
+      "xmlId": 38,
+      "number": 2,
+      "title": "Two of Cups",
+      "image": "tarot_c02.png",
+      "arcana": "minor",
+      "suit": "cups",
+      "element": "water",
+      "keywords": {
+        "upright": "Attraction. Connection.",
+        "reversed": "Misunderstanding. Imbalance."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "The 2 of Cups is about two people and the relationship between them. The keywords for the card are attraction and connection. The card shows a couple sharing a drink together, which is often the beginning of a potential relationship. It can also speak of rekindling connections between old friends, but usually, it points to going out with someone you like. There really isn't much else to say about this card. Put yourself in situations where things can happen. Go out with someone or give someone a chance to take you out. Broaden your social circle. Don't just follow the same old routine. Many people rely on fate, hoping that fate will send miracles their way. But that is not true in this context. To increase the odds of finding that miracle, go out and meet people, improve yourself, and always keep moving forward. The more you improve yourself, the more likely you are to attract wonderful things into your life. We get what we deserve. Raising your own value also raises the quality of your partner.",
+        "daycard": "Today, take time to do something, or be with someone, that you love and feel deeply connected to. The time and effort you invest in this project or relationship will fill you with joy and inner strength."
+      },
+      "meta": {
+        "symbols": [
+          "cup",
+          "caduceus",
+          "lion",
+          "wing",
+          "flowers"
+        ],
+        "planet": [
+          "venus"
+        ],
+        "zodiac": [
+          "cancer"
+        ],
+        "colors": [
+          "blue",
+          "red",
+          "green"
+        ]
+      }
+    },
+    {
+      "id": "tarot_c03",
+      "xmlId": 39,
+      "number": 3,
+      "title": "Three of Cups",
+      "image": "tarot_c03.png",
+      "arcana": "minor",
+      "suit": "cups",
+      "element": "water",
+      "keywords": {
+        "upright": "Partying. Friendship, socialization.",
+        "reversed": "Loneliness. Unhealthy relationships."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "The 3 of Cups is a party card, depicted by 3 friends throwing up in the restroom from partying too hard. No matter the circumstances, you will have fun when you party, right up until the end of the night. And sometimes, the party ends with scenes just like the one on the card. Partying with friends is fun, especially if it ends with someone secretly sneaking away from their partner looking a total mess just to hang out with the bros. It is truly worth celebrating, and this can be a very good sign when it comes to your matters.",
+        "daycard": "Today is a day to celebrate with your dear friends. Whether your blessings in life are big or small, when you take time to express gratitude, the joy within your community will multiply and spread endlessly."
+      },
+      "meta": {
+        "symbols": [
+          "cup",
+          "fruits and vegetables",
+          "flowers",
+          "grapes"
+        ],
+        "planet": [
+          "mercury"
+        ],
+        "zodiac": [
+          "cancer"
+        ],
+        "colors": [
+          "red",
+          "orange",
+          "yellow"
+        ]
+      }
+    },
+    {
+      "id": "tarot_c04",
+      "xmlId": 40,
+      "number": 4,
+      "title": "Four of Cups",
+      "image": "tarot_c04.png",
+      "arcana": "minor",
+      "suit": "cups",
+      "element": "water",
+      "keywords": {
+        "upright": "Discontent, dissatisfaction. Apathy, indifference.",
+        "reversed": "Exhaustion. Giving up, letting go."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "The 4 of Cups depicts a fellow at his desk who is dissatisfied with everything he has accomplished up to this point. He feels that what he has done is completely meaningless. There are four full trash cans containing crumpled pieces of paper. He seems unable to figure out what he wants. The card speaks of apathy and dissatisfaction with everything you currently have and everything you are doing. This happens when we are too hard on ourselves. The likelihood of him getting out of that situation is high—no, I think it's quite low. Therefore, you must find a way to escape your own foolishness. You can maintain high desired standards, but with the mindset that nothing can satisfy you, you will never accomplish anything. Accept things of comparable quality, be content with what you have, and keep doing what you are doing.",
+        "daycard": "Today might be one of those days where nothing seems to interest you. Not because you are sad, but because you don't seem to feel anything very clearly. Use this opportunity to observe what it feels like to simply 'exist'. You may want to return to this peaceful and emotionally stable feeling in the future."
+      },
+      "meta": {
+        "symbols": [
+          "cloud",
+          "cup",
+          "mountain"
+        ],
+        "planet": [
+          "moon"
+        ],
+        "zodiac": [
+          "cancer"
+        ],
+        "colors": [
+          "blue",
+          "green",
+          "yellow"
+        ]
+      }
+    },
+    {
+      "id": "tarot_c05",
+      "xmlId": 41,
+      "number": 5,
+      "title": "Five of Cups",
+      "image": "tarot_c05.png",
+      "arcana": "minor",
+      "suit": "cups",
+      "element": "water",
+      "keywords": {
+        "upright": "Loss, failure. Regret, remorse.",
+        "reversed": "Drowning in sorrow. Too much of a good thing is bad."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "The 5 of Cups portrays a person sitting in despair on the steps. There are three spilled cups there, and this person is regretting it. He doesn't even see the other two cups standing right there. The keywords of the card are loss and regret. This is dwelling on the things you do not have or the things you have lost instead of focusing on what is right in front of you. When you reprogram your mind to have more positive thoughts, you will achieve much more success than when you think negatively. This has been scientifically proven. Looking forward will always reveal more positive things. So, think positively. The biggest obstacle is your own mind. This applies to everything in life. If you believe you are unsuccessful, with a negative mindset, you will only do things to prove you are not successful. So believe that you will succeed and focus on the positive. Then, magic will happen.",
+        "daycard": "If you feel sad or down today, fully embrace those emotions. Do not try to brush them away. Any loss or disappointment you have recently experienced deserves to be acknowledged and felt. When you take the time to truly empathize with yourself, you will be able to transform, learn from it, and move forward with deeper inner understanding and profound wisdom."
+      },
+      "meta": {
+        "symbols": [
+          "cup",
+          "castle",
+          "river",
+          "bridge",
+          "arch"
+        ],
+        "planet": [
+          "mars"
+        ],
+        "zodiac": [
+          "scorpio"
+        ],
+        "colors": [
+          "black",
+          "grey",
+          "blue",
+          "green"
+        ]
+      }
+    },
+    {
+      "id": "tarot_c06",
+      "xmlId": 42,
+      "number": 6,
+      "title": "Six of Cups",
+      "image": "tarot_c06.png",
+      "arcana": "minor",
+      "suit": "cups",
+      "element": "water",
+      "keywords": {
+        "upright": "Nostalgia for the past, homesickness. Joy.",
+        "reversed": "Memories. Regression, returning."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "The 6 of Cups is a reminder of good times, joyful and wonderful memories. In many contexts, the card represents memories from our childhood, but fundamentally, it represents anything in the past, because memories are inherently of the past. This card does one of two things: first, it signals that something from the past is about to visit, whether it's an old friend or a long-forgotten memory; second, it may be reminding you not to forget the good times you've had. How do you relate this card to your current situation? It is to look back at the things that made you happy when you started, focus on them, and perhaps return to doing them.",
+        "daycard": "Let \"kindness\" be your guiding light today. When you let happiness flow through gentle, friendly interactions with those around you, it will spread widely in this world and return to you. So, open your heart to connect with someone from the bottom of your soul today. Even the smallest gesture of kindness can make a huge difference for them."
+      },
+      "meta": {
+        "symbols": [
+          "cup",
+          "child",
+          "castle",
+          "staff",
+          "lily",
+          "flowers"
+        ],
+        "planet": [
+          "sun"
+        ],
+        "zodiac": [
+          "scorpio"
+        ],
+        "colors": [
+          "yellow",
+          "red",
+          "blue"
+        ]
+      }
+    },
+    {
+      "id": "tarot_c07",
+      "xmlId": 43,
+      "number": 7,
+      "title": "Seven of Cups",
+      "image": "tarot_c07.png",
+      "arcana": "minor",
+      "suit": "cups",
+      "element": "water",
+      "keywords": {
+        "upright": "Hesitation. Choices.",
+        "reversed": "Escapism. Lack of imagination."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "The 7 of Cups speaks of indecision stemming from having too many choices. The image shows seven different jars, each containing something different. It's like standing in front of the refrigerator staring at the food inside; everything looks good, but nothing quite looks right for you. Because you're afraid that if you make a decision, it might be wrong, and you'll regret it, wishing you had chosen something else. If there are no issues with opportunity, why not pick one thing and try it? If it truly doesn't work out, you will learn something and can always go back and choose something else. This is the very nature of experience and mistakes. Innovation. No one gets everything right on their first try. The scientist Edison allegedly experimented 10,000 times before he created a light bulb. He might have exaggerated that figure, but the point about experimentation remains true and unchanged. So, what is the worst thing that could happen if you make a wrong decision?",
+        "daycard": "Today is a day to daydream about infinite possibilities. Imagine if there were no limits holding you back. Dream big! There's no need to be too practical or pragmatic. Let your imagination run wild. Every wonderful thing you have ever created began with a dream."
+      },
+      "meta": {
+        "symbols": [
+          "cloud",
+          "cup",
+          "snake",
+          "castle",
+          "jewels",
+          "laurel",
+          "dragon",
+          "angel"
+        ],
+        "planet": [
+          "venus"
+        ],
+        "zodiac": [
+          "scorpio"
+        ],
+        "colors": [
+          "blue",
+          "yellow"
+        ]
+      }
+    },
+    {
+      "id": "tarot_c08",
+      "xmlId": 44,
+      "number": 8,
+      "title": "Eight of Cups",
+      "image": "tarot_c08.png",
+      "arcana": "minor",
+      "suit": "cups",
+      "element": "water",
+      "keywords": {
+        "upright": "Searching. Moving forward.",
+        "reversed": "Clinging. Fear."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "The 8 of Cups depicts a jeep with eight fuel canisters. It signifies searching for something better. You will never know if something is truly good until you try it. The keywords for this card are searching and continuation. Therefore, it indicates that you genuinely need to experience this to see if it improves your well-being. The suit of Cups represents the element of water, which is emotions and relationships, so the actions and feelings of this card often stem from a desire to seek out new things. Even if you do not have that desire, this is still a sign to consider new ideas as one of your options. Alternatively, it also represents someone trying to move past the past in order to keep going. What causes most people to fail is thinking that what they currently have is the best they can get, or at least wanting it to be the best even when reality proves them wrong. There is always something better out there. There is always a better person out there. That is simply the reality.",
+        "daycard": "Something that was once very close to your heart may now feel dull or leave you exhausted. Today, step back and create some distance from that project or relationship. You can return to it later, or perhaps not. The important thing right now is to nurture and restore your emotional and spiritual energy."
+      },
+      "meta": {
+        "symbols": [
+          "cup",
+          "moon",
+          "mountain",
+          "path",
+          "staff",
+          "pool"
+        ],
+        "planet": [
+          "saturn"
+        ],
+        "zodiac": [
+          "pisces"
+        ],
+        "colors": [
+          "blue",
+          "red",
+          "yellow"
+        ]
+      }
+    },
+    {
+      "id": "tarot_c09",
+      "xmlId": 45,
+      "number": 9,
+      "title": "Nine of Cups",
+      "image": "tarot_c09.png",
+      "arcana": "minor",
+      "suit": "cups",
+      "element": "water",
+      "keywords": {
+        "upright": "Fulfillment. Satisfaction.",
+        "reversed": "Ungrateful. Self-centered."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "The 9 of Cups depicts an elaborately arranged tower of cups. When liquid is poured from the top, it flows down and fills every single cup from top to bottom. All the cups are stacked in a wonderful, perfect tower so that pouring at just a single point fills every cup. This card is often considered the card of wishes, because when it appears, your wishes tend to come true. The keywords for this card are satisfaction and joy. Essentially, appearing right before the 10 of Cups, it shows that you are happy with what you have. This card is like the moment right before the Ten of Cups, when you are granted what you want—like an unexpected gift out of nowhere when you are longing for something. So, enjoy it. This will be a time when everything aligns to make you feel profoundly satisfied. Right now, wonderful things are passing through your life!",
+        "daycard": "Today, fully immerse yourself in your senses and emotions. Savor delicious food, feel the warmth of your home, appreciate the wonderful gifts of music and art created to delight us, and feel the magical love circulating in your heart. What a wonderful world! How amazing it is to be alive! Choose happiness today; it is truly a choice."
+      },
+      "meta": {
+        "symbols": [
+          "cup",
+          "feather",
+          "bench"
+        ],
+        "planet": [
+          "jupiter"
+        ],
+        "zodiac": [
+          "pisces"
+        ],
+        "colors": [
+          "yellow"
+        ]
+      }
+    },
+    {
+      "id": "tarot_c10",
+      "xmlId": 46,
+      "number": 10,
+      "title": "Ten of Cups",
+      "image": "tarot_c10.png",
+      "arcana": "minor",
+      "suit": "cups",
+      "element": "water",
+      "keywords": {
+        "upright": "Joy, celebration. Family.",
+        "reversed": "Ingratitude. Daydreams, illusory dreams."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "The 10 of Cups typically represents joy, family, and happy times. The card depicts a round table filled with cups, where family members reunite. It does not matter what is inside those cups; the card symbolizes an image of a reunion, which is what elevates your emotions. It is the dream life for many people, and even if you do not care for a traditional family, the spirit of it is what matters. It brings a sense of contentment when you look around at everything and feel happy with what you have. When love becomes meaningful, it is peace and serenity, free from stress. Once again, you escape the trivial troubles of life. This is emotional fulfillment. This also signals positively regarding finances, especially as you are able to relax and enjoy the finer things life has to offer. You can spend more time doing what you love and being around people you care about.",
+        "daycard": "Share your joy and love today. Let your heart guide you so you can freely express yourself. Whatever you offer to the world—whether it is a piece of art, a piece of writing, a heartfelt conversation with a friend, or an invitation to share in happiness—will multiply your happiness and love tenfold."
+      },
+      "meta": {
+        "symbols": [
+          "cup",
+          "rainbow",
+          "river",
+          "arch"
+        ],
+        "planet": [
+          "mars"
+        ],
+        "zodiac": [
+          "pisces"
+        ],
+        "colors": [
+          "blue",
+          "green"
+        ]
+      }
+    },
+    {
+      "id": "tarot_c11",
+      "xmlId": 47,
+      "number": 11,
+      "title": "Page of Cups",
+      "image": "tarot_c11.png",
+      "arcana": "minor",
+      "suit": "cups",
+      "element": "water",
+      "keywords": {
+        "upright": "Affection. Emotion.",
+        "reversed": "Immature emotions. Emotional deprivation."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "The Page of Cups speaks of affection and emotion. It features an image of a faceless child sitting on a high chair, drinking a glass of water. The idea behind this imagery is to show that children are always overflowing with emotion, joy, and affection. That is simply who they are. Their charm often surpasses even that of pets; very few people can resist the appeal of a small child. The Page of Cups is deeply affectionate and expresses these feelings freely. More importantly, the card also represents new relationships. That is its primary message. You have the chance to meet someone new, whether as a friend or a romantic prospect. Destiny is offering you an escape from reality, so tidy yourself up and get ready to welcome someone new into your life, no matter the nature of the relationship.",
+        "daycard": "Be gentle with yourself today and remember to set aside some time for daydreaming. You have every right to say \"no\" to invitations, or to walk away from an unpleasant or uncomfortable situation. Establishing healthy emotional boundaries is essential for restoring your energy on days like this."
+      },
+      "meta": {
+        "symbols": [
+          "cup",
+          "fish",
+          "lily",
+          "pool"
+        ],
+        "colors": [
+          "blue",
+          "pink"
+        ]
+      }
+    },
+    {
+      "id": "tarot_c12",
+      "xmlId": 48,
+      "number": 12,
+      "title": "Knight of Cups",
+      "image": "tarot_c12.png",
+      "arcana": "minor",
+      "suit": "cups",
+      "element": "water",
+      "keywords": {
+        "upright": "Polite, elegant. Sensitive.",
+        "reversed": "Sentimental, overly sensitive. Dreamy."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "The Knight of Cups depicts a young, elegant man in a tuxedo, holding a glass of martini. The keywords for this card are sophistication and sensitivity. He is very charming. Cups represent emotions and relationships, which are what people keep inside them. Emotions are like the liquid inside the cup, and relationships are the cup that helps define the shape of the liquid. So, returning to this Knight, he is the epitome of a romantic person, someone who can write poetry and craft romantic lines. He possesses a special kind of charm. He often gives more than he receives. He cares about your needs, or at least makes your life more comfortable. Therefore, appreciate everything he has done. The downside of this guy could be an emotional instability, which makes it hard for people to know what his true intentions are. At his worst, he can be very erratic, which may lead to recklessness and jealousy. But he is a kind guy. Sometimes he may not realize he is not yet mature, and girls easily fall into his temptations because he is so sweet. Sometimes, what this guy needs most is for someone to tell him hard truths straight to his face. He doesn't know how to take hints or suggestions; only harsh truths can help wake him up. Everyone finds their victory by looking at reality—what about you? If this is you, do not deceive yourself.",
+        "daycard": "Today is a wonderful day for creative play and spending time with the people you love. You have an abundance of love and enthusiasm welling up inside you—find a way to share it. However, this is not an ideal day for making big decisions; the dreamy energy enveloping you today might make something seem much more glamorous than it actually is."
+      },
+      "meta": {
+        "symbols": [
+          "cup",
+          "horse",
+          "fish",
+          "river",
+          "mountain",
+          "armor",
+          "wing"
+        ],
+        "zodiac": [
+          "pisces"
+        ],
+        "colors": [
+          "blue",
+          "grey"
+        ]
+      }
+    },
+    {
+      "id": "tarot_c13",
+      "xmlId": 49,
+      "number": 13,
+      "title": "Queen of Cups",
+      "image": "tarot_c13.png",
+      "arcana": "minor",
+      "suit": "cups",
+      "element": "water",
+      "keywords": {
+        "upright": "Loving. Empathetic.",
+        "reversed": "Emotional tampon. Ambiguous relationship."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "The Queen of Cups is a motherly figure, loving and benevolent. She always smiles and looks for ways to help others. She would foster an entire neighborhood if she could. She would adopt pitiful animals if she could. She knows that life is too short to say no to what you want, and she always finds ways to bring love to everyone. This person is warm, full of love, and she knows that sharing this along with honesty is the best way to improve everyone's life. She is the most selfless of the court cards. There are also times when she is overwhelmed, as if she is trying to give her love to people who never reciprocate anything. Why is her affection always unrequited? This could apply to anyone. And the lesson for you is that you need to be more decisive, choosing people who know how to appreciate your feelings and return them; otherwise, they will just take advantage of it. You do not need to change who you are; you just need to be wiser about choosing who is worthy of receiving your affection.",
+        "daycard": "Today is a day to take care of and nurture your soul. Spending time in or near a water source will bring a special soothing effect, so visit the beach or take a long, relaxing bath. By taking care of yourself right now, you will build up enough inner strength to be there for others and support them when they need it. Never underestimate the importance of self-care!"
+      },
+      "meta": {
+        "symbols": [
+          "cup",
+          "crown",
+          "throne",
+          "river"
+        ],
+        "zodiac": [
+          "cancer"
+        ],
+        "colors": [
+          "blue",
+          "purple"
+        ]
+      }
+    },
+    {
+      "id": "tarot_c14",
+      "xmlId": 50,
+      "number": 14,
+      "title": "King of Cups",
+      "image": "tarot_c14.png",
+      "arcana": "minor",
+      "suit": "cups",
+      "element": "water",
+      "keywords": {
+        "upright": "Caring, empathetic. Diplomatic.",
+        "reversed": "Apathetic. Overbearing."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "The King of Cups indicates a situation where people self-regulate their emotions. That person has complete control over their own emotions, directing them to fit the circumstances perfectly. Unlike those who are manipulated, resentful, or controlled, this person has learned to love themselves enough not to need foolish sentiments. Imagine a small child throwing a tantrum or sulking to get what they want. That is something the King of Cups does not do because it is unnecessary; he doesn't need it. Unlike people who send hundreds of messages just because they didn't get a reply to the first one within ten seconds and don't care about the reason, the King of Cups demonstrates rationality. He doesn't allow emotions to control him, but everyone can clearly see that he lives very passionately and with deep feeling.",
+        "daycard": "If there is a difficult conversation you have been postponing, today is the right time to face it. You possess a very deep understanding of your own emotions. You can feel deeply without being swept away by those feelings. You can also easily listen to another person's perspective with compassion and empathy. Perhaps the difficult conversation you need to have is actually with your own inner self."
+      },
+      "meta": {
+        "symbols": [
+          "crown",
+          "cup",
+          "throne",
+          "fish",
+          "ocean",
+          "boat"
+        ],
+        "zodiac": [
+          "scorpio"
+        ],
+        "colors": [
+          "blue",
+          "red",
+          "yellow"
+        ]
+      }
+    },
+    {
+      "id": "tarot_s01",
+      "xmlId": 51,
+      "number": 1,
+      "title": "Ace of Swords",
+      "image": "tarot_s01.png",
+      "arcana": "minor",
+      "suit": "swords",
+      "element": "air",
+      "keywords": {
+        "upright": "Ideas. Knowledge, insight.",
+        "reversed": "Deceit, fraud. Lack of information."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "The Ace of Swords portrays a chainsaw, because a chainsaw is truly great. Swords are tools used for cutting, and so is a saw. The card speaks of ideas and knowledge. You will receive a signal, some wonderful piece of information that enters your brain in some way. It is as if someone is implanting great ideas, thoughts, and brilliant symbols directly into your head. And all of those things are entirely usable for you—fantastic, with nothing going to waste. Therefore, the right thing for you to do is to turn those thoughts into action, because the suit of swords also speaks of actions as the result of the thoughts within us. A positive attitude toward victory is a crucial aspect of any endeavor. Henry Ford said: 'Whether you think you can, or you think you can't—you're right.'",
+        "daycard": "Today your mind is extremely sharp and clear. This is a great time to look at the big picture of your life. What matters most to you at your core? Are those values reflected in how you spend your time and energy? If not, today is the right time to realign your priorities."
+      },
+      "meta": {
+        "symbols": [
+          "sword",
+          "crown",
+          "yod",
+          "cloud",
+          "hand",
+          "mountain",
+          "olive branch",
+          "palm"
+        ],
+        "colors": [
+          "white",
+          "blue",
+          "yellow"
+        ]
+      }
+    },
+    {
+      "id": "tarot_s02",
+      "xmlId": 52,
+      "number": 2,
+      "title": "Two of Swords",
+      "image": "tarot_s02.png",
+      "arcana": "minor",
+      "suit": "swords",
+      "element": "air",
+      "keywords": {
+        "upright": "Avoidance. Stalemate.",
+        "reversed": "Forced situation. Silence."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "The 2 of Swords speaks of avoidance, deadlock, and indecision. The card depicts a pair of scissors, with a child holding a time bomb attached to two wires. Which wire will you cut? One will save them both, while the other will do the opposite. If left uncut, the bomb will still explode and kill the child. Or perhaps it is simply a trick. This is a type of psychological process that happens in our minds when we are unable to decide on something. We are too afraid to make a choice because we are afraid of messing things up. Every choice has its pros and cons, making a real decision a difficulty. But sometimes this is not real. People simply do not want to make a decision. Therefore, you must ask yourself, what will happen if you do not make a decision? And what is the worst that could happen if you choose one of the two ways? Be honest with yourself. What is truly stopping you from making this choice? Is it merely a lack of decisiveness? If so, just choose a way and go, run down that path. Do not be a coward, just pick one; if it is wrong, adjust it later.",
+        "daycard": "Think carefully before communicating today. It is very likely that you will choose to remain completely silent, or postpone making a decision to another day. That is entirely fine. Give yourself the necessary space and time to carefully consider everything."
+      },
+      "meta": {
+        "symbols": [
+          "ocean",
+          "sword",
+          "mountain",
+          "moon",
+          "blindfold"
+        ],
+        "planet": [
+          "moon"
+        ],
+        "zodiac": [
+          "libra"
+        ],
+        "colors": [
+          "yellow",
+          "grey",
+          "blue"
+        ]
+      }
+    },
+    {
+      "id": "tarot_s03",
+      "xmlId": 53,
+      "number": 3,
+      "title": "Three of Swords",
+      "image": "tarot_s03.png",
+      "arcana": "minor",
+      "suit": "swords",
+      "element": "air",
+      "keywords": {
+        "upright": "Pain, sorrow. Loss, failure.",
+        "reversed": "Meaningless sacrifice. Inability to let go."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "The 3 of Swords shows an image of a voodoo doll with three nails piercing through its heart. It primarily represents sorrow and loss. And because the suit of swords deals with thoughts and ideas, this is truly a type of \"conflict\" - pain and contradiction. It is entirely within your control. After all, this is how you feel when facing any loss. For instance, when you do something well and get excited about the thought of being \"the one,\" that is the easiest way to create a massive disappointment. This can also stem from a hope or expectation of someone before you have even bothered to think, \"Let me see if this person is truly the one I want by my side.\" Do you see what you are receiving now? Additionally, some people experience a failure and it takes them a lifetime to overcome it simply because they believe they cannot. Does it hurt? But they refuse to think about the other times, similar times, when they also hurt and overcame it. They survived through those things. This time is no different. So think about it the next time you fall back into grief.",
+        "daycard": "There is something in your life that is causing harm, and you are well aware of it. Today is the time to let it go. Although painful, this release will simultaneously create a wonderful space for better things. The sooner you let go, the faster you will heal."
+      },
+      "meta": {
+        "symbols": [
+          "sword",
+          "cloud",
+          "heart"
+        ],
+        "planet": [
+          "saturn"
+        ],
+        "zodiac": [
+          "libra"
+        ],
+        "colors": [
+          "grey",
+          "red"
+        ]
+      }
+    },
+    {
+      "id": "tarot_s04",
+      "xmlId": 54,
+      "number": 4,
+      "title": "Four of Swords",
+      "image": "tarot_s04.png",
+      "arcana": "minor",
+      "suit": "swords",
+      "element": "air",
+      "keywords": {
+        "upright": "Rest. Recovery, recuperation.",
+        "reversed": "Excessive stress. Need for rest."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "The 4 of Swords presents us with the image of a medical team. The keywords of the card are rest and recovery. So how do you apply this to your situation? The card reminds you that you need to balance your bustling work with rest time. Otherwise, you will burn out. You will want to avoid that, because it causes you to lose your clarity when facing situations. Therefore, you need to break away from your routine to reduce stress, which helps you maintain energy while working. One way to achieve this is to keep things around you joyful, and having fun often doesn't feel like work. If you are having fun, this may not seem productive to you. If things are too difficult, take a step back, recover yourself, and then return to your game. Wipe the slate clean and try again. Another thing to notice in this card is the suit of swords, which can also indicate that you are overthinking an issue, especially things where you feel stuck and unable to find an answer. Sometimes the best thing you can do is give your mind a break for a while so that the answers can find you. It is much like trying to chase a cat. If you leave the cat alone, it will come to you.",
+        "daycard": "Soothe your mind today. Take time to let your thoughts settle and your ideas mature. Taking time for mental recovery right now will help you stay focused and maintain your drive in the days to come."
+      },
+      "meta": {
+        "symbols": [
+          "sword",
+          "stained glass",
+          "tomb"
+        ],
+        "planet": [
+          "jupiter"
+        ],
+        "zodiac": [
+          "libra"
+        ],
+        "colors": [
+          "grey",
+          "yellow"
+        ]
+      }
+    },
+    {
+      "id": "tarot_s05",
+      "xmlId": 55,
+      "number": 5,
+      "title": "Five of Swords",
+      "image": "tarot_s05.png",
+      "arcana": "minor",
+      "suit": "swords",
+      "element": "air",
+      "keywords": {
+        "upright": "Self-serving interest. Disgrace, loss of honor.",
+        "reversed": "Damage assessment. Determination, resolution, decision."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "The 5 of Swords depicts a ninja attacking an unsuspecting woman. Ninjas were considered honorless in Japanese society, but those are misunderstandings as well as negative aspects of Japanese culture. The keywords of the card are self-serving interest and lack of honor. The card shows someone doing sneaky and dishonest things, and ninjas are very skilled at this. That is how they operate. The way to disrupt the imbalance of a dishonest person is to shine a light on the truth. Pay attention to what stands out. The more you use your intellect and find evidence of dishonesty, the easier it is to expose this person and gradually lead to the truth. They will lose their balance and slip up. Your job is simply to call them out to stop their underhanded activities.",
+        "daycard": "Be careful with the urge to win or always be right today. Although the feeling of \"winning\" can bring instant gratification, stubbornness driven by the ego will ultimately get in your way. Saying \"Actually, you're right\" or \"I need your help\" is completely normal. That is not a sign of incompetence or weakness, but a testament to maturity."
+      },
+      "meta": {
+        "symbols": [
+          "sword",
+          "cloud",
+          "ocean",
+          "mountain"
+        ],
+        "planet": [
+          "venus"
+        ],
+        "zodiac": [
+          "aquarius"
+        ],
+        "colors": [
+          "blue",
+          "grey",
+          "red",
+          "green"
+        ]
+      }
+    },
+    {
+      "id": "tarot_s06",
+      "xmlId": 56,
+      "number": 6,
+      "title": "Six of Swords",
+      "image": "tarot_s06.png",
+      "arcana": "minor",
+      "suit": "swords",
+      "element": "air",
+      "keywords": {
+        "upright": "Escape, way out. Liberation.",
+        "reversed": "No way out. Delayed journey."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "The 6 of Swords speaks of escape and liberation. The card depicts a helicopter used by the United States Air Force special rescue forces with 6 rotor blades. Under any circumstances, the card shows a way out of disadvantageous situations, moving oneself into a more favorable situation. With the traditional Rider-Waite card, we see an image of a woman and a child on a boat, which represents a departure to temporarily delay or evade. Another important thing is that you should not carry too much baggage for this journey. Therefore, in any difficult circumstance, when drawing this card, you will find that burdens are greatly lightened. Let go and do not carry unnecessary burdens from the past. Look toward the future so you do not repeat the mistakes of the past and begin to rise up from those very mistakes.",
+        "daycard": "Today you do not have to do everything by yourself. You are not alone; there are still people around who care about you. Speak up and ask for help. It is magical to see how a little support can bring such a warm and comforting feeling."
+      },
+      "meta": {
+        "symbols": [
+          "boat",
+          "ocean",
+          "sword",
+          "staff"
+        ],
+        "planet": [
+          "mercury"
+        ],
+        "zodiac": [
+          "aquarius"
+        ],
+        "colors": [
+          "blue",
+          "grey",
+          "yellow"
+        ]
+      }
+    },
+    {
+      "id": "tarot_s07",
+      "xmlId": 57,
+      "number": 7,
+      "title": "Seven of Swords",
+      "image": "tarot_s07.png",
+      "arcana": "minor",
+      "suit": "swords",
+      "element": "air",
+      "keywords": {
+        "upright": "Dishonesty, humiliation, deceit. Hiding.",
+        "reversed": "Being caught. Facing the consequences."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "The 7 of Swords shows the silhouette of a masked assassin along with 7 swords. The keywords of the card are hiding and dishonesty. Usually, it refers to someone who is deceiving you. Deception can take any form. There are things people do not want you to know, there are those who take advantage, there are many different types of actions and it is difficult for you to recognize all of them. Therefore, the easiest way to recognize this is to pay attention to their actions instead of their words. If their actions do not match their words, then they are lying to you. So, pay special attention to those things. The best way to combat these people is to shine a light on the truth they are hiding, especially when you have evidence. Sometimes these people will try to play the victim, much like acting to gain sympathy from others. That is why you need evidence. Do not hesitate to drag them into the light, otherwise in their eyes, you will forever remain just a victim.",
+        "daycard": "Today is a good day to keep things to yourself. Take the time to thoroughly examine your own thoughts before speaking up. You may realize that your motivations are not entirely honorable, or that you need to gather more information to grasp the truth."
+      },
+      "meta": {
+        "symbols": [
+          "sword"
+        ],
+        "planet": [
+          "moon"
+        ],
+        "zodiac": [
+          "aquarius"
+        ],
+        "colors": [
+          "yellow",
+          "red"
+        ]
+      }
+    },
+    {
+      "id": "tarot_s08",
+      "xmlId": 58,
+      "number": 8,
+      "title": "Eight of Swords",
+      "image": "tarot_s08.png",
+      "arcana": "minor",
+      "suit": "swords",
+      "element": "air",
+      "keywords": {
+        "upright": "Restriction, deadlock. Doubt, hesitation.",
+        "reversed": "Release, freedom. A breakthrough."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "The 8 of Swords shows a dangerous prisoner's uniform pinned to the wall by 8 spikes. The keywords of the card are restriction and doubt. The cards often symbolize a form of self-fulfilling prophecy or an imposition. All of this relates to your psychological development and thoughts. Or sometimes the way you act in life. The reality of the matter lies in its ultimate outcome. Success depends on you. Will you accept whatever result fate hands you, or will you decide to forge your own destiny? It can be accomplished, as long as you are willing to put in the effort to try a new way and work diligently at it. Therefore, this prison is your own mind. Will you accept any outcome, or break the loop by intervening in your own destiny?",
+        "daycard": "If today you feel limited or like a victim, look back at the stories you keep telling yourself. Most likely, you will discover that it is your inner critical voice or your inner wounded child that is holding you back from progressing more than any external force. You are the one who holds the key to your own growth."
+      },
+      "meta": {
+        "symbols": [
+          "blindfold",
+          "sword",
+          "castle",
+          "pool"
+        ],
+        "planet": [
+          "jupiter"
+        ],
+        "zodiac": [
+          "gemini"
+        ],
+        "colors": [
+          "grey",
+          "blue",
+          "red"
+        ]
+      }
+    },
+    {
+      "id": "tarot_s09",
+      "xmlId": 59,
+      "number": 9,
+      "title": "Nine of Swords",
+      "image": "tarot_s09.png",
+      "arcana": "minor",
+      "suit": "swords",
+      "element": "air",
+      "keywords": {
+        "upright": "Anxiety. Feelings of guilt.",
+        "reversed": "Self-doubt. Lack of trust in intuition."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "Defeat against a stronger opponent. Slowness, imperfect preparation for a challenge.",
+        "deckNote": "In the 9 of Swords, we see an image of a baby lying in a crib, right above is a toy mobile hanging full of swords. The keywords of the card are anxiety and guilt. Therefore, in that circumstance, there are two things to pay attention to. First, it is the anxiety that the mobile will fall, or the baby will hurt themselves playing with that mobile. And the feeling of guilt is like all that happened is your fault, that you could have prevented this, or the feeling that you yourself caused things to fall into this situation. There are a few lessons to be drawn from the card. First, remember, worry never changes the outcome. Although you may worry about something happening, that thing will only be an illusion until it actually happens. All that you are worrying about is fictional, imagined. It is in your head. A lot of stress will be relieved when you realize that anxiety does not help you at all. It doesn't help anything, it doesn't give you optimism, nor does it make you better. So, stop worrying. Do not worry about things that have not happened yet. Because the more you worry, the faster that thing will happen like fulfilling a prophecy, a prediction. Remember, until it happens, everything is just your imagination.",
+        "daycard": "It is time to get to the root of your anxieties. There is something you have been suppressing or trying to ignore, but that way no longer works. Anxiety creeps into sleep, disrupts your appetite, and creates too much chaotic noise in your mind. A good way to start facing what is bothering you is to write it down. From there, you can decide what you can do to resolve it or choose to let it go."
+      },
+      "meta": {
+        "symbols": [
+          "sword",
+          "rose"
+        ],
+        "planet": [
+          "mars"
+        ],
+        "zodiac": [
+          "gemini"
+        ],
+        "colors": [
+          "black",
+          "blue"
+        ]
+      }
+    },
+    {
+      "id": "tarot_s10",
+      "xmlId": 60,
+      "number": 10,
+      "title": "Ten of Swords",
+      "image": "tarot_s10.png",
+      "arcana": "minor",
+      "suit": "swords",
+      "element": "air",
+      "keywords": {
+        "upright": "Victim mentality",
+        "reversed": "Recurrence, comeback. New beginning."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "The 10 of Swords depicts a crime scene outlined in white paint with 10 swords stabbed into it, which shows us a few things. First, it is the number 10 card, the final card in the minor arcana suit of numbers, so it implies that \"this is the end.\" From there, it could be the end of something terrible. Another thing the card implies is that \"nothing can get worse than this.\" The worst has already happened. The dead are dead. The keyword of the card is \"victim mentality.\" That is another aspect. People will feel like a victim and continue to feel that way no matter what is happening or has happened. It feels like the end of the world. Since the sword represents ideas and knowledge, all of this could be a matter of the mind and perception. The final thing the card presents is that something will end very badly. Likewise, if you are heading down this path, your end will be just like the dead person in the card. It will be very unpleasant and take a while to recover. It acts as a warning for you to prepare to face a difficult situation. Prepare thoroughly. And this time, do not play the victim.",
+        "daycard": "It is time to admit that something has come to an end. It is time to let go. Stop thinking about it. Stop bringing it up. There is no need to try to have the last word. Let go and move on. Otherwise, you will only prolong your own pain.\n\nSomething new is waiting for you! Make space to welcome it."
+      },
+      "meta": {
+        "symbols": [
+          "mountain",
+          "sword",
+          "ocean",
+          "sun"
+        ],
+        "planet": [
+          "sun"
+        ],
+        "zodiac": [
+          "gemini"
+        ],
+        "colors": [
+          "black",
+          "brown",
+          "red",
+          "yellow"
+        ]
+      }
+    },
+    {
+      "id": "tarot_s11",
+      "xmlId": 61,
+      "number": 11,
+      "title": "Page of Swords",
+      "image": "tarot_s11.png",
+      "arcana": "minor",
+      "suit": "swords",
+      "element": "air",
+      "keywords": {
+        "upright": "Contemplation. Anxiety, caution. Honesty.",
+        "reversed": "Misunderstanding. Self-deception."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "The Page of Swords portrays a young scout and a Swiss Army knife. The keywords of the card are thoughtfulness and honesty. This character gives the feeling of a very resourceful person. Someone who solves problems clearly. The aspect of honesty is shown through the scout, who is trustworthy, brave, loyal, etc. They are people with great potential who love learning how to use tools. The card says: Gather knowledge, if you want. The key to success lies in experience, especially mental experience. They need to find out and discover things for themselves rather than relying on ready-made answers. Problem-solving is what the Page of Swords loves, turning it into a personal challenge. They simply want to see if they can figure out how to use the tools. If help is needed, the best thing to do is to show them the instruments that help them solve the problem rather than telling them what to do, even if you know the answer well. You must guide them to the answer so they feel as though they found it themselves.",
+        "daycard": "Today is a day for you to gain deeper insight into yourself and your life. You are likely to realize a hard-to-accept or somewhat painful truth. Be truly forgiving and gentle with yourself. You can also seek advice from a wise and trusted friend or mentor."
+      },
+      "meta": {
+        "symbols": [
+          "sword",
+          "cloud",
+          "bird",
+          "mountain"
+        ],
+        "colors": [
+          "blue",
+          "grey"
+        ]
+      }
+    },
+    {
+      "id": "tarot_s12",
+      "xmlId": 62,
+      "number": 12,
+      "title": "Knight of Swords",
+      "image": "tarot_s12.png",
+      "arcana": "minor",
+      "suit": "swords",
+      "element": "air",
+      "keywords": {
+        "upright": "Direct, goal-oriented. Decisive.",
+        "reversed": "Defending wrongdoings. Confusion."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "The Knight of Swords is direct and decisive. Extremely sharp and brutally honest. Although he might be a bit too honest for some people and his words can sting, they carry truth and wisdom if we are strong enough to examine those words. Therefore, many people who cannot stomach those words will think he is a bad person without actually listening to the truths he speaks. This knight does not care about tactics, but will tell you what you need to hear. That is the issue, because most people will ignore it simply because it hurts their feelings. What you need at this moment is just like the card. Do not be afraid to speak your mind. You can use the art of communication tactfully, which will be useful in many situations, but the important thing is to be resolute. Stand up for yourself and be more assertive. That is the key. Do not become overly aggressive or put people on the defensive, nor should you be passive or let people take advantage of you. Be decisive, assert yourself, and you will weed out those who only want to use you. Be smart and calculated with what you say.",
+        "daycard": "Today, you know clearly what you want and have enough determination to achieve it. However, you should slow down a beat and carefully consider your plan. Although planning may seem tedious right now, in the long run, it can help you avoid a lot of trouble. If you rush forward blindly without minding the details, you are very likely to say or do things you will later regret."
+      },
+      "meta": {
+        "symbols": [
+          "horse",
+          "armor",
+          "feather",
+          "sword",
+          "cloud",
+          "butterfly"
+        ],
+        "zodiac": [
+          "gemini"
+        ],
+        "colors": [
+          "blue",
+          "red",
+          "grey"
+        ]
+      }
+    },
+    {
+      "id": "tarot_s13",
+      "xmlId": 63,
+      "number": 13,
+      "title": "Queen of Swords",
+      "image": "tarot_s13.png",
+      "arcana": "minor",
+      "suit": "swords",
+      "element": "air",
+      "keywords": {
+        "upright": "Sharp, witty. Direct, resolute.",
+        "reversed": "Lack of insight. Harsh criticism."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "The Queen of Swords is the queen of ideas, intellect, thought, and information. She always demonstrates rationality and intuition. She thinks things through before taking action. Sometimes she may seem cold, like a judge, but only because she makes decisions based on weighing everything in her mind. She looks at the evidence. So, yes, much like a judge, she might weigh things in favor of someone she dislikes over someone she likes, based on evidence and circumstances. Nothing is personal. The keywords for this card are profundity, thoroughness, and straightforwardness. She is not afraid of hurting others when speaking the truth. She can be tactful, but she does not sacrifice clarity or directness for the art of communication. She says it because it is true. How people react to it is their business.",
+        "daycard": "Today is a day for you to reflect on what you truly desire and prepare the foundation to manifest it. Start clearing away the habits and distractions that are hindering your dreams. Be honest with yourself about how you spend your time daily, and take action to utilize it more effectively."
+      },
+      "meta": {
+        "symbols": [
+          "crown",
+          "throne",
+          "bird",
+          "cloud",
+          "butterfly",
+          "angel"
+        ],
+        "zodiac": [
+          "libra"
+        ],
+        "colors": [
+          "blue",
+          "red",
+          "grey"
+        ]
+      }
+    },
+    {
+      "id": "tarot_s14",
+      "xmlId": 64,
+      "number": 14,
+      "title": "King of Swords",
+      "image": "tarot_s14.png",
+      "arcana": "minor",
+      "suit": "swords",
+      "element": "air",
+      "keywords": {
+        "upright": "Rational. Truthful.",
+        "reversed": "Unclear thinking. Malicious words."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "The King of Swords is a master in his domain, which is analytical thinking, critical thinking, problem-solving, piecing together facts, and logic. This person is likely an excellent theoretician; sometimes his arguments can be a bit blunt, but he possesses a cool head and thinks everything through clearly. He is a wonderful communicator and has a way of explaining things that makes them entirely logical. This person might be a teacher, a programmer, a philosopher, a lawyer, or a judge. Because he places reason above emotion, he can sometimes appear distant from people. He may even struggle at times to express his emotions, especially those he does not fully understand. Therefore, when interacting with such individuals, it is important to remember that just because they cannot express feelings like others do, it does not mean they have no feelings. You must learn to feel through their actions rather than their words. They will find ways to show you how they feel. If this is you, find a way to explain this to others. If they still do not understand, you need to reassess. Just use your own judgment. If people are being too unreasonable, are they truly worth your time?",
+        "daycard": "If you are facing a tricky problem that needs solving or a major decision that needs to be made, today is a wonderful time to do so. Your mind is exceptionally calm and clear, making it easy for you to separate personal emotions from objective facts."
+      },
+      "meta": {
+        "symbols": [
+          "crown",
+          "throne",
+          "sword",
+          "bird",
+          "cloud",
+          "butterfly"
+        ],
+        "zodiac": [
+          "aquarius"
+        ],
+        "colors": [
+          "blue",
+          "red",
+          "grey",
+          "purple"
+        ]
+      }
+    },
+    {
+      "id": "tarot_p01",
+      "xmlId": 65,
+      "number": 1,
+      "title": "Ace of Pentacles",
+      "image": "tarot_p01.png",
+      "arcana": "minor",
+      "suit": "pentacles",
+      "element": "earth",
+      "keywords": {
+        "upright": "Prosperity. Credibility, trust.",
+        "reversed": "Weakness. Missed opportunities."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "The Ace of Pentacles hints at potential opportunities that can bring prosperous growth into your life. This could manifest as money or a strong sense of a solid foundation. It might be a new project beginning to take shape, a favorable financial development, or an experience of personal transformation as you start to blend more harmoniously with your surroundings. You may begin to see things in a different light, allowing your life to turn a new page. The image of the large pentacle in the center of the card acts as a calling symbol for you. Think about it. The Universe is sending you a message of new opportunities, new paths, and all the help you need has already been prepared along that road.",
+        "daycard": "Today is the day to cultivate the seeds of the future you have always hoped for. This can be understood literally as gardening or caring for plants. It can also mean starting to learn a new skill or craft, saving money, reorganizing your living space differently, or doing anything that brings you closer to your future goals — especially those related to security and abundance."
+      },
+      "meta": {
+        "symbols": [
+          "rose",
+          "path",
+          "pentacle",
+          "cloud",
+          "garden",
+          "lily",
+          "mountain",
+          "hand",
+          "flowers",
+          "arch"
+        ],
+        "colors": [
+          "white",
+          "yellow",
+          "green"
+        ]
+      }
+    },
+    {
+      "id": "tarot_p02",
+      "xmlId": 66,
+      "number": 2,
+      "title": "Two of Pentacles",
+      "image": "tarot_p02.png",
+      "arcana": "minor",
+      "suit": "pentacles",
+      "element": "earth",
+      "keywords": {
+        "upright": "Juggling. Stagnation.",
+        "reversed": "Futile. Fruitless."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "The Two of Pentacles depicts the image of a mouse running inside a wheel. It goes nowhere, not because it lacks the ability, but because it is trapped in a spinning wheel, getting nowhere. The card speaks of juggling, stagnation, and repeating events. You can break free from that cycle by doing something differently. It also suggests that many similar matters will come your way in a short span of time, but importantly, you must realize that this does not last forever. Everything in your life cannot be left solely to destiny. You must write your own fate. As another saying goes: \"The harder you work, the luckier you get.\" Do not persist in things that cannot yield results. You must try new paths, keep trying them, and persevere until you achieve a result.",
+        "daycard": "Today requires you to be truly flexible. You have set your destination, but the path to get there will likely differ from what you once thought. As long as you do not cling too rigidly to a single method, everything will be fine. Be adaptable and enjoy the journey."
+      },
+      "meta": {
+        "symbols": [
+          "pentacle",
+          "infinity",
+          "boat",
+          "ocean"
+        ],
+        "planet": [
+          "jupiter"
+        ],
+        "zodiac": [
+          "capricorn"
+        ],
+        "colors": [
+          "blue",
+          "red",
+          "brown"
+        ]
+      }
+    },
+    {
+      "id": "tarot_p03",
+      "xmlId": 67,
+      "number": 3,
+      "title": "Three of Pentacles",
+      "image": "tarot_p03.png",
+      "arcana": "minor",
+      "suit": "pentacles",
+      "element": "earth",
+      "keywords": {
+        "upright": "Collaboration. Work.",
+        "reversed": "Harsh criticism. Non-cooperation."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "The Three of Pentacles speaks of collaboration and work. The card often suggests that you should or will work together with others to accomplish a common goal. This generally means people will pitch in with your part, and you will pitch in with theirs rather than working in isolation. Sometimes, for the good of the group, you must inspire others or step up to solve problems. There is no reason for you to do all the work, just as there is no reason to expect someone else to do all the work for you. Work together. Be a team player. Assert yourself so that others can see and work together as a unit. And just like in any group dynamic, you can eliminate anyone who causes more trouble than they contribute.",
+        "daycard": "No matter what project you are busy with today, take a step back to look at your long-term vision. Today's energy is very well-suited for practical planning. Use it to ensure you are setting the right priorities and approaching your work in the optimal way. Do not hesitate to ask for advice from more experienced people; there is no shame in asking for help, it is a sign of wisdom!"
+      },
+      "meta": {
+        "symbols": [
+          "pentacle",
+          "bench",
+          "rose",
+          "hammer",
+          "arch"
+        ],
+        "planet": [
+          "mars"
+        ],
+        "zodiac": [
+          "capricorn"
+        ],
+        "colors": [
+          "grey",
+          "brown"
+        ]
+      }
+    },
+    {
+      "id": "tarot_p04",
+      "xmlId": 68,
+      "number": 4,
+      "title": "Four of Pentacles",
+      "image": "tarot_p04.png",
+      "arcana": "minor",
+      "suit": "pentacles",
+      "element": "earth",
+      "keywords": {
+        "upright": "Greed. Control.",
+        "reversed": "Wastefulness. Stinginess."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "The 4 of Pentacles depicts four coins locked tightly by chains. The number 4 generally speaks more about stability than the number 3. It addresses financial stability, or at least directing your focus toward it. The keywords for this card are greed and control. Its underlying idea is taking charge of your finances, becoming a miser, or simply being more responsible with the money you have. Things turn into greed only when you push this responsibility to an extreme and try to hoard. The key to mastering financial matters is either using the money you currently have or growing it. Which approach appeals to you more?",
+        "daycard": "Today, be extra mindful of your health and finances. Remember how important your inner peace and long-term goals are to you. Even if you have recently slipped into a few less-than-healthy habits or spent extravagantly, you have still made incredible progress and built a solid foundation for success. Today is a wonderful day to bring everything back on track."
+      },
+      "meta": {
+        "symbols": [
+          "crown",
+          "pentacle",
+          "town",
+          "castle",
+          "bench"
+        ],
+        "planet": [
+          "sun"
+        ],
+        "zodiac": [
+          "capricorn"
+        ],
+        "colors": [
+          "grey",
+          "red",
+          "yellow",
+          "black"
+        ]
+      }
+    },
+    {
+      "id": "tarot_p05",
+      "xmlId": 69,
+      "number": 5,
+      "title": "Five of Pentacles",
+      "image": "tarot_p05.png",
+      "arcana": "minor",
+      "suit": "pentacles",
+      "element": "earth",
+      "keywords": {
+        "upright": "Poverty, destitution. Disappointment.",
+        "reversed": "Victim mentality. Despair."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "The 5 of Pentacles shows us the image of a wheelchair. It is a symbol of poverty, disappointment, and sometimes illness. It is likely that one or more of these things plunge us into a feeling of despair. The wheelchair fittingly describes a particular situation where we must fight for our happiness, because everyone forgets that happiness is a choice. Every day, accidents and unfortunate events happen that force people into wheelchairs. This causes them to lose their spirit for life and pushes them into depression. But is this truly the end of their world? No! There are many people who use wheelchairs and travel the world, and some even surf or skydive. The only crutch is the mind. So, what must you do to transform the situation you encounter into something better? Even bedridden people find purpose; sometimes they write books, play music, and so on. Now looking back at yourself, what is your problem, and how can you let those issues bother you so much?",
+        "daycard": "Today, let your fears and insecurities serve as catalysts for change. If you feel inadequate in your work, think about what new skills or work habits will help you feel more confident. If you have just been through an illness, reflect on your lifestyle and practical plans to change it for the better. Although this feeling may not be pleasant at all, fear is a valuable tool indicating where you need to make changes."
+      },
+      "meta": {
+        "symbols": [
+          "pentacle",
+          "snow",
+          "stained glass"
+        ],
+        "planet": [
+          "mercury"
+        ],
+        "zodiac": [
+          "taurus"
+        ],
+        "colors": [
+          "black",
+          "white",
+          "brown",
+          "yellow"
+        ]
+      }
+    },
+    {
+      "id": "tarot_p06",
+      "xmlId": 70,
+      "number": 6,
+      "title": "Six of Pentacles",
+      "image": "tarot_p06.png",
+      "arcana": "minor",
+      "suit": "pentacles",
+      "element": "earth",
+      "keywords": {
+        "upright": "Generosity. Tolerance.",
+        "reversed": "Hoarding, saving. Expecting handouts."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "The 6 of Pentacles features the image of a BINGO card with 6 Pentacle symbols used to cover the numbers. The card represents generosity, charity, and helping people (or receiving help). Most of the time this card appears, it refers to money. The idea behind this card relates to Karma and circumstances where your financial situation is not too bad and you can afford to be a little generous with your money. This giving can be done however you wish; there are no limits here, so whether it is helping those around you or buying a piece of candy for a child, it does not matter. It could even just be donating blood or spending a little time with someone you do not particularly like. The core idea here is about Karma, so by giving something away while you are in a favorable position to do so, you will be able to receive it back in the future during your own times of difficulty. Theoretically, everything you give away, you will receive back. It also implies that someone may take action to help you.",
+        "daycard": "Be generous today. Give of your time or money as an expression of gratitude for everything you have received in the past. Both your material resources and your health are forms of energy. Keep the flow of that energy circulating, and it will return to you."
+      },
+      "meta": {
+        "symbols": [
+          "pentacle",
+          "scale",
+          "castle"
+        ],
+        "planet": [
+          "moon"
+        ],
+        "zodiac": [
+          "taurus"
+        ],
+        "colors": [
+          "red",
+          "yellow",
+          "purple"
+        ]
+      }
+    },
+    {
+      "id": "tarot_p07",
+      "xmlId": 71,
+      "number": 7,
+      "title": "Seven of Pentacles",
+      "image": "tarot_p07.png",
+      "arcana": "minor",
+      "suit": "pentacles",
+      "element": "earth",
+      "keywords": {
+        "upright": "Patience. Reward, recompense.",
+        "reversed": "Giving up. No reward, receiving nothing."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "The 7 of Pentacles shows a traveler on a mountain slope. Seven coins are lined up along the path, so if the person wants to collect them all, they must walk the entire way. He goes about collecting the coins like an owner. The keywords for this card are persistence and reward. This is a very straightforward card. Effort = reward. If he gives up, he will not receive any reward at all. This applies not only to your situation but to many others as well. Everything can be accomplished through determination and hard work. Look at this person again; if he grows tired and simply sits down there, gazing at the coins, he will gain nothing. Rewards are meant to be claimed; they are right there, you just need to get up and fetch them. So, get up and go. The rewards are waiting for you ahead.",
+        "daycard": "Today, pay attention to the feedback you receive. Whether it is a work project, a new health regimen, or a financial investment, look objectively at what is progressing well and what needs adjustment. Do not let feelings of failure hold you back. Instead, learn from mistakes, make the necessary changes, and keep moving forward."
+      },
+      "meta": {
+        "symbols": [
+          "staff",
+          "pentacle",
+          "leaves",
+          "mountain"
+        ],
+        "planet": [
+          "saturn"
+        ],
+        "zodiac": [
+          "taurus"
+        ],
+        "colors": [
+          "green",
+          "yellow",
+          "orange"
+        ]
+      }
+    },
+    {
+      "id": "tarot_p08",
+      "xmlId": 72,
+      "number": 8,
+      "title": "Eight of Pentacles",
+      "image": "tarot_p08.png",
+      "arcana": "minor",
+      "suit": "pentacles",
+      "element": "earth",
+      "keywords": {
+        "upright": "Diligence. Progress.",
+        "reversed": "Lack of recognition. No progress."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "The 8 of Pentacles depicts a legendary guitar player. The 8 Pentacle symbols represent musical notes placed behind the artist. The keywords are hard work and progress. The card says that you are a master, but a master of yourself. It is about working hard so that you can master a certain tool, a certain thing, and then using your skills and talents to progress, innovate, and become a legend. Science has proven that it takes 10,000 hours of practice to truly master something. No matter what it is, no matter what the talent is. So you can go from knowing nothing, and after 10,000 hours of learning the piano, you will be a master. In fact, remember this: there is no such thing as talent! Whatever you want to be good at, work hard and you will achieve it. There is no doubt about this, it is a certainty. So, do you want to keep taking breaks, having fun, or do you want to master and become a master of something?",
+        "daycard": "Today is a day to focus on perfecting your craft. Do not be lazy. Do not do things half-heartedly just to get them over with. What you are creating or doing is a reflection of who you are. Pour all your heart and inherent abilities into your work. It is well worth it."
+      },
+      "meta": {
+        "symbols": [
+          "path",
+          "pentacle",
+          "castle",
+          "hammer",
+          "bench"
+        ],
+        "planet": [
+          "sun"
+        ],
+        "zodiac": [
+          "virgo"
+        ],
+        "colors": [
+          "brown",
+          "yellow"
+        ]
+      }
+    },
+    {
+      "id": "tarot_p09",
+      "xmlId": 73,
+      "number": 9,
+      "title": "Nine of Pentacles",
+      "image": "tarot_p09.png",
+      "arcana": "minor",
+      "suit": "pentacles",
+      "element": "earth",
+      "keywords": {
+        "upright": "Wealth, abundance. Refinement.",
+        "reversed": "Bad experiences. Wasteful spending."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "The 9 of Pentacles portrays a beautiful woman in traditional dress with an umbrella. The keywords of the card are abundance and refinement. This is the penultimate card of the Pentacles suit, indicating a time of luxurious living, or at least relaxing and enjoying everything in life to a higher degree than before. You can go to some places you want to get away from it all. And you can definitely do that. Not only do you have the financial means, but you also have the time to do it, and that is another luxury, because for some people, they can't even find a moment to escape exhausting reality. You will be fine. And even if money is tight, you can always find a way to enjoy your time relaxing and having fun. Be proud of yourself for that.",
+        "daycard": "Today, reward yourself for the hard-earned results you have recently achieved. Be proud of what you have done and indulge yourself a little! By taking the time to celebrate right now, you are reinforcing your good efforts while regenerating energy to head towards greater successes in the future."
+      },
+      "meta": {
+        "symbols": [
+          "pentacle",
+          "garden",
+          "bird",
+          "castle",
+          "grapes",
+          "snail",
+          "leaves"
+        ],
+        "planet": [
+          "venus"
+        ],
+        "zodiac": [
+          "virgo"
+        ],
+        "colors": [
+          "green"
+        ]
+      }
+    },
+    {
+      "id": "tarot_p10",
+      "xmlId": 74,
+      "number": 10,
+      "title": "Ten of Pentacles",
+      "image": "tarot_p10.png",
+      "arcana": "minor",
+      "suit": "pentacles",
+      "element": "earth",
+      "keywords": {
+        "upright": "Success. Security.",
+        "reversed": "Selfishness. Feelings of insecurity."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "In the 10 of Pentacles, we see a wonderful family standing in front of a sparkling Christmas tree. This implies success and security, a feeling of relaxation, comfort, no longer having to stress and struggle with the hardships of life outside. You may receive a financial boost that makes solving life's problems much more pleasant, or it could be the ultimate success of hard work you have overcome. Either way, appreciate everything you have. The card can also foretell an opportunity to help you reach the pinnacle of success. The Pentacle symbols are not just about money, but also about foundation and practicality. Look closely at opportunities like a smart entrepreneur. Do not be afraid of risk, because it is not the enemy. Risk is something that always goes hand in hand with opportunity. Therefore, simply minimize risk with your caution. And furthermore, since the card represents enjoying the fruits of your labor, use all your free time for friends and family. It will help you recharge your energy, and you will bring that energy to develop your career. Try it and see how it works.",
+        "daycard": "Today, you are likely to feel that you have everything you need, and perhaps even everything you desire. Send gratitude to the blessings and experiences from previous generations, or the vast treasury of knowledge created by the masters in your field. This is the legacy that has brought you to where you are today. You are continuing the flow of that legacy. How do you want to be remembered?"
+      },
+      "meta": {
+        "symbols": [
+          "dog",
+          "pentacle",
+          "castle",
+          "grapes",
+          "leaves",
+          "child",
+          "arch"
+        ],
+        "planet": [
+          "mercury"
+        ],
+        "zodiac": [
+          "virgo"
+        ],
+        "colors": [
+          "yellow",
+          "green",
+          "red"
+        ]
+      }
+    },
+    {
+      "id": "tarot_p11",
+      "xmlId": 75,
+      "number": 11,
+      "title": "Page of Pentacles",
+      "image": "tarot_p11.png",
+      "arcana": "minor",
+      "suit": "pentacles",
+      "element": "earth",
+      "keywords": {
+        "upright": "Practical, practical-minded. Favorable.",
+        "reversed": "Impractical. Wasteful."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "The Page of Pentacles often brings new opportunities, new projects to make money. The keywords of the card are practicality, favorability, and prosperity. It shows us the image of a child behind a lemonade stand. Imagine, as we grow up, we study, try to find a suitable job and do it like everyone else while forgetting a small idea, a small passion. The child is given money by parents to spend, or saves up to buy cups, lemons, sets up a table with a homemade sign. Then, selling lemonade. If a child can do this, why aren't more adults doing the same? The answer is fear. People don't think it will work, or they get caught up in the whirlpool of life so much that they don't have enough time to try something new. Help yourself. Always keep your eyes on the opportunities around you. Create an opportunity for yourself and make it happen. Why not?",
+        "daycard": "If there is something you have always wanted to learn, today is the right time to start. The best way for you to learn right now is through hands-on practice, so sign up for a craft class, or read a book with hands-on activities and exercises. You will find it very exciting!"
+      },
+      "meta": {
+        "symbols": [
+          "pentacle",
+          "mountain",
+          "flowers"
+        ],
+        "colors": [
+          "yellow",
+          "green",
+          "red",
+          "brown"
+        ]
+      }
+    },
+    {
+      "id": "tarot_p12",
+      "xmlId": 76,
+      "number": 12,
+      "title": "Knight of Pentacles",
+      "image": "tarot_p12.png",
+      "arcana": "minor",
+      "suit": "pentacles",
+      "element": "earth",
+      "keywords": {
+        "upright": "Stubborn. Obsessed.",
+        "reversed": "Perfectionistic. Stuck in mental ruts."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "The Knight of Pentacles presents the image of a bad boy sitting on a motorcycle. The keywords for this card are \"stubborn\" and \"obsessed.\" Think about today's young entrepreneurs; they don't know everything about business. They just know enough, and the rest is achieved through self-confidence.\n\nAnother aspect of stubbornness is perseverance and toughness. Perseverance helps you accomplish many things. Obsession is often seen as dangerous. But like everything else, it can be useful if you harness it correctly. You must be trained. Just like anger, it can become a powerful driving force to help you change yourself. It is only negative when you harness it incorrectly or let it control you. Remember that, be confident. Do not wait until you know everything, because that will not happen. Do not be afraid to make mistakes, because we all make mistakes.",
+        "daycard": "Dedicate time to a project that is important to you today. You possess a practical mindset and a solid strategy, which will be your powerful assistants. Do not get too bogged down in trivial details — keep moving forward and producing results. You can always come back to refine things later."
+      },
+      "meta": {
+        "symbols": [
+          "pentacle",
+          "horse",
+          "armor",
+          "mountain"
+        ],
+        "zodiac": [
+          "virgo"
+        ],
+        "colors": [
+          "yellow",
+          "brown",
+          "red",
+          "green"
+        ]
+      }
+    },
+    {
+      "id": "tarot_p13",
+      "xmlId": 77,
+      "number": 13,
+      "title": "Queen of Pentacles",
+      "image": "tarot_p13.png",
+      "arcana": "minor",
+      "suit": "pentacles",
+      "element": "earth",
+      "keywords": {
+        "upright": "Sharp. Reliable.",
+        "reversed": "Out of control. Wasteful."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "The Queen of Pentacles can balance work and rest simultaneously so that nothing is missed. She can thrive in any economic condition, always finding a way to secure her finances. She thinks about executing work and leisure in the long term, thus making things easier for herself, even when they are not easy at all.\n\nShe knows how to delegate work and simplify it, which are two keys to reducing stress. One of the equations in her mind is Work = Results, or even better: working alongside the results achieved. Therefore, if you look at your circumstances and see this, work together with the results you have already attained. You need to review what you are doing and make some minor adjustments.\n\nThe Queen in this card knows how to get maximum results with the least amount of effort. If this is not you, you might be focusing on your mistakes, or getting too stressed over small things that do not heavily dictate the overall outcome. This is the absolute best time to mention the Pareto Principle. Basically, it states that 20% of the work you do yields 80% of the results. Yet many people are still too focused on the other 80% with not really much to show for it. Therefore, if you recognize that crucial 20% in your work, you will reduce 80% of your stress. You should look into that. Because this concept applies to everything. Reduce your stress by doing what truly matters.",
+        "daycard": "Take care of yourself and your loved ones today through practical and loving actions. Treat your daily chores as a sacred ritual. Honor your living space by keeping it thoroughly clean. Indulge your body with nourishing, delicious food and wonderful physical exercise. Dedicate a little extra special care to your family, roommates, or pets. The attention you invest today will multiply your life's prosperity manifold."
+      },
+      "meta": {
+        "symbols": [
+          "crown",
+          "pentacle",
+          "mountain",
+          "rose",
+          "throne",
+          "garden",
+          "rabbit",
+          "flowers",
+          "river"
+        ],
+        "zodiac": [
+          "capricorn"
+        ],
+        "colors": [
+          "green",
+          "red",
+          "yellow"
+        ]
+      }
+    },
+    {
+      "id": "tarot_p14",
+      "xmlId": 78,
+      "number": 14,
+      "title": "King of Pentacles",
+      "image": "tarot_p14.png",
+      "arcana": "minor",
+      "suit": "pentacles",
+      "element": "earth",
+      "keywords": {
+        "upright": "Articulation, alignment, connection. Analysis.",
+        "reversed": "Pragmatic, materialistic. Workaholic."
+      },
+      "meaning": {
+        "upright": "",
+        "reversed": "",
+        "deckNote": "The King of Pentacles depicts a businessman sitting in a chair. He wears a large watch with the Pentacles symbol on it. Why? Simply because he does what he wants. The keywords for the card are analysis and articulation. The kings are those who have mastered their chosen field of expertise, and since this is the suit of coins, we have a man who is great at business and finance.\n\nHe is very practical, grounded in everything he does. He knows where his money comes from and where it goes. He weighs every decision. He analyzes risk, accepts it, but is completely calculated about it. A practical example of a good businessman is that they never use their money to pay off debts from reckless spending. He only buys things that bring him more money, so that he can be in total control of his finances.",
+        "daycard": "Today, take a moment to reflect on your financial situation. You have a very good practical energy surrounding you, which is great for organizing your finances and making money decisions. Remember to use a portion of that energy to recognize and appreciate the countless blessings you are receiving."
+      },
+      "meta": {
+        "symbols": [
+          "crown",
+          "pentacle",
+          "armor",
+          "throne",
+          "castle",
+          "garden",
+          "bull",
+          "grapes",
+          "leaves",
+          "sphere"
+        ],
+        "zodiac": [
+          "taurus"
+        ],
+        "colors": [
+          "green",
+          "yellow",
+          "purple"
+        ]
+      }
+    }
+  ]
+}

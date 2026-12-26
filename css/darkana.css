@@ -1,0 +1,29 @@
+:root {
+    --ui-bg: #1c1c1e;
+    --ui-surface: rgba(42, 42, 44, 0.86);
+    --ui-accent: #7a7a82;
+    --ui-border: rgba(180, 180, 190, 0.4);
+    --ui-text: #efefef;
+    --ui-muted: rgba(239, 239, 239, 0.8);
+    --tarot-cloth-img: url('../images/darkana/cloth.jpg');
+}
+.bgr {
+    background-image: url('../images/darkana/background.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center center;
+}
+.butReset {
+    border: 2px solid rgb(169, 169, 169);
+    background-color: rgb(76, 74, 74);
+    color: #efefef;
+}
+.butReset:hover {
+    border: 2px solid rgb(169, 169, 169);
+    color: rgb(17, 17, 17);
+    background-color: #cfcfcf;
+}
+.selectBox select {
+    background-color: #3d3d3f;
+    color: #efefef;
+}
