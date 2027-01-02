@@ -1,0 +1,61 @@
+.card-flipper {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    -webkit-transform-style: preserve-3d;
+    transform-style: preserve-3d;
+    -webkit-transform: rotateY(0deg);
+    transform: rotateY(0deg);
+    will-change: transform;
+    -webkit-transition: -webkit-transform 0.55s cubic-bezier(0.22, 0.8, 0.36, 1);
+    transition: transform 0.55s cubic-bezier(0.22, 0.8, 0.36, 1);
+}
+.card-slot.is-flipped .card-flipper {
+    -webkit-transform: rotateY(180deg);
+    transform: rotateY(180deg);
+    animation: cardFlip3D 0.55s cubic-bezier(0.22, 0.8, 0.36, 1) both;
+}
+@keyframes cardFlip3D {
+    from {
+        -webkit-transform: rotateY(0deg);
+        transform: rotateY(0deg);
+    }
+    to {
+        -webkit-transform: rotateY(180deg);
+        transform: rotateY(180deg);
+    }
+}
+.card-face {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    backface-visibility: hidden;
+    -webkit-backface-visibility: hidden;
+    border-radius: 7px;
+    overflow: hidden;
+}
+.card-back {
+    -webkit-transform: rotateY(0deg) translateZ(1px);
+    transform: rotateY(0deg) translateZ(1px);
+    z-index: 2;
+}
+.card-front {
+    -webkit-transform: rotateY(180deg) translateZ(1px);
+    transform: rotateY(180deg) translateZ(1px);
+    z-index: 1;
+}
+.card-slot.is-flipped .card-back {
+    pointer-events: none;
+    z-index: 0;
+}
+.card-slot.is-flipped .card-front {
+    z-index: 2;
+}
+@media (prefers-reduced-motion: reduce) {
+    .card-flipper,
+    .card-slot.is-flipped .card-flipper {
+        transition: none;
+        animation: none;
+    }
+}
